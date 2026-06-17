@@ -108,7 +108,7 @@ Identificar los principales retos de los sistemas de información.
 []{#_Toc121995342 .anchor}2.2. Gestión de la cadena de valor
 :::
 
-A pesar de la utilidad del modelo de Porter para identificar las fuerzas competitivas y sugerir estrategias genéricas, este modelo no es muy específico sobre una metodología a seguir para alcanzar ventajas competitivas. «El modelo de cadena de valor destaca actividades específicas en la organización donde pueden aplicarse mejor las estrategias competitivas» (Porter, 2010).
+A pesar de la utilidad del modelo de Porter para identificar las fuerzas competitivas y sugerir estrategias genéricas, este modelo no es muy específico sobre una metodología a seguir para alcanzar ventajas competitivas. «El modelo de cadena de valor destaca actividades específicas en la organización donde pueden aplicarse mejor las estrategias competitivas.» (Porter, 2010).
 
 Este modelo identifica puntos específicos y críticos donde una empresa puede utilizar los SI de manera eficaz para mejorar su posición competitiva. Así, el modelo de cadena de valor define a la organización como una serie o cadena de actividades básicas que agregan un margen de valor a los productos o servicios de la empresa. Estas actividades pueden clasificarse en actividades principales o de apoyo. Las **actividades principales** están directamente relacionadas con la producción y la distribución de los productos y servicios de la empresa, que crean valor para el consumidor. Estas actividades incluyen la logística, las operaciones, las actividades de salida, *marketing* y servicio. Por otro lado, las **actividades de apoyo** hacen posible la realización de las actividades principales y están formadas por la estructura de la organización, recursos humanos, tecnología y aprovisionamiento.
 
@@ -120,15 +120,15 @@ La Figura 1 proporciona ejemplos de cómo y dónde se pueden aplicar los SI en l
 Figura 1. SI estratégica aplicada a la cadena de valor. Fuente: adaptado de Porter, 2010.
 :::
 
-Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor del perfectamente sincronizadas, denominadas webs de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
+Los participantes del sector pueden utilizar los SI para desarrollar estándares generales para el intercambio de información o transacciones comerciales por vía electrónica al trabajar con diferentes organizaciones. Analizar la cadena de valor de un sector anima a las organizaciones a determinar cómo utilizar los SI para conectarse más eficientemente con sus proveedores, socios estratégicos y clientes. La ventaja estratégica se deriva de su capacidad para relacionar una cadena de valor de una organización con las cadenas de valor de otros socios en el proceso. Además, las tecnologías web han hecho posible crear cadenas de valor perfectamente sincronizadas, denominadas redes de valor. Estas webs se consideran un conjunto de empresas independientes que utilizan los SI tecnológicos para coordinar sus cadenas de valor y producir de forma colectiva, ayudando a identificar dónde y cómo aplicar las capacidades estratégicas de los SI para obtener ventajas competitivas en el mercado.
 
-La gestión de la cadena de suministro es un sistema interempresarial multifuncional que utiliza la tecnología de la información para apoyar y gestionar los vínculos entre algunos de los procesos clave de una empresa y los procesos de sus proveedores, clientes y socios comerciales. Su **objetivo** es crear una red rápida, eficiente y de bajo coste de relaciones comerciales. Debido a que cada proceso de la cadena de suministro debe agregar valor a los productos o servicios de una empresa, esta cadena se denomina cadena de valor.
+La gestión de la cadena de suministro es un sistema interempresariales multifuncional que utiliza la tecnología de la información para apoyar y gestionar los vínculos entre algunos de los procesos clave de una empresa y los procesos de sus proveedores, clientes y socios comerciales. Su **objetivo** es crear una red rápida, eficiente y de bajo coste de relaciones comerciales. Debido a que cada proceso de la cadena de suministro debe agregar valor a los productos o servicios de una empresa, esta cadena se denomina cadena de valor.
 
-Las ineficiencias en la cadena de valor, como la escasez de piezas, la capacidad infrautilizada de la planta, el exceso de inventario de productos terminados o los altos costes de transporte, son causadas por información inexacta o inoportuna. Si todos los miembros de la cadena de valor comparten información dinámica sobre niveles de inventario, programas, pronósticos y envíos, tendrían un conocimiento más preciso sobre cómo ajustar sus planes de abastecimiento, fabricación y distribución. Los sistemas de gestión de la cadena de valor proporcionan el tipo de información que ayuda a los miembros a tomar mejores decisiones.
+Las ineficiencias en la cadena de valor, como la escasez de piezas, la capacidad subutilizada de la planta, el exceso de inventario de productos terminados o los altos costes de transporte, son causadas por información inexacta o inoportuna. Si todos los miembros de la cadena de valor comparten información dinámica sobre niveles de inventario, programas, pronósticos y envíos, tendrían un conocimiento más preciso sobre cómo ajustar sus planes de abastecimiento, fabricación y distribución. Los sistemas de gestión de la cadena de valor proporcionan el tipo de información que ayuda a los miembros a tomar mejores decisiones.
 
-En la actualidad, muchas organizaciones utilizan las nuevas tecnologías para crear sistemas interempresariales en intranet, extranet y comercio electrónico para la gestión de la cadena de valor, de forma que ayuden a una empresa a racionalizar sus procesos tradicionales de la cadena de valor. El **intercambio electrónico de datos** (EDI por sus siglas inglés: *Electronic Data Interchange*) fue uno de los primeros usos de la tecnología de la información para la gestión de la cadena de valor, permitiendo automatizar transacciones repetitivas.
+En la actualidad, muchas organizaciones utilizan las nuevas tecnologías para crear sistemas interempresariales en intranet, extranet y el comercio electrónico para la gestión de la cadena de valor, de forma que ayuden a una empresa a racionalizar sus procesos tradicionales de la cadena de valor. El **intercambio electrónico de datos** (EDI por sus siglas inglés: *Electronic Data Interchange*) fue uno de los primeros usos de la tecnología de la información para la gestión de la cadena de valor, permitiendo automatizar transacciones repetitivas.
 
-**El sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales** de la cadena de valor (organizaciones, clientes y proveedores). Los datos que representan una variedad de documentos de operaciones comerciales (como pedidos, facturas, solicitudes de oferta y avisos de entrega) se intercambian automáticamente entre ordenadores utilizando formatos de mensaje de documento estándar.
+**El sistema EDI implica el intercambio electrónico de documentos de transacciones comerciales a través de Internet y otras redes entre socios comerciales** de la cadena de valor (organizaciones, clientes y proveedores). Los datos que representan una variedad de documentos de las operaciones comerciales (como pedidos, facturas, solicitudes de oferta y avisos de entrega) se intercambian automáticamente entre ordenadores utilizando formatos de mensaje de documento estándar.
 
 El *software* de la cadena de valor se clasifica en *software* para ayudar a las empresas a planificar su cadena de valor o *software* para ayudar a las empresas a ejecutar los pasos de la cadena de valor.
 
@@ -166,7 +166,7 @@ Un *account plan* debe incluir los puntos que se describen a continuación.
 La descripción del cliente
 :::
 
-¿En qué mercado y en qué categorías está jugando? ¿Cuál es su porfolio de productos o servicios? ¿Cuáles son sus principales marcas? ¿Cuánto representa su negocio, en total y por categorías? ¿Cuál está siendo la evolución de su negocio y las causas del crecimiento o decrecimiento? ¿Cuál es su situación financiera? ¿Qué prioridades tiene en términos de marcas, productos o mercados geográficos, etc.?
+¿En qué mercado y en qué categorías está jugando? ¿Cuál es su portafolio de productos o servicios? ¿Cuáles son sus principales marcas? ¿Cuánto representa su negocio, en total y por categorías? ¿Cuál está siendo la evolución de su negocio y las causas del crecimiento o decrecimiento? ¿Cuál es su situación financiera? ¿Qué prioridades tiene en términos de marcas, productos o mercados geográficos, etc.?
 
 A continuación, se muestra un ejemplo de las categorías en las que está presente la empresa Henkel.
 
@@ -268,7 +268,7 @@ El diseño de un SI es el plan o modelo general para ese sistema. El diseñador 
 Completar el proceso de desarrollo de sistemas
 :::
 
-Los pasos restantes en el proceso de desarrollo de sistemas traducen las especificaciones de la solución establecidas durante el análisis y diseño de sistemas en un SI totalmente operativo. Estos pasos finales consisten en el programa, las pruebas, la conversión, la producción y el mantenimiento:
+Los pasos restantes en el proceso de desarrollo de sistemas traducen las especificaciones de la solución establecidas durante el análisis y el diseño de sistemas en un SI totalmente operativo. Estos pasos finales consisten en el programa, las pruebas, la conversión, la producción y el mantenimiento:
 
 ::: {custom-style="Viñeta primer nivel"}
 **Programación.** Durante la fase de programación, las especificaciones del sistema que se prepararon durante la fase de diseño se traducen en código de programa de *software.* Muchas organizaciones compran el *software* que cumple con los requisitos de un proveedor comercial o de empresas que desarrollan *software* de aplicaciones personalizadas para sus clientes.
@@ -278,7 +278,7 @@ Los pasos restantes en el proceso de desarrollo de sistemas traducen las especif
 **Pruebas.** Se deben realizar pruebas exhaustivas para determinar si el sistema produce los resultados correctos. Las pruebas de un SI pueden dividirse en tres tipos de actividades: **pruebas unitarias, pruebas de sistemas y pruebas de aceptación.**
 :::
 
-La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del SI en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
+La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. Las pruebas del sistema prueban el funcionamiento del sistema en su conjunto. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido. Entre las áreas examinadas se encuentran el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio, y los procedimientos manuales. Las pruebas de aceptación proporcionan la certificación final de que el sistema está listo para ser utilizado en un entorno de producción.
 
 ::: {custom-style="Viñeta primer nivel"}
 **Producción y mantenimiento.** Durante esta etapa, el sistema será revisado tanto por los usuarios como por especialistas técnicos para determinar si se han cumplido los objetivos originales y si es necesario realizar alguna modificación.
@@ -288,10 +288,10 @@ La prueba de unidad, o prueba de programa, consiste en probar cada programa por 
 []{#_Toc121995345 .anchor}2.5. Principales retos de los sistemas de información
 :::
 
-En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades, incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
+En el entorno actual, las organizaciones deben ser capaces de añadir, cambiar y retirar sus capacidades tecnológicas muy rápidamente para responder a las nuevas oportunidades; incluida la necesidad de proporcionar aplicaciones para plataformas móviles. A continuación, se presentan algunos de los principales retos de los SI:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
+**Desarrollo rápido de aplicaciones** (RAD en sus siglas en inglés: *Rapid Application Development*). Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto,  RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI. A veces se utiliza una técnica denominada diseño de aplicación conjunta (JAD) para acelerar la generación de requisitos de información y desarrollar el diseño inicial de los sistemas. JAD reúne a usuarios finales y especialistas en SI en una sesión interactiva para discutir el diseño del sistema. Las sesiones de la JAD pueden acelerar significativamente la fase de diseño e involucrar a los usuarios en un nivel intenso.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -409,19 +409,19 @@ Todas las opciones son características de los sistemas EDI con excepción de la
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-¿Cuál de las siguientes afirmaciones no se corresponde con los sistemas de ejecución de la cadena de valor?
+¿Cuál de las siguientes afirmaciones no se corresponde con los sistemas de ejecución de la cadena de suministro?
 :::
 
-> A. Realizan un seguimiento de la información financiera que involucra a todas las partes.
+> A. Realizan un seguimiento de la información financiera que involucra a todas las partes del negocio.
 >
-> \_ B. Planifican la demanda, que determina la cantidad de producto que una organización necesita fabricar para satisfacer las demandas de sus clientes.
+> B. Planifican la demanda, que determina la cantidad de producto que una organización necesita fabricar para satisfacer las demandas de sus clientes.
 >
 > C. Gestionan el flujo de productos a través de centros de distribución y almacenes para garantizar que los productos se entregan en las ubicaciones adecuadas de la manera más eficiente posible.
 >
 > D. Realizan un seguimiento del estado físico de las mercancías, la gestión de los materiales, las operaciones de almacenamiento y transporte.
 
 ::: {custom-style="Feedback"}
-Los sistemas de ejecución gestionan el flujo de productos a través de centros de distribución y almacenes para garantizar que los productos se entregan en las ubicaciones adecuadas de la manera más eficiente posible. Realizan un seguimiento del estado físico de las mercancías, la gestión de los materiales, las operaciones de almacenamiento y transporte y la información financiera que involucra a todas las partes.
+Los sistemas de ejecución gestionan el flujo de productos a través de centros de distribución y almacenes para garantizar que los productos se entreguen en las ubicaciones adecuadas de la manera más eficiente posible. Realizan un seguimiento del estado físico de las mercancías, la gestión de los materiales, las operaciones de almacenamiento y transporte y la información financiera que involucra a todas las partes.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -430,7 +430,7 @@ El modelo de negocio en Internet, denominado creador de mercado o *market creato
 
 > A. Modelo de negocio en el que se venden productos físicos directamente a los consumidores o a empresas individuales.
 >
-> \_ B. Modelo de negocio en el que se proporciona un entorno digital donde compradores y vendedores pueden reunirse, buscar productos, mostrarlos y establecer sus precios.
+> B. Modelo de negocio en el que se proporciona un entorno digital donde compradores y vendedores pueden reunirse, buscar productos, mostrarlos y establecer sus precios.
 >
 > C. Modelo de negocio donde se ofrece un lugar de encuentro *online* donde personas con intereses similares pueden comunicarse y encontrar información útil.
 >
@@ -446,11 +446,11 @@ El *account plan* debe incluir:
 
 > A. La estrategia y las prioridades del cliente.
 >
-> \_ B. Un análisis de sus competidores.
+> B. Un análisis de sus competidores.
 >
 > C. Las personas claves de contacto y las que pueden influir de forma indirecta en la decisión de compra.
 >
-> \_ D. Todas las respuestas anteriores son correctas.
+> D. Todas las respuestas anteriores son correctas.
 
 ::: {custom-style="Feedback"}
 El *account plan* es un documento que nos debe dar una visión general de la situación del negocio de cliente, sus prioridades, competidores y, con base en ellos, establecer nuestra estrategia para poder ofrecerle un proyecto personalizado ajustado a sus necesidades.
@@ -462,7 +462,7 @@ El desarrollo de un sistema de información se compone de las actividades:
 
 > A. Análisis de sistemas, diseño, pruebas y creación del sistema.
 >
-> \_ B. Análisis de sistemas, diseño, programación, pruebas, producción y mantenimiento.
+> B. Análisis de sistemas, diseño, programación, pruebas, producción y mantenimiento.
 >
 > C. Análisis de sistemas, procesos operativos, pruebas, producción y *marketing.*
 >
@@ -476,20 +476,20 @@ El desarrollo de sistemas es un tipo de problema estructurado que se resuelve co
 El propósito de la prueba unitaria en un sistema de información consiste en:
 :::
 
-> A. Probar el funcionamiento del SI. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido.
+> A. Probar el funcionamiento del sistema de información. Intenta determinar si los módulos funcionarán juntos según lo planeado y si existen discrepancias entre la forma en que funciona realmente el sistema y la forma en que fue concebido.
 >
-> B. Proporcionar una certificación de que le sistema está listo para ser utilizado en un entorno de producción.
+> B. Proporcionar una certificación de que el sistema está listo para ser utilizado en un entorno de producción.
 >
-> \_ C. Probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores.
+> \_ C. Probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas estén libres de errores.
 >
 > D. Probar el tiempo de rendimiento, la capacidad de almacenamiento de archivos y el manejo de picos de carga, las capacidades de recuperación y reinicio y los procedimientos manuales.
 
 ::: {custom-style="Feedback"}
-La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas están libres de errores. El resto de opciones se corresponde con otro tipo de pruebas.
+La prueba de unidad, o prueba de programa, consiste en probar cada programa por separado en el sistema. El propósito de estas pruebas es garantizar que los programas estén libres de errores. El resto de opciones se corresponde con otros tipos de pruebas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El desarrollo rápido de aplicaciones (RAD) puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI:
+El desarrollo rápido de aplicaciones (RAD) puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos iterativos de elementos clave del sistema, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en sistemas de información:
 :::
 
 > \_ A. Verdadero.
@@ -497,7 +497,7 @@ El desarrollo rápido de aplicaciones (RAD) puede incluir el uso de programació
 > B. Falso.
 
 ::: {custom-style="Feedback"}
-Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en SI.
+Este término se utiliza para describir un proceso de creación de sistemas viables en un período de tiempo muy corto. RAD puede incluir el uso de programación visual y otras herramientas para construir interfaces gráficas de usuario, prototipos, la automatización de la generación de código de programa y el trabajo en equipo entre usuarios finales y especialistas en sistemas de información.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -513,5 +513,5 @@ El lenguaje de marcado extensible (XML) y otros protocolos y estándares abierto
 > D. Favorecer el desarrollo ágil de los sistemas de información.
 
 ::: {custom-style="Feedback"}
-El lenguaje de marcado extensible (XML) se emplea dentro de los servicios web y procesamiento orientado a servicios.
+El lenguaje de marcado extensible (XML) se emplea dentro de los servicios web y el procesamiento orientado a servicios.
 :::
