@@ -11,7 +11,7 @@ Comportamiento de compra: organizacional y final
 :::
 
 ::: {custom-style="TtuloAsignatura"}
-Gestión Comercial y de Marketing
+Gestión Comercial y Marketing
 :::
 
 ```{=openxml}
@@ -86,7 +86,7 @@ Los departamentos comerciales y de marketing de las empresas suelen dedicar gran
 
 Además, el objetivo de las estrategias comerciales es ejercer una influencia en el comportamiento del consumidor. Por otra parte, es importante también estudiar el **comportamiento de compra de las empresas, organismos e instituciones**, y los factores que influyen en él. Estos compradores adquieren bienes y servicios para ser introducidos en su proceso productivo y para adquirirlos y/o revenderlos. Al igual que ocurre con los compradores finales, las empresas que comercializan con clientes empresariales deben construir relaciones estables y rentables mediante la creación de valor para el cliente. Sin embargo, las características específicas de este tipo de clientes determinan algunas diferencias en las estrategias comerciales y de marketing respecto al consumidor final.
 
-Entre los principales aspectos que diferencian ambos tipos de clientes destacan las siguientes: volumen de compra, mayor profesionalidad respecto a la compra y lealtad superior a los proveedores. Por tanto, teniendo en cuenta estos aspectos, se estudian en este tema las **características**, el **proceso** y los **factores** que determinan el comportamiento del consumidor final y organizacional.
+Entre los principales aspectos que diferencian ambos tipos de clientes destacan las siguientes: volumen de compra, mayor profesionalidad en la compra y lealtad superior a los proveedores. Por tanto, teniendo en cuenta estos aspectos, se estudian en este tema las **características**, el **proceso** y los **factores** que determinan el comportamiento del consumidor final y organizacional.
 
 Los objetivos de aprendizaje de este tema son los siguientes:
 
@@ -112,7 +112,7 @@ Por último, una tercera perspectiva en el estudio de las características del c
 
 Por una parte, el estudio del **comportamiento de compra del consumidor final** ha sido objeto de interés para numerosos investigadores con el fin de establecer recomendaciones que puedan ayudar a las empresas a definir sus acciones comerciales y de marketing. De esta forma, se puede observar que el desarrollo de enfoques basados en aspectos psicosociológicos son los que han predominado, utilizando variables como la satisfacción de las necesidades.
 
-Por ello, las empresas tienen que realizar un esfuerzo para conocer el comportamiento (necesidades y preferencias), así como el valor que esperan obtener tras la compra de un producto o servicio cuando persiguen aprovechar oportunidades de mercado y obtener un beneficio (ver la siguiente figura). De esta forma, se puede definir el comportamiento del consumidor de la siguiente forma (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018): comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos.
+Por ello, las empresas tienen que realizar un esfuerzo para conocer el comportamiento (necesidades y preferencias), así como el valor que esperan obtener tras la compra de un producto o servicio cuando persiguen aprovechar oportunidades de mercado y obtener un beneficio (ver la siguiente figura). De esta forma, se puede definir el comportamiento del consumidor de la siguiente forma: (Esteban-Talaya y Mondéjar-Jiménez, 2017, y Kotler y Armstrong, 2018) comportamiento humano que, mediante un proceso racional o irracional, selecciona, compra y usa productos o servicios para la satisfacción de sus necesidades y deseos.
 
 ![Diagrama
 Descripción generada automáticamente con confianza baja](tema4_media/image1.jpg){height="3.04in" width="5.706666666666667in"}
@@ -230,7 +230,7 @@ Las principales características que diferencian ambos mercados respecto al tipo
 []{#_Toc126742777 .anchor}4.3. Proceso de decisión de compra
 :::
 
-Es necesario conocer qué variables intervienen en el proceso de decisión de compra y qué interrelaciones se producen para lograr la respuesta del consumidor y para optimizar el proceso de compra dentro de las organizaciones. Por ello, en este apartado se desarrollan brevemente las etapas que configuran el proceso de decisión de compra y comportamiento del consumidor final y las etapas del proceso de decisión de compra organizacional (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018).
+Es necesario conocer qué variables intervienen en el proceso de decisión de compra y qué interrelaciones se producen para lograr la respuesta del consumidor y optimizar el proceso de compra dentro de las organizaciones. Por ello, en este apartado se desarrollan brevemente las etapas que configuran el proceso de decisión de compra y comportamiento del consumidor final y las etapas del proceso de decisión de compra organizacional (Esteban-Talaya y Mondéjar-Jiménez, 2017 y Kotler y Armstrong, 2018).
 
 ::: {custom-style="Título Apartado 2"}
 El proceso de decisión de compra del consumidor final
@@ -241,7 +241,7 @@ El proceso de compra se inicia con el **reconocimiento de la necesidad** que se 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Búsqueda de información**: Un consumidor con una necesidad y con interés en un producto puede o no realizar una búsqueda de información. Si el consumidor estuviera decidido y encontrara un producto satisfactorio a mano podría comprarlo. En caso contrario, el consumidor puede almacenar la necesidad en su memoria y realizar una búsqueda de información con posterioridad.
+**Búsqueda de información**: Un consumidor con una necesidad y con interés en un producto, puede o no realizar una búsqueda de información. Si el consumidor estuviera decidido y encontrara un producto satisfactorio a mano podría comprarlo. En caso contrario, el consumidor puede almacenar la necesidad en su memoria y realizar una búsqueda de información con posterioridad.
 :::
 
 > Por ejemplo, si surge una conversación entre sus amigos o compañeros de trabajo sobre su necesidad, podría prestar atención y empezar a obtener información. Además, el consumidor puede iniciar activamente la búsqueda en otras fuentes de información: web, anuncios, etc. Con carácter general, el consumidor puede acudir a un **ámbito interno o externo** para realizar la búsqueda de información. Por tanto, se pone de manifiesto que los consumidores pueden obtener información de varias fuentes (personales, comerciales, públicas y experienciales). La influencia de estas fuentes de información varía según el tipo de producto y el tipo de comprador. Las fuentes más efectivas suelen ser las personales. La responsabilidad de los directivos de marketing de las empresas radica en identificar las fuentes de información que utilizan los consumidores para tomar sus decisiones y el grado de influencia de cada una de ellas.
