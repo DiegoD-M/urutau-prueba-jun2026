@@ -86,9 +86,9 @@ Estrategia de Comunicación Comercial Integral
 []{#_Toc628564 .anchor}9.1. Introducción y objetivos
 :::
 
-Una vez estudiado el concepto de CCI, el proceso de comunicación de la organización y cada una de las herramientas que forman el mix de la comunicación es necesario analizar y estudiar exhaustivamente las pautas y características que implica la realización de un plan de CCI para la organización.
+Una vez estudiado el concepto de CCI, el proceso de comunicación de la organización y cada una de las herramientas que forman el mix de la comunicación, es necesario analizar y estudiar exhaustivamente las pautas y características que implica la realización de un plan de CCI para la organización.
 
-Un plan de CCI implica, principalmente, la necesidad de implantar las herramientas de comunicación que la organización utilizará para conseguir sus objetivos específicos de comunicación, de manera conjunta y coherente para aumentar su efectividad. Es decir, la CCI implica que la organización transmita la misma idea y el mismo mensaje, independientemente de la herramienta de comunicación que utilice para ello. Aunque cada instrumento de comunicación tiene sus propios objetivos, es necesario que trabajen de manera coordinada para establecer una imagen positiva y fuerte de la organización en la mente del consumidor. Para ello, es preciso utilizar una estrategia creativa que sea coherente con los objetivos de comunicación propuestos, así como realizar una adecuada ejecución del mensaje de comunicación para cumplir dichos objetivos.
+Un plan de CCI implica, principalmente, la necesidad de implantar las herramientas de comunicación que la organización utilizará para conseguir sus objetivos específicos de comunicación, de manera conjunta y coherente, para aumentar su efectividad. Es decir, la CCI implica que la organización transmita la misma idea y el mismo mensaje, independientemente de la herramienta de comunicación que utilice para ello. Aunque cada instrumento de comunicación tiene sus propios objetivos, es necesario que trabajen de manera coordinada para establecer una imagen positiva y fuerte de la organización en la mente del consumidor. Para ello, es preciso utilizar una estrategia creativa que sea coherente con los objetivos de comunicación propuestos, así como realizar una adecuada ejecución del mensaje de comunicación para cumplir dichos objetivos.
 
 Los objetivos de aprendizaje de este tema son los siguientes:
 
@@ -177,15 +177,15 @@ Una razón importante para establecer los **objetivos específicos de comunicaci
 :::
 
 ::: {custom-style="Ejemplos"}
-Un plan de CCI extrae todos los elementos del mix de la comunicación. Habitualmente, el plan de comunicación se basa en estrategias claras que ayudan a las organizaciones a alcanzar sus metas y objetivos. Para ello, es necesario que las diferentes herramientas de comunicación transmitan un mensaje unificado y coherente con los objetivos propuestos por la organización. Por lo tanto, las organizaciones se enfrentan a decisiones importantes con respecto a la planificación, organización, implementación y control de su plan de CCI. En este sentido, es preciso que coordinen las diversas actividades de comunicación en un plan de comunicación establecido y organizado. De este modo, las organizaciones tienen que asignar los recursos de financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes.
+Un plan de CCI extrae todos los elementos del mix de comunicación. Habitualmente, el plan de comunicación se basa en estrategias claras que ayudan a las organizaciones a alcanzar sus metas y objetivos. Para ello, es necesario que las diferentes herramientas de comunicación transmitan un mensaje unificado y coherente con los objetivos propuestos por la organización. Por lo tanto, las organizaciones se enfrentan a decisiones importantes con respecto a la planificación, organización, implementación y control de su plan de CCI. En este sentido, es preciso que coordinen las diversas actividades de comunicación en un plan de comunicación establecido y organizado. De este modo, las organizaciones tienen que asignar los recursos de financieros que se destinarán a cada herramienta de comunicación y coordinar sus gastos para que todos los puntos de contacto reciban mensajes consistentes.
 :::
 
 ::: {custom-style="Ejemplos"}
-Las actividades de CCI se planificarán de acuerdo con el tiempo en que la organización espera alcanzar todos o algunos de sus objetivos de comunicación. Además, es preciso que las organizaciones también se aseguren de que cada una de sus actividades de comunicación represente realmente sus productos o servicios, de manera coherente. De no ser así, la organización puede confundir a los consumidores y perjudicar su imagen. Así, la organización puede evitar estas incoherencias revisando periódicamente su plan de CCI.
+Las actividades de CCI se planificarán de acuerdo con el tiempo en que la organización espera alcanzar alguno o algunos de sus objetivos de comunicación. Además, es preciso que las organizaciones también se aseguren de que cada una de sus actividades de comunicación represente realmente sus productos o servicios, de manera coherente. De no ser así, la organización puede confundir a los consumidores y perjudicar su imagen. Así, la organización puede evitar estas incoherencias revisando periódicamente su plan de CCI.
 :::
 
 ::: {custom-style="Ejemplos"}
-La realización de un plan de CCI coherente se ha vuelto cada vez una actividad más compleja debido al número de opciones, variaciones y combinaciones que la organización puede considerar. Por ejemplo, un anuncio de televisión es estrictamente un mensaje unidireccional, que puede crear conciencia y ofrecer información sobre las características y beneficios del producto. La venta personal, implica una relación bidireccional donde los vendedores pueden describir las características y atributos de sus productos o servicios. Al mismo tiempo, los consumidores pueden solicitar información más específica de los productos. Los vendedores y los consumidores potenciales pueden negociar y pueden concluir con la venta. Por lo tanto, los métodos de comunicación bidireccional son eficaces para obtener la venta del producto. De manera similar, el marketing directo y las comunicaciones interactivas mediante los medios sociales ofrecen algunas de las ventajas de las comunicaciones bidireccionales.
+La realización de un plan de CCI coherente se ha vuelto cada vez más una actividad más compleja debido al número de opciones, variaciones y combinaciones que la organización puede considerar. Por ejemplo, un anuncio de televisión es estrictamente un mensaje unidireccional, que puede crear conciencia y ofrecer información sobre las características y beneficios del producto. La venta personal, implica una relación bidireccional donde los vendedores pueden describir las características y atributos de sus productos o servicios. Al mismo tiempo, los consumidores pueden solicitar información más específica de los productos. Los vendedores y los consumidores potenciales pueden negociar y pueden concluir con la venta. Por lo tanto, los métodos de comunicación bidireccional son eficaces para obtener la venta del producto. De manera similar, el marketing directo y las comunicaciones interactivas mediante los medios sociales ofrecen algunas de las ventajas de las comunicaciones bidireccionales.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -241,11 +241,11 @@ Al establecer el plan de CCI, es necesario que los objetivos específicos de com
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Punto de referencia y grado de cambio buscado.** Para establecer los objetivos, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta, como la conciencia, el conocimiento, la imagen, las actitudes y las intenciones. Con ese punto de referencia, la organización puede determinar el grado de cambio que desea que tenga la realización de la campaña de comunicación en los consumidores. Para establecer la posición actual del mercado objetivo con respecto a las distintas etapas de respuesta, las organizaciones necesitan medidas de referencia de comportamiento anteriores de los consumidores. Para ello, habitualmente se realizan diversos estudios de mercado, obteniendo así información de cómo los consumidores han respondido con anterioridad a ese producto o servicio. En el caso de un nuevo producto o servicio, las condiciones iniciales están generalmente cerca de cero para todas las variables, por lo que no es necesario realizar una investigación inicial.
+**Punto de referencia y grado de cambio buscado:** Para establecer los objetivos, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta, como la conciencia, el conocimiento, la imagen, las actitudes y las intenciones. Con ese punto de referencia, la organización puede determinar el grado de cambio que desea que tenga la realización de la campaña de comunicación en los consumidores. Para establecer la posición actual del mercado objetivo con respecto a las distintas etapas de respuesta, las organizaciones necesitan medidas de referencia de comportamiento anteriores de los consumidores. Para ello, habitualmente se realizan diversos estudios de mercado, obteniendo así información de cómo los consumidores han respondido con anterioridad a ese producto o servicio. En el caso de un nuevo producto o servicio, las condiciones iniciales están generalmente cerca de cero para todas las variables, por lo que no es necesario realizar una investigación inicial.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Período de tiempo especificado**. Para establecer los objetivos de comunicación adecuadamente es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. Por ejemplo, si la organización persigue aumentar el conocimiento de su marca o productos, este objetivo puede ubicarse en un período corto de tiempo mediante un programa intensivo de publicidad generalizada y repetitiva. Sin embargo, si la organización quiere realizar un reposicionamiento de un producto o de su marca, este objetivo requiere un mayor período de tiempo ya que implica cambios a largo plazo en las percepciones de los consumidores.
+**Período de tiempo especificado**. Para establecer los objetivos de comunicación adecuadamente, es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. Por ejemplo, si la organización persigue aumentar el conocimiento de su marca o productos, este objetivo puede ubicarse en un período corto de tiempo mediante un programa intensivo de publicidad generalizada y repetitiva. Sin embargo, si la organización quiere realizar un reposicionamiento de un producto o de su marca, este objetivo requiere un mayor período de tiempo ya que implica cambios a largo plazo en las percepciones de los consumidores.
 :::
 
 ::: {custom-style="List Paragraph"}
@@ -348,7 +348,7 @@ Figura 2. Formas de ejecución del mensaje de comunicación. Fuente: adaptado de
 **Mensaje de venta directa**. Una de las técnicas más básicas de ejecución creativa es el mensaje de venta directa. Este tipo de anuncio se basa en una presentación directa de la información relativa al producto o servicio. La ejecución se utiliza a menudo con llamamientos informativos/racionales, donde el foco del mensaje es el producto o servicio y los beneficios que ofrece.
 :::
 
-::: {custom-style="Viñeta primer nivel"}
+::: {custom-style="Viñeta de primer nivel"}
 **Pruebas científicas o técnicas**. En ocasiones, las organizaciones ofrecen información técnica o resultados de estudios científicos o de laboratorio para respaldar sus afirmaciones publicitarias. Por ejemplo, Colgate utiliza este tipo de técnica para establecer sus campañas de comunicación exponiendo su compromiso con la prevención y la educación por la salud bucodental, así como la recomendación de la marca por numerosos odontólogos.
 :::
 
@@ -368,7 +368,7 @@ Figura 2. Formas de ejecución del mensaje de comunicación. Fuente: adaptado de
 ***Slice of life***. Un formato publicitario muy utilizado es la ejecución de *slice of life* que, generalmente, se basa en un enfoque de problema/solución. Este tipo de mensaje expone un problema o un conflicto al que los consumidores se pueden enfrentar en su vida diaria. El anuncio muestra cómo el producto o servicio que ofrece la organización puede ayudar a resolver el problema.
 :::
 
-> Habitualmente, este tipo de formato se utiliza para problemas de naturaleza personal, como la caspa, el mal aliento o el olor corporal. En este sentido, este tipo de ejecución de mensaje presenta altas críticas, ya que, en ocasiones, son considerados como artificiales, falsos o incluso ofensivos para los consumidores. Sin embargo, muchas organizaciones prefieren seguir utilizando este estilo porque creen que es efectivo para presentar una situación con la que la mayoría de los consumidores pueden relacionarse y para registrar la característica o beneficio del producto que puede ayudar a vender la marca.
+> Habitualmente, este tipo de formato se utiliza para problemas de naturaleza personal, como la caspa, el mal aliento o el mal olor corporal. En este sentido, este tipo de ejecución de mensaje presenta altas críticas, ya que, en ocasiones, son considerados como artificiales, falsos o incluso ofensivos para los consumidores. Sin embargo, muchas organizaciones prefieren seguir utilizando este estilo porque creen que es efectivo para presentar una situación con la que la mayoría de los consumidores pueden relacionarse y para registrar la característica o beneficio del producto que puede ayudar a vender la marca.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -414,14 +414,14 @@ Accede al anuncio de Pantene, ejemplo de *slice of life*, a través del aula vir
 Evaluación del plan de comunicación integral
 :::
 
-Las organizaciones pueden utilizar diversos criterios para evaluar el enfoque creativo que han decidido seguir en su plan de CCI. En algunos casos la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativa que le ayude en la evaluación. Sin embargo, el proceso de evaluación suele ser más subjetivo y basarse en **consideraciones cualitativas** como las que se presentan a continuación (Belch y Belch, 2024):
+Las organizaciones pueden utilizar diversos criterios para evaluar el enfoque creativo que han decidido seguir en su plan de CCI. En algunos casos, la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativa que le ayude en la evaluación. Sin embargo, el proceso de evaluación suele ser más subjetivo y basarse en **consideraciones cualitativas** como las que se presentan a continuación (Belch y Belch, 2024):
 
 ::: {custom-style="Viñeta primer nivel"}
-**¿El enfoque creativo es coherente con los objetivos propuestos en el plan de CCI de la organización?** Uno de los factores más importantes que se tiene que considerar al realizar la evaluación es si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI que ha establecido la organización previamente. Del mismo modo, es necesario que se transmita un mensaje unificado de acuerdo con la idea establecida.
+**¿El enfoque creativo es coherente con los objetivos propuestos en el plan de CCI de la organización?** Uno de los factores más importantes que se tiene que considerar al realizar la evaluación es si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI que ha establecido la organización previamente.. Del mismo modo, es necesario que se transmita un mensaje unificado de acuerdo con la idea establecida.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**¿El enfoque creativo utilizado es apropiado para el público objetivo?** Es preciso considerar cuidadosamente si la técnica de ejecución empleada por la organización será entendida por el público objetivo y permitirá comunicarse eficazmente con él. Así, es necesario realizar el estudio de todos los elementos que se incluyen en el anuncio y cómo el público responderá a ellos.
+**¿El enfoque creativo utilizado es apropiado para el público objetivo?** Es preciso considerar cuidadosamente si la técnica de ejecución empleada por la organización será entendida por el público objetivo y permitirá que se comunique eficazmente con él. Así, es necesario realizar el estudio de todos los elementos que se incluyen en el anuncio y cómo el público responderá a ellos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -490,7 +490,7 @@ The gap between planning and doing
 TEDx Talks (8 de enero de 2017). The gap between planning and doing \[Vídeo\]. Youtube. [[https://www.youtube.com/watch?v=AzW2iKd-ITM]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=AzW2iKd-ITM)
 :::
 
-Este vídeo de una presentación de una charla TEDx por Kirsten Rohde, profesora de Economía del Comportamiento en la Universidad Erasmus de Rotterdam, expone la brecha existente entre la planificación y la acción en todos los sentidos, desde hábitos diarios a desarrollos empresariales. En muchas ocasiones, los planes que se desarrollan no terminan de completarse. En este sentido, Kirsten Rohde intenta explicar cómo solucionar ese problema. Dada la importancia de la planificación y la acción en el plan de CCI, estas recomendaciones pueden resultar interesantes para todos los miembros implicados en el programa de comunicación.
+Este vídeo de una presentación de una charla TEDx por Kirsten Rohde, profesora de Economía del Comportamiento en la Universidad Erasmo de Rotterdam, expone la brecha existente entre la planificación y la acción en todos los sentidos, desde hábitos diarios a desarrollos empresariales. En muchas ocasiones, los planes que se desarrollan no terminan de completarse. En este sentido, Kirsten Rohde intenta explicar cómo solucionar ese problema. Dada la importancia de la planificación y la acción en el plan de CCI, estas recomendaciones pueden resultar interesantes para todos los miembros implicados en el programa de comunicación.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -538,14 +538,14 @@ La afirmación es verdadera. Para establecer un plan de CCI eficaz y eficiente, 
 >
 > C. Los objetivos de comunicación son la base del proceso de planificación y el desarrollo del plan de CCI.
 >
-> \_ D. Los objetivos de comunicación son equivalentes a los objetivos de marketing.
+> \_ D. Los objetivos de comunicación no son equivalentes a los objetivos de marketing.
 
 ::: {custom-style="Feedback"}
 Los objetivos de comunicación evolucionan a partir del plan general de marketing de la organización y están fijados en los objetivos de marketing de la organización. Por tanto, es necesario destacar que los objetivos de comunicación no son los mismos que los objetivos de marketing, aunque muchas organizaciones tienden a tratarlos como sinónimos.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Entre los principales objetivos que tiene la organización al desarrollar el plan de CCI, el objetivo de (…) consiste en desarrollar una disposición mental en el consumidor para comprar el producto o servicio de la organización.
+Entre los principales objetivos que tiene la organización al desarrollar el plan de CCI, el objetivo de consiste en desarrollar una disposición mental en el consumidor para comprar el producto o servicio de la organización.
 :::
 
 > A. Concienciación.
@@ -570,7 +570,7 @@ El objetivo de convicción trata de desarrollar una disposición mental en el co
 >
 > C. Para establecer los objetivos de comunicación, es necesario que la organización conozca el estado actual del público objetivo en relación con las variables de la jerarquía de respuesta.
 >
-> \_ D. Los objetivos de comunicación no necesitan una especificación del tiempo que se necesitan para que se cumplan, ya que no afecta a su implantación en el plan de CCI.
+> \_ D. Los objetivos de comunicación no necesitan una especificación del tiempo que se necesita para que se cumplan, ya que no afecta a su implantación en el plan de CCI.
 
 ::: {custom-style="Feedback"}
 Para establecer los objetivos de comunicación adecuadamente, es recomendable especificar el período de tiempo que se necesita para que se cumplan. Este período de tiempo puede variar dependiendo de la situación a la que se enfrenta la organización y el tipo de respuesta que busca. 
@@ -582,7 +582,7 @@ Para establecer los objetivos de comunicación adecuadamente, es recomendable es
 
 > A. Iluminación.
 >
-> \_ B. Inmersión.
+> B. Inmersión.
 >
 > C. Asimilación.
 >
@@ -596,7 +596,7 @@ Los cinco pasos correspondientes al modelo de Young del proceso creativo siguen 
 El proceso de cocreación, en la implantación de una estrategia creativa en el plan de CCI, hace referencia al proceso mediante el cual los propios consumidores ayudan a las organizaciones a aumentar su creatividad ofreciéndoles diversas ideas para la comunicación de su producto o servicio.
 :::
 
-> \_ A. Verdadero.
+> A. Verdadero.
 >
 > B. Falso.
 
@@ -608,7 +608,7 @@ La afirmación es verdadera porque así aparece recogido por distintos estudios.
 (…) es una forma de ejecución del mensaje de comunicación que consiste en mostrar las ventajas del producto o servicio en una situación real.
 :::
 
-> \_ A. La demostración.
+> A. La demostración.
 >
 > B. Las pruebas científicas o técnicas.
 >
@@ -637,7 +637,7 @@ Un formato publicitario muy utilizado es la ejecución de *slice of life*, que g
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Para evaluar la efectividad del plan de CCI, las valoraciones cuantitativas, como los resultados obtenidos mediante encuestas realizadas al consumidor, son más apropiadas que las valoraciones cualitativas, como comprobar si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI establecidos por la organización.
+Para evaluar la efectividad del plan de CCI, las valoraciones cuantitativas, como los resultados obtenidos mediante encuestas realizadas a los consumidores, son más apropiadas que las valoraciones cualitativas, como comprobar si la estrategia creativa y el estilo de ejecución son consistentes con los objetivos de CCI establecidos por la organización.
 :::
 
 > A. Verdadero.
@@ -645,5 +645,5 @@ Para evaluar la efectividad del plan de CCI, las valoraciones cuantitativas, com
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, aunque en algunos casos, la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativa que le ayude en la evaluación, el proceso de evaluación en el plan de CCI suele ser más subjetivo y basarse en consideraciones más cualitativas.
+La afirmación es falsa porque, aunque en algunos casos, la organización puede realizar cuestionarios a los consumidores para obtener información de tipo cuantitativo que le ayude en la evaluación, el proceso de evaluación en el plan de CCI suele ser más subjetivo y basarse en consideraciones más cualitativas.
 :::
