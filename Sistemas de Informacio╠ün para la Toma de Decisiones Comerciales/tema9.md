@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 9
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Gestión de proyectos e informes
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -18,15 +18,15 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Nº Tema"}
 Tema 9
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Gestión de proyectos e informes
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Sistemas de Información para la Toma de Decisiones Comerciales
 :::
 
@@ -78,7 +78,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Secciones Nivel"}
+::: {custom-style="Secciones por Nivel"}
 []{#_Toc122598447 .anchor}Ideas clave
 :::
 
@@ -119,7 +119,7 @@ El **tiempo** es la cantidad de tiempo requerido para completar el proyecto. La 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-El **coste** se basa en el tiempo necesario para completar un proyecto multiplicado por el coste de los recursos humanos necesarios para completarlo. Los costes del proyecto de sistemas de información también incluyen el coste del *hardware,* *software* y espacio de trabajo. Los responsables del proyecto desarrollan un presupuesto para el proyecto y monitoriza los gastos.
+El **coste** se basa en el tiempo necesario para completar un proyecto multiplicado por el coste de los recursos humanos necesarios para completarlo. Los costes del proyecto de sistemas de información también incluyen el coste del *hardware,* *software* y espacio de trabajo. Los responsables del proyecto desarrollan un presupuesto para el proyecto y monitorean los gastos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -130,9 +130,9 @@ La **calidad** es un indicador de cómo el resultado final de un proyecto satisf
 El **riesgo** se refiere a problemas potenciales que amenazarían el éxito de un proyecto. Estos posibles problemas pueden impedir que un proyecto alcance sus objetivos aumentando el tiempo y el coste, disminuyendo la calidad de los resultados del proyecto o impidiendo que el proyecto se complete. El apartado Principales factores de riesgo en la gestión de proyectos describe los factores de riesgo más importantes para los sistemas de información.
 :::
 
-Para identificar los proyectos de sistemas de información que proporcionarán el mayor valor comercial, las organizaciones necesitan **desarrollar un plan de sistemas de información que apoye su plan general de negocios** y en el que se incorporen sistemas estratégicos en la planificación. El plan contiene los objetivos, la justificación, los sistemas y la situación actual, los nuevos desarrollos que considerar, la estrategia de utilización, el plan de implementación y el presupuesto. En la Figura 1 se identifican las cinco fases principales en el proceso de gestión de proyectos: iniciación, planificación, ejecución, control y cierre.
+Para identificar los proyectos de sistemas de información que proporcionarán el mayor valor comercial, las organizaciones necesitan **desarrollar un plan de sistemas de información que apoye su plan general de negocios** y en el que se incorporen sistemas estratégicos en la planificación. El plan contiene los objetivos, la justificación, los sistemas y la situación actual, los nuevos desarrollos que se consideran, la estrategia de utilización, el plan de implementación y el presupuesto. En la Figura 1 se identifican las cinco fases principales en el proceso de gestión de proyectos: iniciación, planificación, ejecución, control y cierre.
 
-El proyecto mejor planificado, ejecutado y controlado puede considerarse un fracaso si se ejecuta mal. De este modo, se debe prestar especial atención en la implementación de sistemas.
+El proyecto mejor planificado, ejecutado y controlado puede considerarse un fracaso si se ejecuta mal. De este modo, se debe prestar especial atención a la implementación de sistemas.
 
 ![](tema9_media/image1.png){height="3.6850393700787403in" width="3.940944881889764in"}
 
@@ -157,7 +157,7 @@ Figura 1. Fases de gestión de un proyecto. Fuente: adaptado de Laudon y Laudon,
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Cierre.** Esta última fase del proceso de gestión de proyectos se centra en realizar un proyecto con éxito. El comienzo del fin de un proyecto es la **implantación e instalación de todos los entregables** del proyecto. El siguiente paso es la **reasignación formal de los recursos** del proyecto a otros proyectos o roles de trabajo. El paso final en esta fase es **revisar la documentación final y publicar el informe final** del proyecto.
+**Cierre.** Esta última fase del proceso de gestión de proyectos se centra en finalizar un proyecto con éxito. El comienzo del fin de un proyecto es la **implantación e instalación de todos los entregables** del proyecto. El siguiente paso es la **reasignación formal de los recursos** del proyecto a otros proyectos o roles de trabajo. El paso final en esta fase es **revisar la documentación final y publicar el informe final** del proyecto.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -186,7 +186,7 @@ Una actividad importante durante la fase de implementación del sistema de gesti
 
 Las organizaciones pueden utilizar un **sistema de puntuación** cuando hay varias propuestas que compiten entre sí para una adquisición de *hardware* o *software,* asignando a cada uno de los factores una serie de puntos en función de su adecuación a las especificaciones del usuario. Por otro lado, se debe demostrar y evaluar su rendimiento. Pueden utilizarse **servicios de información de *hardware* y *software* independientes** (como Datapro y Auerbach) para obtener información y evaluaciones detalladas de las especificaciones. Con frecuencia, la opinión de otros usuarios es la mejor fuente de información necesaria para evaluar a los fabricantes y proveedores.
 
-En ocasiones, las empresas evalúan el *hardware* y *software* propuesto **requiriendo pruebas.** Por ejemplo, *benchmarking* simula el procesamiento de trabajos en varios ordenadores y evalúa sus resultados. Así, los usuarios pueden evaluar los resultados de las pruebas para determinar qué dispositivo de *hardware* o paquete de *software* muestra las mejores características de rendimiento. Cuando se evalúa el *hardware* necesario para una nueva aplicación empresarial se considera conveniente analizar las **características físicas y de rendimiento específicos** de cada sistema informático o componente periférico que se vaya a adquirir. Por otro lado, los factores de rendimiento, coste, confianza, disponibilidad, compatibilidad, tecnología, ergonomía y soporte se examinan para evaluar las adquisiciones de *software* propuestas.
+En ocasiones, las empresas evalúan el *hardware* y *software* propuesto **requiriendo pruebas.** Por ejemplo, *benchmarking* simula el procesamiento de trabajos en varios ordenadores y evalúa sus resultados. Así, los usuarios pueden evaluar los resultados de las pruebas para determinar qué dispositivo de *hardware* o paquete de *software* muestra las mejores características de rendimiento. Cuando se evalúa el *hardware* necesario para una nueva aplicación empresarial se considera conveniente analizar las **características físicas y de rendimiento específico** de cada sistema informático o componente periférico que se vaya a adquirir. Por otro lado, los factores de rendimiento, coste, confianza, disponibilidad, compatibilidad, tecnología, ergonomía y soporte se examinan para evaluar las adquisiciones de *software* propuestas.
 
 La mayoría de los proveedores de productos de *hardware* y *software,* así como otras organizaciones, ofrecen una variedad de servicios de sistemas de información a usuarios finales y organizaciones. Los ejemplos incluyen la asistencia en el desarrollo de un sitio web de la organización, la instalación o conversión de nuevo *hardware* y *software,* la formación de los empleados y el mantenimiento del *hardware.* Otros tipos de servicios de tecnologías de la información que necesita una empresa pueden subcontratarse a una empresa externa por un precio negociado como el diseño de sistemas, la programación de contratos y los servicios de consultoría. En la Figura 3 se presentan los principales factores de evaluación de *hardware* y *software.*
 
@@ -202,9 +202,9 @@ Figura 3. Principales factores de evaluación de *hardware* y *software.* Fuente
 
 Como se ha presentado previamente, la implementación se refiere a todo el proceso de cambio organizacional que rodea la introducción de un nuevo SI. Los principales elementos considerados en la implementación exitosa de un nuevo sistema empresarial se centran en las pruebas, la conversión de datos, la documentación y la formación.
 
-Las **pruebas del sistema** pueden incluir pruebas y depuración de *software,* pruebas de rendimiento del sitio web y pruebas de nuevo *hardware.* Una parte importante de las pruebas es la revisión de prototipos de pantallas, informes y otros resultados. Además, los usuarios finales de los sistemas propuestos deben revisar los prototipos para detectar posibles errores. Estas pruebas no deben realizarse solo durante la etapa de implementación del sistema, sino a lo largo de todo el proceso de desarrollo del sistema.
+Las **pruebas del sistema** pueden incluir pruebas y depuración de *software,* pruebas de rendimiento del sitio web y pruebas de nuevo *hardware.* Una parte importante de las pruebas es la revisión de prototipos de pantallas, informes y otros resultados. Además, los usuarios finales de los sistemas propuestos deben revisar los prototipos para detectar posibles errores. Estas pruebas no deben realizarse sólo durante la etapa de implementación del sistema, sino a lo largo de todo el proceso de desarrollo del sistema.
 
-Una de las actividades de implementación más importantes que se requieren cuando se instala un nuevo *software* es la **conversión de datos.** Por ejemplo, la instalación de nuevos paquetes de *software* puede requerir la conversión a nuevos formatos de datos. Otras actividades de conversión de datos que normalmente se requieren incluyen la corrección de datos incorrectos, el filtrado de datos no deseados, la consolidación de datos de varias bases de datos y la organización de datos en nuevos subconjuntos de datos, como bases de datos, *data marts* y *data warehouse.*
+Una de las actividades de implementación más importantes que se requieren cuando se instala un nuevo *software* es la **conversión de datos.** Por ejemplo, la instalación de nuevos paquetes de *software* puede requerir la conversión a nuevos formatos de datos. Otras actividades de conversión de datos que normalmente se requieren incluyen la corrección de datos incorrectos, el filtrado de datos no deseados, la consolidación de datos de varias bases de datos y la organización de datos en nuevos subconjuntos de datos, como bases de datos, *data marts* y *data warehouses.*
 
 Durante la fase de diseño, los analistas crean un diccionario de datos que no solo describe los diversos elementos de datos contenidos en el nuevo sistema, sino que también especifica las conversiones necesarias del sistema antiguo. En algunos casos, solo se modifica el nombre del elemento de datos. En otros casos, se cambia el formato real de los datos, por lo que es necesario escribir una aplicación de conversión para filtrar los datos antiguos y ponerlos en el nuevo formato. Otro problema es el tiempo necesario para transferir los datos de los archivos de datos antiguos a los archivos del nuevo sistema. Sin embargo, es posible que el nuevo sistema haya sido diseñado para utilizar los archivos de datos existentes, especialmente en situaciones en las que un nuevo sistema está reemplazando a un sistema anterior que es bastante antiguo.
 
@@ -230,7 +230,7 @@ Dentro de esta estrategia, **el sistema antiguo y el nuevo se ejecutan simultán
 
 **Conversión piloto**
 
-En algunas situaciones, **el nuevo sistema puede instalarse en múltiples ubicaciones** como, por ejemplo, en sucursales bancarias o puntos de venta minorista. En otros casos, la conversión puede planificarse desde una perspectiva geográfica. Cuando existen estos tipos de escenarios, existe la posibilidad de utilizar una estrategia de conversión piloto. Este enfoque permite la conversión al nuevo sistema utilizando un método directo o paralelo en una sola ubicación. La ventaja de este enfoque es que se puede seleccionar la ubicación que mejor represente las condiciones en toda la organización, pero también puede ser menos arriesgada en términos de pérdida de tiempo o en retrasos de procesamiento. Una vez finalizada la instalación en el sitio piloto se puede evaluar el proceso y realizar cualquier cambio en el sistema para evitar que los problemas encontrados en el sitio piloto vuelvan a ocurrir en las instalaciones restantes. Este enfoque también puede ser necesario si los sitios o lugares individuales tienen ciertas características únicas que hacen inviable un enfoque directo o paralelo.
+En algunas situaciones, **el nuevo sistema puede instalarse en múltiples ubicaciones** como, por ejemplo, en sucursales bancarias o puntos de venta minoristas. En otros casos, la conversión puede planificarse desde una perspectiva geográfica. Cuando existen estos tipos de escenarios, existe la posibilidad de utilizar una estrategia de conversión piloto. Este enfoque permite la conversión al nuevo sistema utilizando un método directo o paralelo en una sola ubicación. La ventaja de este enfoque es que se puede seleccionar la ubicación que mejor represente las condiciones en toda la organización, pero también puede ser menos arriesgada en términos de pérdida de tiempo o en retrasos de procesamiento. Una vez finalizada la instalación en el sitio piloto se puede evaluar el proceso y realizar cualquier cambio en el sistema para evitar que los problemas encontrados en el sitio piloto vuelvan a ocurrir en las instalaciones restantes. Este enfoque también puede ser necesario si los sitios o lugares individuales tienen ciertas características únicas que hacen inviable un enfoque directo o paralelo.
 
 **Conversión gradual**
 
@@ -262,7 +262,7 @@ Control de los factores de riesgo
 
 Se han desarrollado varias metodologías de gestión de proyectos, recopilación de requisitos y planificación para categorías específicas de problemas de implementación. También se han diseñado estrategias para asegurar que los usuarios desempeñen un rol apropiado durante todo el período de implementación y para gestionar el proceso de cambio organizacional. No todos los aspectos del proceso de implementación pueden ser fácilmente controlados o planificados. Sin embargo, la anticipación de problemas potenciales de implementación y la aplicación de estrategias correctivas apropiadas pueden aumentar las posibilidades de éxito del sistema.
 
-Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían de beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
+Un paso importante en la gestión del riesgo del proyecto consiste en identificar **la naturaleza y el nivel de riesgo** al que se enfrenta el proyecto. Los ejecutores pueden controlar cada proyecto con las herramientas y los enfoques de gestión de riesgos adaptados a su nivel de riesgo. Los proyectos con tecnología compleja para que los usuarios la dominen deberían beneficiarse de las herramientas de integración interna. El éxito de estos proyectos depende de la capacidad de gestión de su complejidad técnica. Así, los responsables del proyecto deberían ser capaces de anticiparse a los problemas y desarrollar relaciones de trabajo fluidas entre un equipo predominantemente técnico.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122598453 .anchor}9.6. Referencias bibliográficas
@@ -300,7 +300,7 @@ Este artículo señala la importancia de utilizar sistemas colaborativos para la
 Lascola, M. (20 de febrero de 2018). Three strategies for implementing a successful technology shift. *Forbes*. [[https://www.forbes.com/sites/forbeshumanresourcescouncil/2018/02/20/three-strategies-for-implementing-a-successful-technology-shift/#7d01975a3e62]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/forbeshumanresourcescouncil/2018/02/20/three-strategies-for-implementing-a-successful-technology-shift/#7d01975a3e62)
 :::
 
-Este artículo analiza una serie de enfoques que las organizaciones tienen que considerar cuando introducen una nueva tecnología o realizan una transformación de las tecnologías de la información. El objetivo final de la implementación de una estrategia sostenible es la adopción sin ningún tipo de problema de la nueva tecnología por parte de todos los equipos involucrados.
+Este artículo analiza una serie de enfoques que las organizaciones tienen que considerar cuando introducen una nueva tecnología o realizan una transformación de las tecnologías de la información. El objetivo final de la implementación de una estrategia sostenible es la adopción sin ningún problema de la nueva tecnología por parte de todos los equipos involucrados.
 
 ::: {custom-style="Título A fondo"}
 *Three ways to create a work culture that brings out the best in employees*
@@ -332,7 +332,7 @@ La gestión de proyectos de sistemas de información debe abordar las siguientes
 >
 > B. Alcance.
 >
-> \_ C. Envergadura.
+> \_ C. Coste.
 >
 > D. Tiempo.
 
@@ -394,7 +394,7 @@ Las organizaciones formalizan los requisitos de *hardware* y *software* en un do
 
 > A. Desempeño.
 >
-> \_ B. Seguridad.
+> \_ B. Coste.
 >
 > C. Coste.
 >
@@ -453,7 +453,7 @@ La actividad más costosa se produce una vez finalizada la implementación del s
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, mayor será el riesgo que conlleva el proyecto.
+Cuanto menor sea el proyecto, el tamaño del personal de ejecución, el tiempo asignado para la ejecución y el número de unidades organizacionales afectadas, menor será el riesgo que conlleva el proyecto.
 :::
 
 > A. Verdadero.
