@@ -158,7 +158,7 @@ El **conocimiento** es una mezcla de información, experiencia, valores y *know-
 Figura 1. Datos, información y conocimiento. Fuente: adaptado de Ingram et al., 2015.
 :::
 
-En **segundo lugar,** no se debe confundir el concepto de inteligencia de negocio con las bases de datos o el almacenamiento de grandes cantidades de datos de información. Tampoco existe una correspondencia directa entre la inteligencia de negocio y el *software* de recogida y análisis de datos. El ***software* de gestión empresarial** es una herramienta que **nutre el desarrollo** de la inteligencia de negocio. Algunos de los *software* más populares en este ámbito son los dedicados a la planificación de los recursos de la organización (*Enterprise Resource Planning* o ERP), el *software* de gestión de relaciones con los clientes (*Customer Relationship Management* o CRM) o el *software* para la administración de la cadena de suministro (*Supply Relationship Management* o SRM).
+En **segundo lugar,** no se debe confundir el concepto de inteligencia de negocio con las bases de datos o el almacenamiento de grandes cantidades de datos y de información. Tampoco existe una correspondencia directa entre la inteligencia de negocio y el *software* de recogida y análisis de datos. El ***software* de gestión empresarial** es una herramienta que **nutre el desarrollo** de la inteligencia de negocio. Algunos de los *software* más populares en este ámbito son los dedicados a la planificación de los recursos de la organización (*Enterprise Resource Planning* o ERP), el *software* de gestión de relaciones con los clientes (*Customer Relationship Management* o CRM) o el *software* para la administración de la cadena de suministro (*Supply Relationship Management* o SRM).
 
 En **tercer lugar,** es posible identificar el propio ***software* para la inteligencia de negocio** (*software* BI) que, aunque basa su funcionamiento en la información que se recoge a través del ***software* de gestión empresarial** (ERP, CRM, SRM), también puede incorporar **datos publicados externamente a la empresa.** Su objetivo es el análisis integrado de toda esta información para ofrecer criterios de decisión; es decir, el *software* BI trata de **estructurar toda la información** de la empresa **y presentarla** en un formato que sea fácil de manejar y de interpretar. Para ello, muchas veces se genera nueva información mediante **algoritmos o predicciones.**
 
@@ -183,7 +183,7 @@ Apoyo a los procesos de negocio a **nivel estratégico para obtener ventajas com
 Algunas de las **ventajas** derivadas de utilizar la inteligencia de negocios son las siguientes:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Incremento de la eficiencia:** al contar con los datos de manera accesible y ágil, se puede generar información de valor centralizada para aprovecharla en la toma de decisiones.
+**Mejora de la eficiencia:** al contar con los datos de manera accesible y ágil, se puede generar información de valor centralizada para aprovecharla en la toma de decisiones.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -304,7 +304,7 @@ Se pueden identificar dos formas principales de almacenamiento y tratamiento de 
 **ELT *(Extract-Load-Transform):*** este proceso se diferencia del anterior en que, una vez extraídos los datos de las fuentes correspondientes, en vez de tratarse en función de unos parámetros concretos, se almacenan en bruto *(raw)* y se tratan en tiempo real en función del tipo de solicitudes que el usuario realice en las aplicaciones de visualización de los datos.
 :::
 
-Este tipo de tratamiento es más moderno que el *data wharehouse,* trabaja con datos que no son estructurados y, al trabajar en tiempo real según las peticiones, necesita mucho más poder de computación.
+Este tipo de tratamiento es más moderno que el *data wharehouse,* trabaja con datos no estructurados y, al trabajar en tiempo real según las peticiones, necesita mucho más poder de computación.
 
 ![](tema3_media/image4.png){width="5.406944444444444in" height="2.9402777777777778in"}
 
@@ -340,7 +340,7 @@ Por tanto, una buena integración de los sistemas de información transaccional,
 
 El uso de inteligencia artificial con los datos que aporta el sistema concreto de CRM permitirá, además, aprender de las interacciones y datos del cliente, para prever sus necesidades, identificar oportunidades y priorizar los mejores *leads.* Los equipos de atención al cliente tendrán instrumentos para desarrollar un comportamiento proactivo, por ejemplo: respondiendo a preguntas frecuentes en una comunidad de clientes antes de que se tornen en reclamaciones. Se podrán crear **recorridos predictivos** para todos los clientes, personalizando experiencias como nunca antes.
 
-La inteligencia de negocio integrada con el SRM contribuye a desarrollar **cadenas de suministro** que funcionan de forma transparente y más eficiente. Aunque la idea de una cadena de suministro completamente autónoma es aún muy lejana, la inteligencia de negocio permite aumentar, complementar, asistir, predecir, mejorar y medir el desempeño optimizando tiempos y recursos para obtener mayor productividad en el aprovisionamiento y en las relaciones con los proveedores.
+La inteligencia de negocio integrada con el SRM contribuye a desarrollar **cadenas de suministro** que funcionan de forma transparente y más eficiente. Aunque la idea de una cadena de suministro completamente autónoma es aún muy lejana,, la inteligencia de negocio permite aumentar, complementar, asistir, predecir, mejorar y medir el desempeño optimizando tiempos y recursos para obtener mayor productividad en el aprovisionamiento y en las relaciones con los proveedores.
 
 ::: {custom-style="Título Apartado 2"}
 CRM como estrategia de negocio
@@ -350,7 +350,7 @@ Aunque el CRM se estudia en profundidad en la asignatura dedicada a este, en est
 
 La decisión de implantar o no este tipo de estrategia es un proceso delicado y que puede marcar el futuro de la empresa. Por ello, antes de iniciar su implantación deberemos llevar a cabo un **análisis profundo del propio proyecto,** partiendo de la idea de que no todas las empresas lo necesitan y, dentro de las que sería adecuado implantarlo, no todas lo necesitan con la misma amplitud.
 
-Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida muy presente a la hora de tomar la decisión final.
+Este análisis no es más que un paso previo y necesario que no debemos obviar y que constituye realizar un análisis de **viabilidad** del propio proyecto, cuya conclusión deberá ser considerada y tenida muy en cuenta a la hora de tomar la decisión final.
 
 En un principio, a la hora de evaluar la necesidad o no de este tipo de proyectos es necesario **identificar y analizar** los siguientes elementos:
 
@@ -364,14 +364,14 @@ Los **costes** en los que vamos a incurrir, ya sean directos, indirectos o recur
 
 > Desde el punto de vista económico, la decisión de llevar a cabo o no este tipo de proyectos dependerá de la relación **beneficios vs. costes;** es decir, si los beneficios que se obtienen superan los costes derivados de su desarrollo. En este sentido, la ecuación no es fácil de realizar, puesto que, si bien los costes son cuantificables de una manera más o menos sencilla, la cuantificación económica de algunos de los beneficios no resulta sencilla (¿cómo impacta, desde el punto de vista monetario, una mejora notable en la satisfacción de nuestros clientes?).
 >
-> Desde el punto de vista organizativo, implantar este tipo de estrategia acarrea cambios de gran calado que no finalizan a corto plazo, sino que, en el caso de grandes empresas multinacionales, se pueden dilatar durante años. Estos cambios son relativos tanto al **factor humano** (selección de nuevos perfiles de empleados o consultoría externa que desarrolle el propio proceso de implantación) como a la **reestructuración** de las distintas áreas (lo que conlleva la redefinición de las funciones y una readecuación de las personas a sus nuevas funciones) o a los **procesos internos** (no solo operativos, sino también relacionados con la formación recibida por los empleados relativa a sus nuevas funciones, nuevas herramientas informáticas, etc.).
+> Desde el punto de vista organizativo, implantar este tipo de estrategia acarrea cambios de gran calado que no se finalizan a corto plazo, sino que, en el caso de grandes empresas multinacionales, se pueden dilatar durante años. Estos cambios son relativos tanto al **factor humano** (selección de nuevos perfiles de empleados o consultoría externa que desarrolle el propio proceso de implantación) como a la **reestructuración** de las distintas áreas (lo que conlleva la redefinición de las funciones y una readecuación de las personas a sus nuevas funciones) o a los **procesos internos** (no solo operativos, sino también relacionados con la formación recibida por los empleados relativa a sus nuevas funciones, nuevas herramientas informáticas, etc.).
 
 ::: {custom-style="Viñeta primer nivel"}
-Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de su conocimiento desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos podrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
+Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cabo el proceso de implantación. La posibilidad de evitarlos parte de la premisa de que se conoce desde el inicio, pudiendo así tomar previamente las acciones correctoras necesarias para evitarlos. Es evidente que conocer estos riesgos o errores nos podrá en una situación ideal a la hora de implantar con éxito esta estrategia. Con respecto a los errores que usualmente se cometen en este tipo de proyectos, se pueden clasificar en cuatro grandes dimensiones:
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores estratégicos:** hay empresas que ponen en marcha una estrategia CRM sin haber diseñado previamente la estrategia de relación que van a llevar a cabo con sus clientes y sin definir claramente la propuesta de valor que van a comunicar.
+**Errores estratégicos:** hay empresas que ponen en marcha una estrategia CRM sin haber diseñado previamente la estrategia de relación que van a llevar a cabo con sus clientes y sin haber definido claramente la propuesta de valor que van a comunicar.
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
@@ -383,7 +383,7 @@ Los **posibles errores o peligros** que debemos evitar a la hora de llevar a cab
 :::
 
 ::: {custom-style="Viñeta segundo nivel"}
-**Errores en la estrategia de *marketing* y comercial:** la empresa no tiene en consideración los distintos procesos de comunicación que hay que implantar para evitar la saturación de los clientes, haciendo desaparecer la relevancia de nuestros mensajes entre un sinfín de mensajes enviados sin ningún tipo de planificación.
+**Errores en la estrategia de *marketing* y comercial:** la empresa no tiene en consideración los distintos procesos de comunicación que hay que implantar para evitar la saturación de los clientes, lo que hace desaparecer la relevancia de nuestros mensajes entre un sinfín de mensajes enviados sin ningún tipo de planificación.
 :::
 
 De manera esquemática, los **aspectos adicionales a estos errores** se muestran en la Figura 3:
@@ -401,27 +401,27 @@ Por último, desde el punto de vista del propio análisis de viabilidad de este 
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficios. En otro caso, será un obstáculo difícilmente salvable.
+**Informar y atraer:** si la empresa, así como sus productos o servicios, tiene una posición relevante en el mercado, el CRM será beneficioso. En otro caso, será un obstáculo difícilmente salvable.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Generar ventas:** si existen importantes dificultades internas que constituyan una dificultad insalvable, será motivo suficiente para desechar esta opción.
+**Generar ventas:** si existen importantes dificultades internas que constituyan dificultades insalvables, será motivo suficiente para desechar esta opción.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
+**Satisfacer las necesidades de los clientes:** si la empresa está orientada al producto y no al cliente,, la posibilidad de cambio o no en esta orientación será un aspecto que tener presente a la hora de tomar una decisión.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Fidelizar a los clientes:** si por razones de negocio existen o no razones por las que los clientes puedan o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
+**Fidelizar a los clientes:** si por razones de negocio los clientes pueden o no repetir la compra realizada, deberemos plantearnos la necesidad real de este tipo de estrategias.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea la posibilidad de desarrollar a los clientes en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
+**Desarrollar a los clientes:** una estrategia CRM es más útil cuanto más probable sea que los clientes puedan ser desarrollados en el entorno de nuestro negocio. Si esta posibilidad no existe, no tendrá sentido emprender este camino.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes, convencidos de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
+**Crear vínculos con los clientes:** la posibilidad de crear apóstoles, una comunidad de clientes convencida de la utilidad que nuestra marca tiene en la consecución de sus objetivos será un elemento importante a la hora de tomar una decisión positiva.
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -444,11 +444,11 @@ Aunque la tecnología avanza muy rápidamente, a continuación, vamos a repasar 
 HubSpot
 :::
 
-Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco gracias a su facilidad de uso. Es una herramienta muy intuitiva en la que destaca la automatización y la personalización del uso de la herramienta.
+Aunque HubSpot es un CRM relativamente nuevo en el mercado, se ha hecho un hueco gracias a su facilidad de uso. Es una herramienta muy intuitiva en la que destaca la automatización y la personalización de la herramienta.
 
 Cuenta con una plataforma de soporte técnico, centro de conocimiento y certificaciones.
 
-Está más enfocado a negocios pequeños y medianos. Esta herramienta es gratuita, pero para tener acceso a funcionalidades más avanzadas, necesitaremos la versión *premium.*
+Está más enfocado a negocios pequeños y medianos.. Esta herramienta es gratuita, pero para tener acceso a funcionalidades más avanzadas, necesitaremos la versión *premium.*
 
 ::: {custom-style="Título Apartado 2"}
 Salesforce
@@ -474,7 +474,7 @@ Zoho tiene una mayor presencia en Estados Unidos y su principal fortaleza es la 
 Dynamics 365 de Microsoft
 :::
 
-Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en finanzas y operaciones.
+Este CRM está dirigido a empresas más grandes y especialmente al uso por parte de directivos y puestos de gerencias. Destaca por su enfoque en las finanzas y las operaciones.
 
 La interfaz es completa y poco intuitiva, aunque una de sus grandes ventajas es que está integrada con el resto del *software* de Microsoft.
 
@@ -494,7 +494,7 @@ Este CRM funciona en la nube y está especialmente enfocado en mejorar la produc
 
 Además de las funciones básicas de almacenamiento de datos, ofrece la posibilidad de personalizar el *dashboard* de cada uno de los usuarios y sistematizar las diferentes fases que deben seguir para conseguir la venta.
 
-Comparado con otros CRM más modernos, su interfaz se ha quedado obsoleta.
+Comparada con otros CRM más modernos, su interfaz se ha quedado obsoleta.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc122080915 .anchor}3.6. Referencias bibliográficas
@@ -538,10 +538,10 @@ Aaser, M., Kanagasabai, K., Roth, M. y Tavakoli, A. (23 de noviembre de 2020). F
 
 En este artículo, McKinsey pone de manifiesto la importancia del dato dentro de las compañías como palanca para crear ventaja competitiva y cómo la COVID ha acelerado el desarrollo de la estrategia de datos en el tejido empresarial.
 
-Tres áreas en las que el ecosistema del dato ofrece valor a las empresas son:
+Tres áreas en las que el ecosistema de datos ofrece valor a las empresas son:
 
 ::: {custom-style="Viñeta primer nivel"}
-El crecimiento: el análisis de datos puede proveer de mayor visibilidad ante oportunidades en el mercado.
+El crecimiento: el análisis de datos puede proporcionar mayor visibilidad ante oportunidades en el mercado.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -562,7 +562,7 @@ McKinsey nos muestra los diferentes tipos de ecosistemas de datos que existen en
 Muniswamaiah, M., Agerwala, T. y Tappert, C. (2019). Big data in cloud computing review and opportunities. *International Journal of Computer Science & Information Technology, 11*(4), 43-57. [[https://aircconline.com/ijcsit/V11N4/11419ijcsit04.pdf]{.hyperlink custom-style="Hyperlink"}](https://aircconline.com/ijcsit/V11N4/11419ijcsit04.pdf)
 :::
 
-El gran volumen de los datos que genera la actividad empresarial, que crece exponencialmente, no puede ser almacenado en bases de datos convencionales. En muchos casos estos grandes datos requieren, además, un preprocesamiento para convertir los datos en bruto en un conjunto de datos limpios y factibles para su análisis. La computación en la nube ha mejorado la capacidad de procesamiento, la accesibilidad, la escalabilidad, la seguridad, la virtualización de los recursos y la integración de las bases de datos, junto con la reducción de los costes de la infraestructura. El principal objetivo de este trabajo es proporcionar un análisis detallado de las oportunidades y los desafíos de la computación en la nube y favorecer la comprensión de cómo gestionar este recurso en las empresas.
+El gran volumen de los datos que genera la actividad empresarial, que crece exponencialmente, no puede ser almacenado en bases de datos convencionales. En muchos casos, estos grandes datos requieren, además, un preprocesamiento para convertir los datos en bruto en un conjunto de datos limpios y factibles para su análisis. La computación en la nube ha mejorado la capacidad de procesamiento, la accesibilidad, la escalabilidad, la seguridad, la virtualización de los recursos y la integración de las bases de datos, junto con la reducción de los costes de la infraestructura. El principal objetivo de este trabajo es proporcionar un análisis detallado de las oportunidades y los desafíos de la computación en la nube y favorecer la comprensión de cómo gestionar este recurso en las empresas.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -701,7 +701,7 @@ Las plataformas modernas de datos *(moderm data platform)* basan todo su funcion
 > D. flexibilidad.
 
 ::: {custom-style="Feedback"}
-Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: StitchData, Blendo o Alooma.
+Cualquier plataforma de datos ya dispone de diferentes mecanismos para facilitar el acceso y consumo de los datos que gestiona mediante la sincronización y automatización de las fuentes de datos. Algunos ejemplos de aplicaciones son: Stitch Data, Blendo o Alooma.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
