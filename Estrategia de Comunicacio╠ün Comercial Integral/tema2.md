@@ -117,7 +117,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En 2023 la I.A. formó parte de esta competencia. Primero, McDonald’s lanzó una campaña preguntando a ChatGPT «¿cuál es la hamburguesa más icónica del mundo?»; la respuesta afirmaba que era la Big Mac. Desde Burger King respondieron preguntándole a la misma herramienta «¿y cuál es el más grande?», la respuesta: «La Whopper de Burger King».
+La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016, cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En 2023, la I.A. formó parte de esta competencia. Primero, McDonald’s lanzó una campaña preguntando a ChatGPT «¿cuál es la hamburguesa más icónica del mundo?»; la respuesta afirmaba que era la Big Mac. Desde Burger King respondieron preguntándole a la misma herramienta «¿y cuál es el más grande?», la respuesta: «La Whopper de Burger King».
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -133,7 +133,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016 cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En el año 2020, con motivo de la pandemia mundial, Burger King hizo una campaña de concienciación para el consumidor incluyendo a McDonald’s con un fin solidario.
+La rivalidad entre Burger King y McDonald’s se trasladó a sus campañas publicitarias en el año 2016, cuando McDonald’s hizo un anuncio publicitario retando a Burger King, que contratacó aprovechando el mismo anuncio publicitario. En el año 2020, con motivo de la pandemia mundial, Burger King hizo una campaña de concienciación para el consumidor incluyendo a McDonald’s con un fin solidario.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -156,7 +156,7 @@ en el siguiente enlace:
 Selección del mercado objetivo
 :::
 
-Después de evaluar las oportunidades que se presentan en el mercado, entre los que se incluye un análisis competitivo detallado, la organización puede seleccionar uno o más mercados objetivo. Este mercado objetivo se convierte en el centro del esfuerzo de marketing de la organización, así como de sus metas y objetivos, que se establecen de acuerdo con el lugar donde la empresa quiere estar y lo que espera lograr en este mercado. La selección del mercado objetivo, o mercados, en el que la organización competirá es una parte importante de su negocio y **tiene implicaciones directas para sus esfuerzos de comunicación**.
+Después de evaluar las oportunidades que se presentan en el mercado, entre los que se incluye un análisis competitivo detallado; la organización puede seleccionar uno o más mercados objetivo. Este mercado objetivo se convierte en el centro del esfuerzo de marketing de la organización, así como de sus metas y objetivos, que se establecen de acuerdo con el lugar donde la empresa quiere estar y lo que espera lograr en este mercado. La selección del mercado objetivo, o mercados, en el que la organización competirá es una parte importante de su negocio y **tiene implicaciones directas para sus esfuerzos de comunicación**.
 
 Cuando se desarrolla un programa de CCI, es necesario **realizar un análisis de la situación al inicio del proceso del plan de comunicación**. Los objetivos específicos, tanto de marketing como de comunicación, son derivados del análisis de la situación y se desarrollan las estrategias del mix de la comunicación para alcanzar estos objetivos. Las organizaciones raramente penetran en el mercado entero con un solo producto, marca u oferta de servicios. Normalmente, las organizaciones persiguen una serie de estrategias diferentes **dividiendo el mercado en segmentos y dirigiéndose a uno de estos segmentos con esfuerzos concretos de marketing y comunicación**. Esto significa que se pueden establecer diferentes objetivos, pueden utilizarse presupuestos diferentes y las estrategias del mix de la comunicación pueden variar, dependiendo del enfoque de mercado utilizado.
 
@@ -178,11 +178,11 @@ Un mayor uso de la segmentación por parte de los competidores.
 Las organizaciones cada vez están más capacitadas en segmentación y se dan cuenta de las ventajas asociadas con esta estrategia.
 :::
 
-La identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares. Por tanto, es necesario aumentar el conocimiento por parte de las organizaciones de las necesidades específicas de los consumidores para poder atenderlas. Cuanto más puedan las organizaciones establecer esta base común con los consumidores, **más eficaces serán al desarrollar sus programas de comunicación** y de informar o persuadir a los consumidores potenciales de que el producto o servicio que ofrecen satisfará sus necesidades.
+La identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares características. Por tanto, es necesario aumentar el conocimiento por parte de las organizaciones de las necesidades específicas de los consumidores para poder atenderlas. Cuanto más puedan las organizaciones establecer esta base común con los consumidores, **más eficaces serán al desarrollar sus programas de comunicación** y de informar o persuadir a los consumidores potenciales de que el producto o servicio que ofrecen satisfará sus necesidades.
 
 **Estrategias de segmentación y posicionamiento en comunicación**
 
-Como se ha dicho anteriormente, no es posible desarrollar estrategias de marketing para todos los consumidores. Es necesario identificar a los consumidores que tienen las mismas necesidades y que responderán de manera similar a las acciones de marketing y de comunicación. Así, se define la estrategia de segmentación de mercado como la estrategia de dividir en grupos que **tienen necesidades comunes** y **responderán de manera similar a una acción de marketing.**
+Como se ha dicho anteriormente, no es posible desarrollar estrategias de marketing para todos los consumidores, ya que Es necesario identificar a los consumidores que tienen las mismas necesidades y que responderán de manera similar a las acciones de marketing y de comunicación. Así, se define la estrategia de segmentación de mercado como la estrategia de dividir en grupos que **tienen necesidades comunes** y **responderán de manera similar a una acción de marketing.**
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -206,7 +206,7 @@ En otras ocasiones, la organización puede identificar un número de segmentos, 
 Otro factor desfavorable es que a veces la organización puede no tener suficientes fondos para desarrollar la campaña de comunicación requerida, un personal de ventas inadecuado para cubrir todas las áreas u otras deficiencias promocionales.
 :::
 
-Además de las estrategias de segmentación, es necesario que la organización establezca su estrategia de comunicación coherentemente con el posicionamiento en la mente del consumidor que quiere obtener. El posicionamiento consiste en adaptar el producto o servicio a uno o más segmentos del amplio mercado, de tal manera que lo diferencie significativamente de la competencia (Kotler y Armstrong, 2023). En este sentido, la posición del producto, servicio o establecimiento son atributos percibidos por el consumidor y la imagen que tiene en su mente del producto, servicio o establecimiento.
+Además de las estrategias de segmentación, es necesario que la organización establezca su estrategia de comunicación de manera coherente con el posicionamiento en la mente del consumidor que quiere obtener. El posicionamiento consiste en adaptar el producto o servicio a uno o más segmentos del amplio mercado, de tal manera que lo diferencie significativamente de la competencia (Kotler y Armstrong, 2023). En este sentido, la posición del producto, servicio o establecimiento son atributos percibidos por el consumidor y la imagen que tiene en su mente del producto, servicio o establecimiento.
 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…
@@ -222,19 +222,19 @@ Trefis Team (2018). Can Tesla Maintain Its Positioning As VW Doubles Down On The
 
 Esta comunicación se produce a través del propio mensaje, que explica los beneficios, así como la estrategia mediática empleada para llegar al grupo objetivo. Muchas organizaciones consideran que el posicionamiento en el mercado es el factor más importante para establecer una marca en el mercado. De este modo, **las organizaciones pueden emplear diversas estrategias de posicionamiento para desarrollar un programa de comunicación**.
 
-Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, dónde se realiza una revisión más exhaustiva de estas estrategias.
+Pueden encontrarse más detalles teóricos sobre las estrategias de segmentación y posicionamiento en la asignatura Gestión Comercial y Marketing, donde se realiza una revisión más exhaustiva de estas estrategias.
 
 > **Estrategia de posicionamiento de una marca**
 >
-> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensajes que utiliza.
+> El posicionamiento de la marca es una actividad esencial para desarrollar un programa exitoso de comunicación. Al tener un claro posicionamiento, el equipo de gestión de la marca se compromete a transmitir un mensaje coherente en todas las formas de mensajes que utilizan.
 >
-> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca representa en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
+> Conceptualmente, el término posicionamiento sugiere dos ideas interrelacionadas. En primer lugar, el posicionamiento de la marca representa la característica clave, el beneficio o la imagen que una marca represente en la mente del público objetivo. En segundo lugar, el significado de la marca en la memoria de los consumidores en comparación con lo que ellos conocen y piensan acerca de las marcas de la competencia.
 >
 > Estratégica y tácticamente, el posicionamiento representa el mensaje que se desea que el consumidor tenga en su mente, estableciendo cómo la marca de la organización difiere y es superior a las marcas de la competencia. El posicionamiento establece una razón por la que los consumidores deberían comprar su marca.
 >
-> Por ejemplo, grandes marcas tienen asociaciones en los consumidores muy identificadas y conocidas: Volvo (seguridad), Disney (entretenimiento familiar), McDonald's (conveniencia y comida rápida) y Starbucks (café de calidad).
+> Por ejemplo, grandes marcas tienen asociaciones en los consumidores muy identificadas y conocidas: Volvo (seguridad), Disney (entretenimiento familiar), McDonald's (conveniencia y comida rápida) y Starbucks (café de alta calidad).
 >
-> En términos generales, una buena estrategia de posicionamiento debe cumplir dos requisitos: debe reflejar la ventaja competitiva de una marca (frente a ofertas competitivas en la misma categoría de productos o servicios) y debe motivar a los consumidores a actuar.
+> En términos generales, una buena estrategia de posicionamiento debe cumplir con dos requisitos: debe reflejar la ventaja competitiva de una marca (frente a ofertas competitivas en la misma categoría de productos o servicios) y debe motivar a los consumidores a actuar.
 >
 > Temas relacionados: posicionamiento, estrategia, marca.
 >
@@ -266,9 +266,9 @@ Figura 1. Proceso de condicionamiento clásico. Fuente: adaptado de Belch y Belc
 
 **Condicionamiento operante**
 
-La perspectiva del condicionamiento clásico anterior presenta al consumidor como un participante pasivo en el proceso de aprendizaje que simplemente recibe estímulos. El condicionamiento ocurre como resultado de la exposición a un estímulo que ocurre antes de la respuesta. En el enfoque de condicionamiento operante, **el consumidor debe operar o actuar activamente en algún otro aspecto del entorno para que ocurra el aprendizaje**. El condicionamiento operante a veces se denomina condicionamiento instrumental porque la respuesta del individuo es instrumental para obtener un refuerzo positivo (recompensa) o negativo.
+La perspectiva del condicionamiento clásico anterior presenta al consumidor como un participante pasivo en el proceso de aprendizaje que simplemente recibe estímulos. El condicionamiento ocurre como resultado de la exposición a un estímulo que ocurre antes de la respuesta. En el enfoque de condicionamiento operante, **el consumidor debe operar o actuar activamente en algún otro aspecto del entorno para que se produzca el aprendizaje**. El condicionamiento operante a veces se denomina condicionamiento instrumental porque la respuesta del individuo es instrumental para obtener un refuerzo positivo (recompensa) o negativo.
 
-**El refuerzo, la recompensa o consecuencia favorable asociada con una respuesta particular es un elemento importante del condicionamiento instrumental.** Así, si un consumidor compra un producto en respuesta a un anuncio y experimenta un resultado positivo, la probabilidad de que el consumidor vuelva a utilizarlo aumenta. Si el resultado no es favorable, la probabilidad de comprar el producto de nuevo disminuye (véase la Figura 2).
+**El refuerzo, la recompensa o la consecuencia favorable asociada con una respuesta particular es un elemento importante del condicionamiento instrumental.** Así, si un consumidor compra un producto en respuesta a un anuncio y experimenta un resultado positivo, la probabilidad de que el consumidor vuelva a utilizarlo aumenta. Si el resultado no es favorable, la probabilidad de comprar el producto de nuevo disminuye (véase la Figura 2).
 
 Por este motivo, las organizaciones intentan proporcionar a sus consumidores productos y servicios que satisfagan sus necesidades y recompensarlas para reforzar la probabilidad de que vuelvan a comprar. **El refuerzo también puede estar implícito en la publicidad ya que muchos anuncios enfatizan los beneficios o recompensas que un consumidor recibirá por usar un producto o servicio.** El refuerzo también se produce cuando un anuncio anima a los consumidores a utilizar un determinado producto o marca para evitar consecuencias desagradables.
 
@@ -312,7 +312,7 @@ Cultura
 
 En primer lugar, se destaca el entorno cultural en el que se encuentra el consumidor. **La cultura es un factor muy importante que las organizaciones tienen que considerar al realizar la comunicación de sus productos o servicio.** La cultura ejerce una influencia importante en el comportamiento del consumidor y, sin embargo, en ocasiones, resulta difícil responder a las diferencias culturales presentes en los distintos mercados.
 
-Las sutilezas de las diversas culturas son a menudo difíciles de entender y apreciar, no obstante, es necesario que las organizaciones **entiendan el contexto cultural en el que se sitúa el consumidor y adapten sus programas de comunicación en consecuencia**. Las diferencias culturales pueden tener como consecuencia que un mensaje publicitario no se descodifique adecuadamente y, por tanto, tenga un efecto negativo en los consumidores. Por ejemplo, algunas compañías multinacionales han tenido que cambiar sus campañas de comunicación al expandirse a otros países por las diferencias culturales existentes, así como realizar una adaptación de sus productos. En este caso, la cultura existente en la India produce un impacto directo en la imagen principal de comunicación de McDonald’s. En este sentido, McDonald’s ha tenido que centrar sus campañas publicitarias en este país en comida vegetariana, cambiando su famoso Big Mac por el menú vegetariano McVeggie.
+Las sutilezas de las diversas culturas son a menudo difíciles de entender y apreciar, no obstante, es necesario que las organizaciones **entiendan el contexto cultural en el que se sitúa el consumidor y adapten sus programas de comunicación en consecuencia**. Las diferencias culturales pueden tener como consecuencia que un mensaje publicitario no se descodifique adecuadamente, y por tanto, tenga un efecto negativo en los consumidores. Por ejemplo, algunas compañías multinacionales han tenido que cambiar sus campañas de comunicación al expandirse a otros países por las diferencias culturales existentes, así como realizar una adaptación de sus productos. En este caso, la cultura existente en la India produce un impacto directo en la imagen principal de comunicación de McDonald’s. En este sentido, McDonald’s ha tenido que centrar sus campañas publicitarias en este país en comida vegetariana, cambiando su famoso Big Mac por el menú vegetariano McVeggie.
 
 ::: {custom-style="Cuadro enlace"}
 Sabías que…
@@ -350,7 +350,7 @@ El grupo de referencia es un grupo cuyas perspectivas o valores están siendo ut
 Elementos determinantes de la situación
 :::
 
-La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente a su aceptación, percepción y respuesta sobre el mismo.
+La situación específica en la que se encuentra el consumidor al recibir un mensaje publicitario afecta directamente su aceptación, percepción y respuesta sobre el mismo.
 
 La **situación de la comunicación** es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. Algunos momentos y estados de ánimo tienen como consecuencia que los consumidores sean más receptivos a los mensajes de las organizaciones y/o marcas que otros. Por ejemplo, un consumidor puede prestar más atención a un anuncio que se escucha solo en casa, a un anuncio que escucha en presencia de amigos o en el trabajo. Del mismo modo, un buen estado de humor hace que el mensaje se reciba mejor y que el consumidor sea más proclive al responderlo.
 
@@ -438,7 +438,7 @@ En este vídeo Debbie Millman, escritora, diseñadora, locutora y encargada de l
 ¿Cuál de las siguientes afirmaciones es incorrecta para la obtención, por parte de organizaciones, de una ventaja competitiva desde la comunicación?
 :::
 
-> \_ A. Los programas de marketing de la competencia no tienen un gran impacto en la estrategia de marketing de una organización, por lo que no es necesario ser analizados.
+> \_ A. Los programas de marketing de la competencia no tienen un gran impacto en la estrategia de marketing de una organización, por lo que no es necesario que sean analizados.
 >
 > B. La ventaja competitiva también puede lograrse a través de una comunicación que cree y mantenga la diferenciación del producto y el valor de la marca.
 >
@@ -491,7 +491,7 @@ La respuesta correcta es la D. La estrategia de mercado objetivo involucra cuatr
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-La identificación del mercado objetivo agrupa específicamente a los consumidores en función de sus rasgos demográficos como el género o edad.
+La identificación del mercado objetivo agrupa específicamente a los consumidores en función de sus rasgos demográficos, como el género o la edad.
 :::
 
 > A. Verdadero.
@@ -499,7 +499,7 @@ La identificación del mercado objetivo agrupa específicamente a los consumidor
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, la identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares.
+La afirmación es falsa porque, La identificación del mercado objetivo agrupa a los consumidores en función de sus estilos de vida, necesidades y similares.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -552,7 +552,7 @@ Elija la secuencia correcta en función de si las afirmaciones presentadas a con
 
 > 1\. La cultura como factor influyente en el comportamiento del consumidor tiene implicaciones directas para la comunicación.
 >
-> 2\. Las organizaciones al desarrollar programas específicos de comunicación no es necesario que se centren en las diferencias existentes dentro de los diversos grupos que se encuentran en una cultura.
+> 2\. Las organizaciones, al desarrollar programas específicos de comunicación, no es necesario que se centren en las diferencias existentes dentro de los diversos grupos que se encuentran en una cultura.
 >
 > 3\. Son escasas las organizaciones que utilizan los medios de comunicación para llegar a las diferentes clases sociales, ya que no son las herramientas más adecuadas para ello.
 >
@@ -581,5 +581,5 @@ Dentro de los elementos determinantes de la situación, como factores externos q
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque, la situación de las comunicaciones es la condición en el que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. 
+La afirmación es falsa porque la situación de las comunicaciones es la condición en la que se produce una exposición publicitaria. Esto puede ser muy relevante para el desarrollo de estrategias de comunicación, ya que el impacto en el consumidor variará según la situación particular. 
 :::
