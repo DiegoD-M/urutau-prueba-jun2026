@@ -2,7 +2,7 @@
 pandoc-filter: styles.lua
 ---
 
-::: {custom-style="Ntema"}
+::: {custom-style="Tema"}
 Tema 4
 :::
 
@@ -10,7 +10,7 @@ Tema 4
 Publicidad
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="Título Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -18,15 +18,15 @@ Estrategia de Comunicación Comercial Integral
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
 ```
 
-::: {custom-style="Nº tema"}
+::: {custom-style="Número del tema"}
 Tema 4
 :::
 
-::: {custom-style="Título Tema"}
+::: {custom-style="Título del Tema"}
 Publicidad
 :::
 
-::: {custom-style="Título Asignatura"}
+::: {custom-style="Título de la Asignatura"}
 Estrategia de Comunicación Comercial Integral
 :::
 
@@ -128,7 +128,7 @@ Sin embargo, la **publicidad competitiva** intenta estimular la demanda de una m
 []{#_Toc99719438 .anchor}4.3. Publicidad convencional
 :::
 
-En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución de la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
+En la actualidad, los medios publicitarios convencionales están siendo superados, cada vez en mayor medida, por los medios no convencionales. Los cambios en el entorno y el avance de las tecnologías de la información y la comunicación (TIC) han provocado una disminución en la inversión por parte de las organizaciones en publicidad convencional. La publicidad convencional sobresale por utilizar medios de comunicación masiva, unidireccionales e impersonales, usados tradicionalmente, como la televisión, la radio, la prensa y la publicidad exterior.
 
 ::: {custom-style="Título Apartado 2"}
 Televisión
@@ -203,7 +203,7 @@ Te puede interesar…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Fiztgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
+Fitzgerald, T. (2018). Wow: Millennials watch more online vídeo than traditional television \[entrada en línea\]. Recuperado de [[https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/sites/tonifitzgerald/2018/11/28/wow-millennials-watch-more-online-video-than-traditional-television/)
 :::
 
 ::: {custom-style="Título Apartado 2"}
@@ -311,11 +311,11 @@ Los diarios tienen una serie de **importantes características** que los hacen p
 :::
 
 ::: {custom-style="List Paragraph"}
-**Geográfico**. Los diarios generalmente ofrecen a los anunciantes una gran selectividad geográfica o territorial.
+**Geográfica**. Los diarios generalmente ofrecen a los anunciantes una gran selectividad geográfica o territorial.
 :::
 
 ::: {custom-style="List Paragraph"}
-**Participación y aceptación de los lectores**. Otra característica importante de los diarios es el nivel de aceptación y participación de los consumidores en los anuncios que contienen los diarios.
+**Participación y aceptación por parte de los lectores**. Otra característica importante de los diarios es el nivel de aceptación y participación de los consumidores en los anuncios que contienen los diarios.
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -337,7 +337,7 @@ Con relación a las **limitaciones**, los diarios, al igual que todos los medios
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Escasa selectividad demográfica**. Los diarios no son un medio selectivo en términos demográficos o de características de estilo de vida. La mayoría de los diarios llegan a grupos de consumidores amplios y muy diversos, lo que dificulta que las organizaciones se concentren en segmentos de mercado estrictamente definidos.
+**Escasa selectividad demográfica,**. Los diarios no son un medio selectivo en términos demográficos o de características de estilo de vida. La mayoría de los diarios llegan a grupos de consumidores amplios y muy diversos, lo que dificulta que las organizaciones se concentren en segmentos de mercado estrictamente definidos.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -412,11 +412,11 @@ Sin embargo, la publicidad exterior también presenta una serie de **inconvenien
 []{#_Toc99719439 .anchor}4.4. Publicidad no convencional
 :::
 
-La aparición de Internet ha cambiado la forma en que los individuos se comunican y cómo las organizaciones establecen vínculos con sus consumidores. Cuando las grandes organizaciones comenzaron a utilizar por primera vez Internet, crearon sitios web con fines informativos y se realizaba un flujo de información unidireccional. Sin embargo, actualmente los sitios web están diseñados para logar una serie de objetivos y se han vuelto mucho más creativos. En este sentido, los sitios web permiten la comunicación de la marca, así como la realización de diversas promociones de productos y servicios con el objetivo de aumentar las ventas.
+La aparición de Internet ha cambiado la forma en que los individuos se comunican y cómo las organizaciones establecen vínculos con sus clientes. Cuando las grandes organizaciones comenzaron a utilizar por primera vez Internet, crearon sitios web con fines informativos y se realizaba un flujo de información unidireccional. Sin embargo, actualmente los sitios web están diseñados para logar una serie de objetivos y se han vuelto mucho más creativos. En este sentido, los sitios web permiten la comunicación de la marca, así como la realización de diversas promociones de productos y servicios con el objetivo de aumentar las ventas.
 
 Además, Internet permite la obtención de *feedback* por los aportes de los consumidores que pueden ser utilizados directamente por las organizaciones. En términos generales, Internet es un medio híbrido que permite a las organizaciones crear conciencia e interés, informar, persuadir y recordar. Los anuncios de *banner*, *display* y *comercials*, instrumentos más convencionales, son comúnmente usados por las organizaciones para cumplir estos propósitos.
 
-Internet es también un medio de respuesta que permite al usuario comprar y vender productos a través del comercio electrónico, como Amazon. Con los medios de comunicación social, las organizaciones cada vez han perseguido otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
+Internet es también un medio de respuesta que permite al usuario comprar y vender productos a través del comercio electrónico, como Amazon. Con los medios de comunicación social, las organizaciones han perseguido cada vez más otros objetivos adicionales como construir la imagen de marca y desarrollar una relación más directa e implicada con los consumidores.
 
 En la Figura 1 se muestran los principales objetivos de las organizaciones asociados a la comunicación en Internet (Belch et al., 2019):
 
@@ -444,7 +444,7 @@ Descripción generada automáticamente con confianza media](tema4_media/image2.j
 Figura 2. Ventajas y desventajas de Internet. Fuente: adaptado de Belch et al. (2019).
 :::
 
-El desarrollo de Internet y el mundo virtual han facilitado la aparición de otra serie de aplicaciones, herramientas o tipos de publicidad que las empresas están utilizando también para usos publicitarios. Algunos ejemplos son las redes sociales o *social media*, el SEO y el SEM, o el teléfono móvil, entre otros.
+El desarrollo de Internet y el mundo virtual han facilitado la aparición de otra serie de aplicaciones, herramientas o tipos de publicidad que las empresas están utilizando también para usos publicitarios Algunos ejemplos son las redes sociales o *social media*, el SEO y el SEM, o el teléfono móvil, entre otros.
 
 ::: {custom-style="Título Apartado 2"}
 *Social media*
@@ -532,14 +532,14 @@ En los últimos años, ha crecido el número de organizaciones que utilizan los 
 
 El **marketing móvil** puede ser definido como la comunicación de marketing que ofrece a los consumidores información personalizada sobre bienes, servicios e ideas a través de dispositivos móviles en una ubicación concreta y utilizando las características propias de la comunicación móvil. Los dispositivos móviles fundamentalmente se caracterizan por su naturaleza personal y por la portabilidad, estando siempre disponibles para los usuarios sin restricciones.
 
-La utilización del marketing móvil permite adaptar y enviar mensajes a los consumidores en un momento concreto, aunque cabe destacar que este método necesita un paso adicional para los distribuidores del mensaje, ya que requiere de un permiso por parte del consumidor. Por ese motivo este tipo de publicidad puede ser considerada publicidad intrusiva y que el consumidor no esté predispuesto a recibirla. Así, considerando su **carácter intrusivo** y el elevado número de *smartphones*, portátiles, tabletas*,* entre otros dispositivos con conexión a Internet, tiene como consecuencia que la publicidad en estos dispositivos se oriente a la comentada anteriormente en el medio Internet.
+La utilización del marketing móvil permite adaptar y enviar mensajes a los consumidores en un momento concreto, aunque cabe destacar que este método necesita un paso adicional para los distribuidores del mensaje, ya que requiere un permiso por parte del consumidor. Por ese motivo este tipo de publicidad puede ser considerada publicidad intrusiva y que el consumidor no esté predispuesto a recibirla. Así, considerando su **carácter intrusivo** y el elevado número de *smartphones*, portátiles, tabletas*,* entre otros dispositivos con conexión a Internet, tiene como consecuencia que la publicidad en estos dispositivos se oriente a la comentada anteriormente en el medio Internet.
 
 ::: {custom-style="Ejemplos"}
 **Las redes sociales como herramienta de comunicación**
 :::
 
 ::: {custom-style="Ejemplos"}
-Las redes sociales son plataformas que permiten las relaciones sociales entre personas que comparten intereses, actividades, antecedentes o conexiones de la vida real. Aunque son muy numerosas las redes sociales que existen, destacan principalmente Facebook, Twitter, YouTube, Google+, Instagram, LinkedIn y Pinterest.
+Las redes sociales son plataformas que permiten relaciones sociales entre personas que comparten intereses, actividades, antecedentes o conexiones de la vida real. Aunque son muy numerosas las redes sociales que existen, destacan principalmente Facebook, Twitter, YouTube, Google+, Instagram, LinkedIn y Pinterest.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -569,13 +569,13 @@ Para medir la eficacia de la publicidad **durante** una campaña, las organizaci
 ![Texto
 Descripción generada automáticamente](tema4_media/image3.jpeg){height="3.4133858267716537in" width="5.133858267716535in"}
 
-::: {custom-style="Pie de foto-tabla"}
+::: {custom-style="Pie de foto-tabla"} 
 Figura 3. Evaluación de la eficacia de la publicidad. Fuente: adaptado de Pride y Ferrel (2016).
 :::
 
-La evaluación de la eficacia de la publicidad **después** de la campaña se denomina **postest**, que estará condicionada por los objetivos de la publicidad. En este sentido, **si los objetivos se centran en la comunicación**, las organizaciones a veces utilizan encuestas de consumidores o experimentos para evaluar una campaña basada en objetivos de comunicación.
+La evaluación de la eficacia de la publicidad **después** de la campaña se denomina **postest**, que estará condicionada por los objetivos de la publicidad. En este sentido, **si los objetivos se centran en la comunicación,**, las organizaciones a veces utilizan encuestas de consumidores o experimentos para evaluar una campaña basada en objetivos de comunicación.
 
-**Para los objetivos de la campaña indicados en términos de ventas**, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Debido a que es difícil determinar los efectos directos de la publicidad en las ventas, las organizaciones evalúan los anuncios de acuerdo a la memoria del consumidor que incluyen factores como **el reconocimiento y el recuerdo**. En una prueba de reconocimiento, se muestra a los encuestados el anuncio real y se les pregunta si lo reconocen, haciéndole preguntas adicionales si el entrevistado conoce ese anuncio. Sin embargo, cuando se evalúa el recuerdo, no se muestra el anuncio real, sino que se les pregunta sobre lo que han visto u oído recientemente.
+**Para los objetivos de la campaña indicados en términos de ventas,**, las organizaciones pueden determinar el cambio en las ventas o en la cuota de mercado atribuible a la campaña. Debido a que es difícil determinar los efectos directos de la publicidad en las ventas, las organizaciones evalúan los anuncios de acuerdo a la memoria del consumidor que incluyen factores como **el reconocimiento y el recuerdo**. En una prueba de reconocimiento, se muestra a los encuestados el anuncio real y se les pregunta si lo reconocen, haciéndole preguntas adicionales si el entrevistado conoce ese anuncio. Sin embargo, cuando se evalúa el recuerdo, no se muestra el anuncio real, sino que se les pregunta sobre lo que han visto u oído recientemente.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc99719441 .anchor}4.6. Referencias bibliográficas
