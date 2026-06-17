@@ -196,7 +196,7 @@ Sabías que…
 Dove tiene una comunicación muy definida en sus mensajes publicitarios, apostando desde 2004 por «la belleza real» en sus campañas de comunicación. A través de su mensaje directo, sencillo y sincero, ha conseguido un posicionamiento claro. Además, Dove apuesta por eliminar los retoques digitales de sus contenidos para mostrar a las mujeres tal como son.
 :::
 
-Las organizaciones tienen que tomar decisiones sobre el **contenido** de los mensajes que envían a los consumidores, así como sobre la **estructura** y el **diseño** de los mismos. El contenido se refiere a la información y significado contenido en el mensaje, mientras que la estructura y el diseño se refieren a la forma en que el mensaje se construye con el fin de entregar la información o el significado deseado.
+Las organizaciones tienen que tomar decisiones sobre el **contenido** de los mensajes que envían a los consumidores, así como sobre la **estructura** y el **diseño** de los mismos. El contenido se refiere a la información y significado contenidos en el mensaje, mientras que la estructura y el diseño se refieren a la forma en que el mensaje se construye con el fin de entregar la información o el significado deseado.
 
 ::: {custom-style="Título Apartado 2"}
 Canal
@@ -206,7 +206,7 @@ El canal es el método por el cual la comunicación viaja desde el emisor o la f
 
 **Canales de comunicación impersonales**
 
-Los canales de comunicación impersonales son aquellos que llevan un mensaje sin contacto interpersonal entre el emisor y el receptor. Los canales impersonales se denominan generalmente medios de comunicación masivos o comunicación de masas, ya que el mensaje que contienen está dirigido a más de una persona y a menudo se envía a muchas personas a la vez. Estos canales de comunicación impersonales pueden distinguirse en **medios impresos** que incluyen periódicos, revistas, correo directo y vallas publicitarias y **medios de difusión** que incluyen televisión y radio.
+Los canales de comunicación impersonales son aquellos que llevan un mensaje sin contacto interpersonal entre el emisor y el receptor. Los canales impersonales se denominan generalmente medios de comunicación masivos o comunicación de masas, ya que el mensaje que contienen está dirigido a más de una persona y a menudo se envían a muchas personas a la vez. Estos canales de comunicación impersonales pueden distinguirse en **medios impresos** que incluyen periódicos, revistas, correo directo y vallas publicitarias y **medios de difusión** que incluyen televisión y radio.
 
 **Internet tiene formas de comunicación tanto personal como impersonal**. Internet se ha convertido en un vehículo de medios masivos de comunicación, considerándose una importante fuente de información para la mayoría de los consumidores. Muchos mensajes publicitarios se entregan a través de diversas formas de publicidad *online*, incluyendo anuncios en *banners*, SEM (búsqueda pagada) y anuncios en medios sociales. En muchos sentidos, Internet no es de naturaleza personal, ya que los consumidores a menudo solo consumen la información o el contenido proporcionado *online*. En este caso, no hay contacto personal entre los consumidores y la empresa difunde esta información en su sitio web o a través de la publicidad *online*. Sin embargo, Internet se está convirtiendo cada vez más en una forma de comunicación personal, ya que los consumidores pueden interactuar con las organizaciones de forma *online*, así como comunicarse y compartir información entre sí a través del uso de diversas formas de medios sociales.
 
@@ -324,7 +324,7 @@ Forbes (2022). Brand Loyalty: How to get it and Keep It, even when times are tou
 [[https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/]{.hyperlink custom-style="Hyperlink"}](https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2022/12/14/brand-loyalty-how-to-get-it-and-keep-it-even-when-times-are-tough/)
 :::
 
-El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanta más tierra común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
+El ruido también puede producirse porque los campos de experiencia del emisor y del receptor no se superponen. La **falta de ese campo de experiencia común entre emisor y receptor puede resultar en una codificación inadecuada del mensaje usado** (véase la Figura 1). Así un signo, símbolo o palabras que no son familiares o tienen un significado diferente para el receptor pueden repercutir en una descodificación incorrecta del mensaje. De este modo, cuanto más terreno común tengan el emisor y el receptor, menos probable es que ocurra este tipo de ruido.
 
 ::: {custom-style="Ejemplos"}
 **La comunicación *word-of-mouth* (WOM)**
@@ -382,7 +382,7 @@ Por otro lado, se expone el **modelo de adopción de la innovación** que evoluc
 
 El modelo de adopción de la innovación es especialmente importante para las organizaciones que utilizan herramientas CCI para introducir nuevos productos en el mercado. Las organizaciones exponen que hay ciertos tipos de consumidores que son de particular interés para ellos debido a su interés en nuevos productos y su capacidad para influir en otros.
 
-Finalmente, se presenta el **modelo de procesamiento de información de efectos publicitarios**. El modelo asume que el receptor en una situación de comunicación persuasiva como la publicidad es un **procesador de información o solucionador de problemas**. Las etapas de este modelo son similares al modelo de jerarquía de efectos. Sin embargo, este modelo incluye una etapa que no se encuentra en los otros modelos: la retención o la capacidad del receptor de retener esa parte de la información comprendida que receptor cree que es válida o relevante. Esta etapa es importante, ya que la mayoría de las campañas promocionales no están diseñadas para motivar a los consumidores a tomar medidas inmediatas, sino más bien para proporcionar información que utilizarán más tarde al tomar una decisión de compra.
+Finalmente, se presenta el **modelo de procesamiento de información de efectos publicitarios**. El modelo asume que el receptor en una situación de comunicación persuasiva como la publicidad es un **procesador de información o solucionador de problemas**. Las etapas de este modelo son similares al modelo de jerarquía de efectos. Sin embargo, este modelo incluye una etapa que no se encuentra en los otros modelos: la retención o la capacidad del receptor de retener esa parte de la información comprendida que el receptor cree que es válida o relevante. Esta etapa es importante, ya que la mayoría de las campañas promocionales no están diseñadas para motivar a los consumidores a tomar medidas inmediatas, sino más bien para proporcionar información que utilizarán más tarde al tomar una decisión de compra.
 
 En la Figura 5 se muestra un resumen de las aplicaciones fundamentales de cada uno de los modelos expuestos del proceso de respuesta.
 
@@ -460,7 +460,7 @@ Figura 7. Elementos del mix de la comunicación. Fuente: adaptado de Belch et al
 
 Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos: publicidad, promoción de ventas, relaciones públicas y venta personal. Sin embargo, actualmente, el marketing directo, así como los medios interactivos digitales e Internet, se establecen como **elementos principales del mix de la comunicación** que utilizan las organizaciones para comunicarse con sus mercados objetivo.
 
-Cada elemento del mix de la comunicación es visto como una herramienta de CCI que desempeña un papel distinto dentro del programa de CCI de la organización. De este modo, cada herramienta puede tomar una variedad de formas, así como ciertas ventajas. Se ofrecerá una explicación más desarrollada de cada uno de los elementos del mix de la comunicación en los próximos temas.
+Cada elemento del mix de la comunicación es visto como una herramienta de Comunicación de Crisis Integral que desempeña un papel distinto dentro del programa de CCI de la organización. De este modo, cada herramienta puede tomar una variedad de formas, así como ciertas ventajas. Se ofrecerá una explicación más desarrollada de cada uno de los elementos del mix de la comunicación en los próximos temas.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc84334058 .anchor}3.6. Referencias bibliográficas
@@ -478,7 +478,7 @@ Kitchen, P. J., & Tourky, M. E. (2022). *Integrated marketing communications: A 
 
 Luck, E., Barker, N. y Sassenberg, M. (2021). *Integrated Marketing Communications*. South Melbourne, Victoria Australia: Cengage AU.
 
-Pride, W. y Ferrell, O. C. (2016). *Foundations of Marketing*. New Jersey: Cengage.
+Pride, W. y Ferrell, O. C. (2016). *Foundations of Marketing*. Nueva Jersey: Cengage.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -617,7 +617,7 @@ En este sentido, se destacan tres factores principales que afectan al éxito de 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina receptor.
+Dentro del proceso de comunicación, la persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina emisor o fuente.
 :::
 
 > A. Verdadero.
@@ -625,7 +625,7 @@ Dentro del proceso de comunicación, la persona de la organización que tiene in
 > \_ B. Falso.
 
 ::: {custom-style="Feedback"}
-La afirmación es falsa porque el receptor es la persona con quien el emisor comparte pensamientos e información. La persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina fuente o emisor.
+La afirmación es falsa porque el receptor es la persona que recibe los pensamientos e información del emisor. La persona de la organización que tiene información para compartir con otras personas o grupos de personas se denomina emisor.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -636,7 +636,7 @@ Identifique si las siguientes afirmaciones relacionadas con el ruido en el proce
 
 2\. Un símbolo o palabra que no son familiares para el receptor pueden repercutir en una descodificación incorrecta del mensaje.
 
-3\. Cuanta más tierra común compartan el emisor y el receptor, más posibilidades de que ocurra ruido.
+3\. Cuanto más tierra común compartan el emisor y el receptor, más posibilidades de que ocurra ruido.
 
 4\. Los errores o problemas que se producen en la codificación del mensaje son ejemplos de ruido.
 
@@ -655,7 +655,7 @@ La respuesta correcta es la A. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-El (…) fue desarrollado para representar las etapas por las que un consumidor pasa en el proceso de venta personal.
+El modelo fue desarrollado para representar las etapas por las que un consumidor pasa en el proceso de venta personal.
 :::
 
 > A. Modelo de adopción de la innovación.
@@ -683,5 +683,5 @@ Tradicionalmente, el mix de la comunicación ha incluido cuatro elementos princi
 > D. Publicidad, marketing directo, promoción de ventas y relaciones públicas.
 
 ::: {custom-style="Feedback"}
-Actualmente, el marketing directo, así como los medios interactivos digitales e Internet, se establecen como elementos principales del mix de la comunicación que utilizan las organizaciones para comunicarse con sus mercados objetivos.
+Actualmente, el marketing directo, así como los medios interactivos digitales y Internet, se establecen como elementos principales del mix de la comunicación que las organizaciones utilizan para comunicarse con sus mercados objetivos.
 :::
