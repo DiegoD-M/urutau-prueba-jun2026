@@ -211,7 +211,7 @@ Las fases de una estrategia de *prospecting*
 A la hora de desarrollar una estrategia de ***prospecting*** debemos tener en cuenta una serie de pasos organizados que permitirán la aplicación adecuada de la misma. Estos pasos son:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar, es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos y, sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
+**Paso 1.** **Investigar la industria:** es necesario conocer el entorno en el que nos vamos a anunciar, es decir, la disponibilidad de medios y soportes existentes, su adecuación a nuestros objetivos y públicos, y, sobre todo, conocer dónde se está anunciando nuestra competencia y bajo qué premisas. Toda esta información nos permitirá hacer una radiografía del ecosistema publicitario en el que nos vamos a desenvolver.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -249,7 +249,7 @@ El **volumen del tráfico:** las búsquedas que hemos recibido y las visitas a l
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **calidad del tráfico:** es necesario conocer las conversiones reales que se han realizado, es decir, cuántos usuarios han comprado finalmente, y la tasa de rebote o número de visitantes que han llegado desde el anuncio a nuestra web pero que, sin embargo, no han realizado ninguna acción.
+La **calidad del tráfico:** es necesario conocer las conversiones reales que se han realizado, es decir, cuántos usuarios han comprado finalmente, y la tasa de rebote o el número de visitantes que han llegado desde el anuncio a nuestra web, pero que, sin embargo, no han realizado ninguna acción.
 :::
 
 ::: {custom-style="Título Apartado 2"}
