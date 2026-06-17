@@ -86,7 +86,7 @@ Gestión Comercial y de Marketing
 []{#_Toc126838697 .anchor}9.1. Introducción y objetivos
 :::
 
-Desde los inicios del siglo XXI se están produciendo dos tendencias que han llevado a una reconfiguración de cómo deben ser las relaciones entre los fabricantes y los distribuidores: la evolución del sector de la distribución y los continuos cambios en los consumidores y sus comportamientos. Los fabricantes y distribuidores se encuentran dentro de un proceso de negociación continua, porque tratan de obtener sus cuotas de poder en función de sus posiciones. Sin embargo, están obligados a entenderse, ya que dependen los unos de los otros para alcanzar los objetivos empresariales. En los mercados de gran consumo esta situación es más intensa debido a la concentración, el auge de las marcas del distribuidor y la necesidad imperiosa de las empresas por diferenciarse. Por ello, para que el sistema de distribución funcione correctamente, debe existir una cooperación entre las dos partes, provocando el origen de lo que se conoce como *trade marketing*.
+Desde los inicios del siglo XXI, se están produciendo dos tendencias que han llevado a una reconfiguración de cómo deben ser las relaciones entre los fabricantes y los distribuidores: la evolución del sector de la distribución y los continuos cambios en los consumidores y sus comportamientos. Los fabricantes y distribuidores se encuentran dentro de un proceso de negociación continua, porque tratan de obtener sus cuotas de poder en función de sus posiciones. Sin embargo, están obligados a entenderse, ya que dependen los unos de los otros para alcanzar los objetivos empresariales. En los mercados de gran consumo esta situación es más intensa debido a la concentración, el auge de las marcas del distribuidor y la necesidad imperiosa de las empresas por diferenciarse. Por ello, para que el sistema de distribución funcione correctamente, debe existir una cooperación entre las dos partes, provocando el origen de lo que se conoce como *trade marketing*.
 
 En este tema se estudian las relaciones entre los fabricantes y los distribuidores, el concepto y la organización del *trade marketing*, las funciones del *trade marketing*, y la gestión por categorías. El objetivo final es poder avanzar en la comprensión de todos los fenómenos que permiten desarrollar estrategias de gestión más eficaces para proveedores y distribuidores.
 
@@ -112,11 +112,11 @@ Valorar la gestión por categorías como cambio del modelo de negocio.
 «No importa lo bien que se diseñen y se gestionen los canales, porque es muy probable que haya algún conflicto, aunque solo sea porque los intereses de las entidades comerciales independientes no siempre coinciden. El conflicto de canal se genera cuando un miembro del canal impide que otro miembro del canal logre su objetivo (por ejemplo, el fabricante con respecto a un intermediario mayorista o minorista). Por lo tanto, la gestión eficaz de las relaciones entre todos los miembros del canal debe ser considerada como parte de su diseño» (Berman et al., 2018).
 :::
 
-Según Berman, et al. (2018) y Kotler y Armstrong (2018), la coordinación del canal ocurre cuando los miembros del canal se reúnen para desarrollar los objetivos globales del canal, en lugar de sus propios objetivos porque podrían ser potencialmente incompatibles. Para comenzar con la coordinación se deben plantear tres preguntas: ¿Qué tipos de conflictos surgen en los canales? ¿Qué causa el conflicto? ¿Qué pueden hacer los profesionales de marketing para resolverlo? Las respuestas más habituales a estas preguntas determinarán tres tipos de conflictos: horizontales, verticales y multicanal.
+Según Berman, et al. (2018) y Kotler y Armstrong (2018), la coordinación del canal ocurre cuando los miembros del canal se reúnen para desarrollar los objetivos globales del canal, en lugar de desarrollar sus propios objetivos, porque podrían ser potencialmente incompatibles. Para comenzar con la coordinación se deben plantear tres preguntas: ¿Qué tipos de conflictos surgen en los canales? ¿Qué causa el conflicto? ¿Qué pueden hacer los profesionales de marketing para resolverlo? Las respuestas más habituales a estas preguntas determinarán tres tipos de conflictos: horizontales, verticales y multicanal.
 
 El **conflicto horizontal** ocurre entre los miembros del canal en el mismo nivel. El conflicto de canal **vertical** ocurre entre diferentes niveles del canal. Por último, el conflicto **multicanal** existe cuando el fabricante ha establecido dos o más canales que venden al mismo cliente. Es probable que sea especialmente intenso cuando los miembros de un canal obtienen un precio más bajo (con base en compras de mayor volumen) o trabajar con un margen más bajo.
 
-Algunas causas del conflicto en los canales son fáciles de resolver, pero otras no. Pueden surgir conflictos de: incompatibilidad de objetivos, roles y derechos poco claros, diferencias de percepción, y de la dependencia de los intermediarios con respecto al fabricante.
+Algunas causas del conflicto en los canales son fáciles de resolver, pero otras no. Pueden surgir conflictos de incompatibilidad de objetivos, roles y derechos poco claros, diferencias de percepción y de la dependencia de los intermediarios con respecto al fabricante.
 
 Es posible que un fabricante desee lograr una rápida penetración en el mercado a través de una política de precios bajos. Por el contrario, los distribuidores pueden preferir trabajar con altos márgenes y buscar la rentabilidad a corto plazo, provocando **incompatibilidad de objetivos**. Por otro lado, una empresa puede querer vender a grandes cuentas a través de su propio equipo de ventas, pero sus intermediarios también pueden estar tratando de vender a los mismos clientes. Por lo tanto, los límites territoriales y el resultado de las ventas a menudo producen conflicto por existir **roles y/o derechos poco claros**.
 
@@ -142,7 +142,7 @@ Por ejemplo, en la distribución exclusiva solo ciertos puntos de venta están a
 
 Los acuerdos de exclusividad suelen incluir **acuerdos territoriales exclusivos**. El fabricante podrá acordar no vender a terceros en una zona determinada, o el comprador puede acordar vender solo en su propio territorio. La primera práctica aumenta el número de distribuidores, su entusiasmo y su compromiso. También es perfectamente legal porque un vendedor no tiene la obligación de vender en más puntos de venta. Sin embargo, la segunda práctica, por la que el productor intenta impedir que un distribuidor venda fuera de su territorio, se ha convertido en un problema legal importante.
 
-Los fabricantes pueden elegir libremente a sus distribuidores, pero su derecho a rescindir el contrato está algo restringido. En general, los vendedores pueden deshacerse de los distribuidores «por causa justificada», pero no si, por ejemplo, un distribuidor se niega a cooperar en un acuerdo legal dudoso, como los acuerdos de exclusividad o los acuerdos de vinculación.
+Los fabricantes pueden elegir libremente a sus distribuidores, pero su derecho a rescindir el contrato está algo restringido. En general, los vendedores pueden deshacerse de los distribuidores por causa justificada. En general, los vendedores pueden deshacerse de los distribuidores «por causa justificada», pero no si, por ejemplo, un distribuidor se niega a cooperar en un acuerdo legal dudoso, como los acuerdos de exclusividad o los acuerdos de vinculación.
 
 ::: {custom-style="Titulo Apartado 1"}
 []{#_Toc459888457 .anchor}9.3. Concepto y organización del *trade marketing*
@@ -155,7 +155,7 @@ Es este sentido, el fabricante tiene que trasladar un rol de protagonista tanto 
 ::: {custom-style="Cuadro enlace"}
 Te puede interesar…\
 Directia. (24 de enero de 2022). Eye-tracking para aumentar la visibilidad en tienda. [[https://www.directialogistica.es/visual-merchandising/eye-tracking-visibilidad-en-tienda]{.hyperlink custom-style="Hyperlink"}](https://www.directialogistica.es/visual-merchandising/eye-tracking-visibilidad-en-tienda)\
-¿Conoces la tecnología Eye tracking? Gracias a ella los fabricantes y distribuidores pueden conocer la experiencia del cliente en tienda, sabiendo donde pone más el foco, y cómo reacciona ante diferentes contenidos visuales, olores o promociones.
+¿Conoces la tecnología Eye tracking? Gracias a ella, los fabricantes y distribuidores pueden conocer la experiencia del cliente en tienda, sabiendo dónde pone más el foco, y cómo reacciona ante diferentes contenidos visuales, olores o promociones.
 :::
 
 El origen de este concepto de *trade marketing* se puede situar en dos hechos de los años ochenta del siglo XX: por un lado, en la multinacional Colgate-Palmolive cuando integró las funciones de los departamentos de marketing y ventas con el fin de tener relaciones más estrechas con los distribuidores; y, por otro, en la alianza entre Procter & Gamble y Wal Mart en Estados Unidos cuando se pretendía reducir los costes mediante la utilización de promociones conjuntas con marcas líderes. Etimológicamente se deriva del término *trade* que hace referencia al comercio o a la actividad comercial. Con posterioridad, algunas traducciones lo han llevado a transformarse en «marketing del canal» o «marketing de la distribución», que no coincidían exactamente con la filosofía que se comentó previamente, por ello se mantuvo como *trade marketing*. Por tanto, el concepto de *trade marketing* se refiere a una alianza estratégica entre el fabricante y el distribuidor para desarrollar acciones conjuntas que incentiven la demanda final en beneficio de las dos partes (por ejemplo, mediante acciones conjuntas de publicidad, promoción, o presentación del producto en el punto de venta).
@@ -283,7 +283,7 @@ Tabla 1. Funciones del trade marketing. Fuente: Adaptado de Labajo (2011).
 []{#_Toc126838701 .anchor}9.5. Gestión por categorías
 :::
 
-La gestión por categorías es un fenómeno que se puede definir como el proceso de colaboración entre fabricantes y distribuidores que define el concepto base de categoría como unidad de negocio, y cuyo objetivo es la mejora de los resultados en función del valor que se da al consumidor por su compra (The Partnering Group y Roland Berger y Partners, 1997; Labajo, 2011).
+La gestión por categorías es un fenómeno que se puede definir como el proceso de colaboración entre fabricantes y distribuidores que define el concepto base de categoría como unidad de negocio, y cuyo objetivo es la mejora de los resultados en función del valor que se da al consumidor a su compra (The Partnering Group y Roland Berger y Partners, 1997; Labajo, 2011).
 
 La **categoría es el conjunto de productos y servicios** que los consumidores perciben como complementarios o sustitutivos para satisfacer una necesidad. Los consumidores suelen realizar la cesta de la compra organizada por categorías. Por ejemplo, productos de alimentación para el desayuno, productos para el cuidado de las mascotas, etc. El hecho de definir las categorías ayuda a las empresas desde la perspectiva de la estrategia, debido al gran aumento en el número de referencias. Al igual que antes se justificaba la existencia del *trade marketing* debido a los cambios en la distribución, en este caso también se puede indicar que el origen de la gestión por categorías se basa en la importancia que tiene para el distribuidor la reducción y simplificación de la gestión del número tan elevado de categorías. Por tanto, y según Labajo (2011) la gestión por categorías vuelve a ser un **proceso de colaboración** a la vez que un **instrumento de marketing para el punto de venta** que define los siguientes aspectos para el establecimiento o grupo de establecimientos:
 
@@ -461,7 +461,7 @@ El conflicto horizontal ocurre entre los miembros del canal en el mismo nivel. E
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-La política de Mercadona con respecto a sus proveedores se basa en el establecimiento de relaciones de colaboración a corto plazo.
+La política de Mercadona con respecto a sus proveedores se basa en el establecimiento de relaciones de colaboración a largo plazo.
 :::
 
 > A. Verdadero.
@@ -476,7 +476,7 @@ Es falso, porque la política de Mercadona con respecto a sus proveedores se bas
 Indique cuál de las siguientes no es un área principal en la organización del *trade marketing*:
 :::
 
-> A. Los cambios en los departamentos de marketing y de ventas.
+> A. Los cambios en los departamentos de marketing y ventas.
 >
 > B. La incorporación del key account manager.
 >
@@ -485,7 +485,7 @@ Indique cuál de las siguientes no es un área principal en la organización del
 > \_ D. El desarrollo de la innovación de productos.
 
 ::: {custom-style="Feedback"}
-Los cambios en la forma de relacionarse en el canal de distribución han llevado a modificaciones en las funciones tradicionales de los departamentos de marketing y de ventas, así como cambios en su organización y estructura. En concreto, estos cambios se han manifestado en cuatro áreas principales: las modificaciones que experimentan los departamentos de marketing y ventas; la incorporación del jefe de grandes cuentas (*key account manager*); la estructura organizativa del *trade marketing*; y la figura del responsable por categorías (*category manager*). Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 9.3 de este documento de ideas clave.
+Los cambios en la forma de relacionarse en el canal de distribución han llevado a modificaciones en las funciones tradicionales de los departamentos de marketing y ventas, así como cambios en su organización y estructura. En concreto, estos cambios se han manifestado en cuatro áreas principales: las modificaciones que experimentan los departamentos de marketing y ventas; la incorporación del jefe de grandes cuentas (*key account manager*); la estructura organizativa del *trade marketing*; y la figura del responsable por categorías (*category manager*). Pueden encontrarse los detalles teóricos para esta respuesta en el apartado 9.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
