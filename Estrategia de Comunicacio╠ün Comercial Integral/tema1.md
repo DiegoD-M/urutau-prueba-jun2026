@@ -142,17 +142,17 @@ Hatch, J. (2021). *Communication is key to improving your business and your clie
 1.3. La comunicación comercial integral
 :::
 
-Durante años, **la función de comunicación en la mayoría de las organizaciones estuvo dominada por la publicidad en los medios de comunicación.** Las organizaciones confiaban principalmente en sus agencias de publicidad en casi todas las áreas de la comunicación de marketing.
+Durante años, **la función de comunicación en la mayoría de las organizaciones estuvo dominada por la publicidad en los medios de comunicación** Las organizaciones confiaban principalmente en sus agencias de publicidad en casi todas las áreas de la comunicación de marketing.
 
 Sin embargo, la mayor parte de las organizaciones solicitaban herramientas adicionales de promoción y comunicación. Por este motivo, las agencias de promoción de ventas y de marketing directo se consideraban servicios auxiliares utilizados de forma individual o para un proyecto concreto. Del mismo modo, las agencias de relaciones públicas se utilizaban para gestionar la publicidad, la imagen y los asuntos de la organización con los públicos oportunos de forma continua, pero no se consideraron participantes integrales en el proceso de comunicaciones de marketing.
 
-Las organizaciones construyeron fuertes barreras en torno a las diversas funciones del marketing y la comunicación, siendo gestionadas como prácticas separadas, con diferentes presupuestos, diferentes metas, objetivos y puntos de vista del mercado. Estas organizaciones no reconocían que **las herramientas de marketing y de comunicación debían coordinarse para comunicar de una manera efectiva y presentar una imagen consistente en** los mercados objetivos.
+Las organizaciones construyeron fuertes barreras en torno a las diversas funciones del marketing y la comunicación; siendo gestionadas como prácticas separadas, con diferentes presupuestos, diferentes metas, objetivos y puntos de vista del mercado. Estas organizaciones no reconocían que **las herramientas de marketing y de comunicación debían coordinarse para comunicar de una manera efectiva y presentar una imagen consistente en** los mercados objetivos.
 
 ::: {custom-style="Título Apartado 2"}
 Evolución de la comunicación comercial integral
 :::
 
-Desde hace varias décadas, muchas organizaciones detectaron la necesidad de una mayor integración estratégica de sus herramientas de comunicación. Estas organizaciones comenzaron a avanzar hacia **el** proceso de CCI, que implica la **coordinación de los diversos elementos de comunicación y otras actividades de marketing que se comunican con los clientes de una organización** (Estrella y Segovia, 2016; Ang, 2021).
+Desde hace varias décadas, muchas organizaciones han detectado la necesidad de una mayor integración estratégica de sus herramientas de comunicación. Estas organizaciones comenzaron a avanzar hacia **el** proceso de CCI, que implica la **coordinación de los diversos elementos de comunicación y otras actividades de marketing que se comunican con los clientes de una organización** (Estrella y Segovia, 2016; Ang, 2021).
 
 A medida que los profesionales del marketing adoptaron el concepto de CCI, comenzaron a pedir a sus agencias de publicidad que coordinaran el uso de una variedad de herramientas de comunicación en lugar de depender solo de la publicidad en los medios de comunicación. De este modo, **las organizaciones comenzaron a mirar más allá de las agencias de publicidad tradicionales** y a utilizar otros tipos de comunicación para desarrollar e implementar varios componentes de sus estrategias de comunicación.
 
@@ -162,7 +162,7 @@ Muchas agencias comenzaron a generar **sinergias entre las herramientas de comun
 El concepto de comunicación comercial integral
 :::
 
-La **Asociación Americana de Agencias de Publicidad** define la CCI como un concepto de planificación de comunicaciones de marketing que reconoce el valor agregado de un plan integral (Schultz, 1993) que evalúa los roles estratégicos de una variedad de herramientas de comunicación –por ejemplo, publicidad, marketing directo, promoción de ventas y relaciones públicas– y combina estas actividades para proporcionar claridad, consistencia y el máximo impacto en las comunicaciones. Esta definición se centra en el proceso de utilizar todas las formas de comunicación para lograr el máximo impacto en la comunicación realizada por la organización.
+La **Asociación Americana de Agencias de Publicidad** define la CCI como un concepto de planificación de las comunicaciones de marketing que reconoce el valor agregado de un plan integral (Schultz, 1993) que evalúa los roles estratégicos de una variedad de herramientas de comunicación –por ejemplo, publicidad, marketing directo, promoción de ventas y relaciones públicas– y combina estas actividades para proporcionar claridad, consistencia y el máximo impacto en las comunicaciones. Esta definición se centra en el proceso de utilizar todas las formas de comunicación para lograr el máximo impacto en la comunicación realizada por la organización.
 
 Otra perspectiva más amplia de este concepto considera **todas las fuentes de contacto de la marca u organización que un consumidor tiene con un producto o servicio** (Schultz, 2004). Así, se señala que el proceso de CCI requiere un enfoque de «gran imagen» para planificar programas de marketing y comunicación, y así coordinar las diversas funciones de comunicación. Esto requiere que las organizaciones desarrollen una estrategia total de comunicaciones de marketing reconociendo cómo todas las actividades de marketing de la organización se comunican con los consumidores.
 
@@ -194,7 +194,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Kotler y Armstrong (2023) definen la comunicación comercial integral (CCI) como una integración cuidadosa y coordinada de los muchos canales de comunicación de la empresa para entregar un mensaje claro, coherente y convincente sobre la organización y sus productos.
+Kotler y Armstrong (2023) definen la comunicación comercial integral (CCI) como una integración cuidadosa y coordinada de los muchos canales de comunicación de la empresa para entregar un mensaje claro, coherente y convincente sobre la organización y sobre sus productos.
 :::
 
 **El enfoque de la CCI ayuda a las organizaciones a identificar los métodos más apropiados y eficaces para comunicar y establecer relaciones con sus clientes y con otras partes interesadas** como empleados, proveedores, inversores, grupos de interés y el público en general. Las organizaciones utilizan la CCI para centrar mejor sus esfuerzos en la adquisición, la retención y el desarrollo de relaciones con los clientes y otras partes interesadas. Así se ha desarrollado un modelo de marketing basado en la comunicación que enfatiza la importancia de gestionar todas las comunicaciones corporativas o de marca, ya que colectivamente crean y mantienen las relaciones con los consumidores y las partes interesadas que impulsan el valor de la marca.
@@ -258,7 +258,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-El consumo en televisión medio para Europa occidental fue de 218 minutos al día para el año 2018, siendo inferior a los años anteriores. Para el año 2021, esta cifra bajo a 212 minutos al día para Europa occidental y 205 para Europa central y del este (Statista, 2021a.)
+El consumo en televisión medio para Europa occidental fue de 218 minutos al día para el año 2018, siendo inferior a los años anteriores. Para el año 2021, esta cifra bajó a 212 minutos al día para Europa occidental y 205 para Europa central y del este (Statista, 2021a.)
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -274,7 +274,7 @@ Sabías que…
 :::
 
 ::: {custom-style="Cuadro enlace"}
-Más del 74 % de los europeos mayores de 15 años declararon haber utilizado Internet todos o casi todos los días para en el período 2011-2023. La tecnología implica una nueva comunicación (Statista,2024b).
+Más del 74 % de los europeos mayores de 15 años declararon haber utilizado Internet todos o casi todos los días en el período 2011-2023. La tecnología implica una nueva comunicación (Statista,2024b).
 :::
 
 ::: {custom-style="Cuadro enlace"}
@@ -369,7 +369,7 @@ Figura 2. Puntos del contacto del consumidor. Fuente: adaptado de Belch y Belch 
 :::
 
 ::: {custom-style="Ejemplos"}
-Las organizaciones envían mensajes a los consumidores y a otros grupos de interés a través de todos los aspectos de su marketing mix, no solo de la comunicación. Los consumidores hacen inferencias sobre un producto con base en elementos como su diseño, apariencia, precio, servicio posventa y dónde y cómo se distribuye. Por ejemplo, un precio alto puede simbolizar la calidad para los consumidores, así como la forma o el diseño de un producto, su envase, su marca o la imagen del establecimiento en el que se venden.
+Las organizaciones envían mensajes a los consumidores y a otros grupos de interés a través de todos los aspectos de su marketing mix, no solo de la comunicación. Los consumidores hacen inferencias sobre un producto con base en elementos como su diseño, apariencia, precio, servicio posventa y en dónde y cómo se distribuye. Por ejemplo, un precio alto puede simbolizar la calidad para los consumidores, así como la forma o el diseño de un producto, su envase, su marca o la imagen del establecimiento en el que se venden.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -408,7 +408,7 @@ Luck, E., Barker, N. y Sassenberg, M. (2021). *Integrated Marketing Communicatio
 
 Schultz, D. E. (1993). Integrated Marketing Communications: maybe definition is in the point of view. *Marketing News, 27*(2), 17.
 
-Shultz, D. E. (2004). IMC Receives more appropriate definition. *Marketing News, 38*(15), 8-9.
+Schultz, D. E. (2004). IMC receives more appropriate definition. *Marketing News, 38*(15), 8-9.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -430,9 +430,9 @@ Finne, Å. y Grönroos, C. (2017). Communication-in-use: customer-integrated mar
 [[https://www.researchgate.net/publication/316028858_Communication-in-use_customer-integrated_marketing_communication]{.hyperlink custom-style="Hyperlink"}](https://www.researchgate.net/publication/316028858_Communication-in-use_customer-integrated_marketing_communication)
 :::
 
-Este artículo tiene como objetivo desarrollar un enfoque de comunicación comercial centrado en el consumidor y que tome como punto de partida el ecosistema del propio consumidor. Así, se desarrolla e introduce conceptualmente un enfoque de comunicación comercial integral con el cliente (CIMC) centrado en un concepto de comunicación en uso. El análisis ofrece como resultado un modelo CIMC, donde un cliente en su ecosistema individual, basado en la integración de un conjunto de mensajes procedentes de diferentes fuentes, da sentido a los muchos de los mensajes a los que está expuesto el público objetivo.
+Este artículo tiene como objetivo desarrollar un enfoque de comunicación comercial centrado en el consumidor y que tome como punto de partida el ecosistema del propio consumidor. Así, se desarrolla e introduce conceptualmente un enfoque de comunicación comercial integral para el cliente (CIMC) centrado en un concepto de comunicación en uso. El análisis ofrece como resultado un modelo CIMC, donde un cliente en su ecosistema individual, basado en la integración de un conjunto de mensajes procedentes de diferentes fuentes, da sentido a los muchos de los mensajes a los que está expuesto el público objetivo.
 
-Los resultados de este estudio indican la necesidad de un cambio de mentalidad de las organizaciones. Por tanto, el modelo CIMC requiere un cambio de mentalidad que guíe la forma en que las organizaciones y sus profesionales de marketing se comunican con los consumidores. La propuesta de este modelo CIMC proporciona pautas para la planificación de la comunicación de comercial.
+Los resultados de este estudio indican la necesidad de un cambio de mentalidad en las organizaciones. Por tanto, el modelo CIMC requiere un cambio de mentalidad que guíe la forma en que las organizaciones y sus profesionales de marketing se comuniquen con los consumidores. La propuesta de este modelo CIMC proporciona pautas para la planificación de la comunicación de comercial.
 
 ::: {custom-style="Cuadro enlace"}
 Accede al documento a través del aula en virtud del artículo 32.4 de la Ley de Propiedad Intelectual
@@ -448,7 +448,7 @@ Martucci, D. (2021). *How to begin the digital transformation process in marketi
 
 En esta aportación, más divulgativa, se destaca el cambio que han experimentado los medios de comunicación, principalmente debido a la crisis sanitaria de la COVID-19. El artículo expone que, aunque la pandemia hizo que muchas grandes corporaciones innovasen en su forma de operar y encontraban nuevas formas de ofrecer experiencias con poco o ningún contacto humano, no todas las marcas han sido capaces de adaptarse y, específicamente, en la forma de comunicarse con su público.
 
-El autor destaca que las empresas y las marcas deberían elaborar estrategias para crear nuevos modelos de cultura corporativa. En este sentido, es necesario una estrategia de CCI eficaz, una comunicación clara y que todos los empleados y partes interesadas tenga clara la evolución de la empresa, y estén de acuerdo con ella. En consecuencia, con esta lectura se tendrá una perspectiva más amplia y actual sobre el tema.
+El autor destaca que las empresas y las marcas deberían elaborar estrategias para crear nuevos modelos de cultura corporativa. En este sentido, es necesaria una estrategia de CCI eficaz, una comunicación clara y que todos los empleados y partes interesadas tengan clara la evolución de la empresa, y estén de acuerdo con ella. En consecuencia, con esta lectura se tendrá una perspectiva más amplia y actual sobre el tema.
 
 ::: {custom-style="Título A fondo"}
 La importancia de la comunicación integrada de marketing: el caso de Coca-Cola
@@ -458,7 +458,7 @@ La importancia de la comunicación integrada de marketing: el caso de Coca-Cola
 The Claudinia (4 de septiembre de 2017). *Ismael Pascual Dir de Comunicación Integrada de Coca Cola y Javier Guadiana hablan de Marketing* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=v0g9cEQs27Y]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=v0g9cEQs27Y)
 :::
 
-En este vídeo el director de comunicación integrada de Coca-Cola explica la importancia que tiene para la organización realizar una comunicación comercial integrada, tal y como se ha explicado a nivel teórico en las ideas clave. Con este vídeo el alumno tendrá una imagen visual de un concepto tan abstracto, al principio, como es la comunicación comercial integral.
+En este vídeo el director de comunicación integrada de Coca-Cola explica la importancia que tiene para la organización realizar una comunicación comercial integral, tal y como se ha explicado a nivel teórico en las ideas clave. Con este vídeo el alumno tendrá una imagen visual de un concepto tan abstracto, al principio, como es la comunicación comercial integral.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -568,9 +568,9 @@ El enfoque de la CCI busca que todas las actividades de marketing y comunicació
 Entre las razones que tienen las organizaciones para adoptar el enfoque de la CCI, ¿cuál no se considera una razón de las organizaciones para adoptar este enfoque?
 :::
 
-> \_ A. Adaptación de las organizaciones a un entorno estable, especialmente en lo que respecta a los consumidores y a la tecnología.
+> \_ A. Adaptación de las organizaciones a un entorno cambiante, especialmente en lo que respecta a los consumidores y a la tecnología.
 >
-> B. Cambios en el comportamiento de comportamiento de consumo de los medios de comunicación.
+> B. Cambios en el comportamiento de consumo de los medios de comunicación.
 >
 > C. El valor de integrar estratégicamente las diversas funciones de comunicación.
 >
@@ -590,10 +590,10 @@ La identidad de marca es (…)
 >
 > C. La imagen de la marca que un consumidor tiene en su mente.
 >
-> D. El resultado de la CCI que incluye la utilización de medios de comunicación masivos con el objetivo de obtener una gran repercusión de la marca.
+> D. El resultado de la CCI que incluye la utilización de medios de comunicación masivos con el objetivo de obtener una gran repercusión sobre la marca.
 
 ::: {custom-style="Feedback"}
-La identidad de marca es la suma de todos los puntos de contacto que los consumidores tienen con la marca y se extiende más allá de la experiencia o el resultado de su uso. Estos contactos también pueden ser el resultado de varias actividades de CCI utilizadas por la organización, incluyendo publicidad en los medios de comunicación masivos, ofertas de promoción de ventas, sitios web en Internet, entre otros. 
+La identidad de marca es la suma de todos los puntos de contacto que los consumidores tienen con la marca y se extiende más allá de la experiencia o del resultado de su uso. Estos contactos también pueden ser el resultado de varias actividades de CCI utilizadas por la organización, incluyendo publicidad en los medios de comunicación masivos, ofertas de promoción de ventas, sitios web en Internet, entre otros. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -605,7 +605,7 @@ Para conseguir un exitoso programa de CCI es necesario que las organizaciones te
 > B. Falso.
 
 ::: {custom-style="Feedback"}
-Un programa de CCI exitoso requiere una combinación correcta de las herramientas y técnicas de comunicación. Además, es preciso definir su papel y la medida en que pueden utilizarse, y coordinar su uso. Para lograr esto, es necesario que la organización tenga conocimiento de las herramientas de CCI que están disponibles y de las formas correctas en que pueden ser utilizadas. 
+Un programa de CCI exitoso requiere una combinación correcta de las herramientas y las técnicas de comunicación. Además, es preciso definir su papel y la medida en que pueden utilizarse, y coordinar su uso. Para lograr esto, es necesario que la organización tenga conocimiento de las herramientas de CCI que están disponibles y de las formas correctas en que pueden ser utilizadas. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -621,7 +621,7 @@ Los (…) representan una gran parte de un programa de CCI y tienen la ventaja d
 > D. Puntos de contacto inesperados.
 
 ::: {custom-style="Feedback"}
-Los demás puntos de contacto, generalmente, carecen de un control por parte de la organización, principalmente los puntos de contacto iniciados por el consumidor y los puntos de contacto inesperados. 
+Los demás puntos de contacto, generalmente, carecen de control por parte de la organización, principalmente los puntos de contacto iniciados por el consumidor y los puntos de contacto inesperados. 
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -637,5 +637,5 @@ Un mensaje de boca-oreja que consiste en una comunicación personal que proviene
 > D. Punto de contacto creado por la organización.
 
 ::: {custom-style="Feedback"}
-El tipo más influyente de contacto inesperado es un mensaje de boca-oído. 
+El tipo más influyente de contacto inesperado es un mensaje de boca a oreja. 
 :::
