@@ -82,7 +82,7 @@ Gestión Comercial y de Marketing
 []{#_Toc126658604 .anchor}1.1. Introducción y objetivos
 :::
 
-La función comercial no sería importante si no hubiera una demanda suficiente de productos y servicios que permitiera la obtención de beneficios a las empresas. En este sentido, el éxito de una empresa depende, en ocasiones, de la capacidad de comercializar sus bienes y servicios y de la capacidad para establecer relaciones con los clientes. Es cuando aparece la función comercial y el marketing. El valor del marketing está claro en el seno de las empresas y en la sociedad. Por ejemplo, ha ayudado a introducir nuevos productos que facilitan la vida de las personas. Si el marketing y la dirección comercial tienen éxito porque se genera demanda de productos y servicios, supondrá la creación de puestos de trabajo, se mejorará la cuenta de resultados, y las empresas podrán participar en actividades socialmente responsables. Por tanto, la dirección comercial y el marketing ocupan una posición central en las empresas y requiere la atención de todos los departamentos de la empresa.
+La función comercial no sería importante si no hubiera una demanda suficiente de productos y servicios que permitiera la obtención de beneficios para las empresas. En este sentido, el éxito de una empresa depende, en ocasiones, de la capacidad de comercializar sus bienes y servicios y de la capacidad para establecer relaciones con los clientes. Es cuando aparece la función comercial y el marketing. El valor del marketing está claro en el seno de las empresas y en la sociedad. Por ejemplo, ha ayudado a introducir nuevos productos que facilitan la vida de las personas. Si el marketing y la dirección comercial tienen éxito porque se genera demanda de productos y servicios, supondrá la creación de puestos de trabajo, se mejorará la cuenta de resultados, y las empresas podrán participar en actividades socialmente responsables. Por tanto, la dirección comercial y el marketing ocupan una posición central en las empresas y requiere la atención de todos los departamentos de la empresa.
 
 En este tema se estudia la comprensión de las necesidades del mercado, el proceso de marketing y su creación de valor, y la nueva realidad del marketing y la dirección comercial.
 
@@ -157,7 +157,7 @@ Figura 1. El proceso de marketing. Fuente: Adaptado de Kotler y Armstrong (2018)
 Paso 1. Comprensión del mercado y de las necesidades de los clientes
 :::
 
-En primer lugar, los profesionales del marketing deben comprender las necesidades y deseos de los clientes y del mercado en el que operan. Es necesario introducir algunos conceptos básicos relacionados con los clientes y el mercado: necesidades, deseos y demandas; ofertas de mercado (productos, servicios y experiencias); valor y satisfacción; intercambios y relaciones; y mercados.
+En primer lugar, los profesionales del marketing deben comprender las necesidades y deseos de los clientes y del mercado en que operan. Es necesario introducir algunos conceptos básicos relacionados con los clientes y el mercado: necesidades, deseos y demandas; ofertas de mercado (productos, servicios y experiencias); valor y satisfacción; intercambios y relaciones; y mercados.
 
 El concepto más básico que subyace al marketing es el de las **necesidades** humanas. Las necesidades humanas son estados de carencia percibida y siguiendo a Maslow (1991) son jerárquicas. Incluyen las necesidades básicas de alimentación, vestido, calor y seguridad; las necesidades sociales de pertenencia y afecto; y las necesidades individuales de conocimiento y autoexpresión. Los responsables de marketing no crearon estas necesidades, sino que son una parte básica del ser humano. Los **deseos** son la forma que toman las necesidades y dependen del entorno cultural y de la personalidad. Las necesidades son limitadas pero los deseos son ilimitados. Por ejemplo, la manera de satisfacer la necesidad de comida es muy distinta entre un americano y un español, o entre un vegetariano y un carnívoro. La **demanda** es la reacción ante un deseo o una necesidad cuando está respaldada por el poder adquisitivo. En función de las necesidades y los recursos, las personas demandan productos con beneficios que pueden añadir más valor y satisfacción.
 
@@ -166,7 +166,7 @@ El concepto más básico que subyace al marketing es el de las **necesidades** h
 TripAdvisor proporciona cada año casi dos millones de comentarios y opiniones relacionadas con los viajes entre los viajeros de todo el mundo, y millones de los viajeros utilizan sus evaluaciones como factor fundamental en la toma de sus decisiones.
 :::
 
-El marketing puede influir sobre los deseos y la demanda, pero no será el responsable de las necesidades, ya que son características humanas. Por ejemplo, la realización de un viaje a un hotel de gran lujo puede cubrir necesidades de estatus social y un anuncio publicitario puede generar influencia en su compra, pero no ha sido el responsable de crear la necesidad.
+El marketing puede influir sobre los deseos y la demanda, pero no serán los responsables de las necesidades, ya que son características humanas. Por ejemplo, la realización de un viaje a un hotel de gran lujo puede cubrir necesidades de estatus social y un anuncio publicitario puede generar influencia en su compra, pero no ha sido el responsable de crear la necesidad.
 
 Las necesidades y los deseos de los consumidores se satisfacen a través de **ofertas de mercado** (una combinación de productos, servicios y/o experiencias). Las ofertas de mercado no se limitan a productos físicos, sino que también incluyen servicios (servicios bancarios, aerolíneas, hoteles, servicios de reparación de viviendas, etc.). En ocasiones, se produce el fracaso de algunas ofertas de mercado debido a la miopía de marketing, que consiste en prestar más atención al producto en sí mismo que a sus beneficios o experiencias.
 
@@ -210,40 +210,40 @@ Paso 4. Creación de relaciones con los clientes
 La **gestión de las relaciones con los clientes** es uno de los conceptos más importantes de marketing. Se conoce comúnmente como **CRM (**por sus siglas en inglés – *Customer Relationship Management*). El elemento más relevante de esta gestión consiste en crear más valor y generar más satisfacción que la competencia. En un sentido más amplio, la gestión de las relaciones con los clientes se refiere a construir y mantener relaciones rentables con los clientes mediante la entrega de servicios de calidad, valor y satisfacción superiores.
 
 Atraer y retener clientes no es una tarea fácil, porque existe una amplia variedad de productos y servicios entre los que elegir. Por ello, un cliente suele comprar a la empresa que le ofrece el mayor valor percibido o los mayores beneficios por un producto. Se debe tener en cuenta que los clientes no emiten juicios objetivos sobre la oferta de una empresa, por ello se hablar del **valor percibido**. El valor puede significar una oferta adecuada a un precio asequible para algunos clientes. Sin embargo, para otros, el valor puede significar pagar más para obtener más.
-
+No hay texto en esta línea para corregir
 La **satisfacción** del cliente depende del rendimiento percibido de la oferta de productos en relación con sus expectativas. Por ello, las empresas se esfuerzan por mantener satisfechos a los clientes y, principalmente, a los más importantes. Con carácter general, los niveles más altos de satisfacción conducen a una mayor lealtad y, en consecuencia, mayor rendimiento para la empresa, porque los clientes recomendarán los productos de la empresa a otros clientes.
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Cuadro enlace"}
 **Te puede interesar…**\
 Sheedo Studio. (s. f.).
 :::
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Cuadro enlace"}
 7 ejemplos de campañas de Marketing Sostenible. *sheedostudio.com*
 :::
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Cuadro enlace"}
 [[https://sheedostudio.com/campanas-marketing-sostenible/#:%7E:text=Una%20campa%C3%B1a%20de%20marketing%20sostenible,para%20colaborar%20con%20los%20oc%C3%A9anos]{.hyperlink custom-style="Hyperlink"}](https://sheedostudio.com/campanas-marketing-sostenible/#:%7E:text=Una%20campa%C3%B1a%20de%20marketing%20sostenible,para%20colaborar%20con%20los%20oc%C3%A9anos)
 :::
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Título Apartado 2"}
 Paso 5. Resultados de la creación de valor
 :::
 
 Los resultados de las empresas que han empleado una adecuada gestión de relaciones con clientes ponen de manifiesto que los clientes satisfechos serán más leales y recomendarán sus productos. En ocasiones, una ligera caída en los niveles de satisfacción puede producir caídas en la lealtad. Esto puede ocurrir, por ejemplos, en épocas de recesión económica. Por ello, hay que tener muy presente que el objetivo de la gestión de las relaciones con el cliente es crear la satisfacción completa del cliente, porque es más barato mantener a un cliente antiguo que adquirir uno nuevo. Por lo tanto, las empresas de hoy en día deben crear sus propuestas de valor cuidadosamente y tratar muy bien a sus clientes rentables, porque perder un cliente significa perder más de una venta. Para conocer los resultados de la creación de valor se pueden utilizar tres indicadores:
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Viñeta primer nivel"}
 **Valor de vida del cliente** (*customer lifetime value*), que consiste en calcular los flujos de compras que un cliente podría hacer durante toda la vida que durase su relación con la empresa.
 :::
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Viñeta primer nivel"}
 **Participación del cliente** (*share of customer*), que consiste en medir el incremento de las compras de un cliente sobre una categoría de productos.
 :::
-
+No hay texto en esta línea para corregir
 ::: {custom-style="Viñeta primer nivel"}
 **Valor de capital del cliente** (*customer equity*), que se refiere a la suma total de los flujos de compras de todos los clientes de una empresa, es decir, el valor combinado del valor de vida de todos los clientes.
 :::
-
+No hay texto en esta línea para corregir
 Las empresas deben gestionar adecuadamente el capital del cliente, considerándolo como activos que pueden ser rentabilizados al máximo. Sin embargo, no todos los clientes supondrán una buena inversión para la empresa. Se puede realizar una clasificación en función de su rentabilidad y la gestión de las relaciones o lealtad futura que podrían mantener los clientes (véase la Figura 2). Cada grupo de clientes necesitará una estrategia diferente con el fin de gestionar las relaciones adecuadamente.
 
 ![Tabla
@@ -293,13 +293,13 @@ La pobreza, la contaminación, la escasez de agua, el cambio climático, las gue
 La Unión Europea ha creado su proyecto OBJETIVO 55, que obliga a las empresas y países a **lograr la neutralidad climática de aquí al año 2050** y a la reducción de las emisiones en al menos el 55 % antes del año 2030.
 :::
 
-Dado que los efectos del marketing y dirección comercial se extienden a la sociedad en su conjunto, los responsables de los departamentos de las empresas deben tener en cuenta el **contexto ético**, **medioambiental**, **legal** y **social de sus actividades**. Es necesario establecer un protocolo dentro de las empresas para poder lograr un cambio: la empresa debe determinar las necesidades, los deseos y los intereses de los mercados objetivo y satisfacerlos de manera más eficaz y eficiente que los competidores, al tiempo que se preserva o mejora el bienestar a largo plazo de los consumidores y de la sociedad.
+Dado que los efectos del marketing y dirección comercial se extienden a la sociedad en su conjunto, los responsables de los departamentos de las empresas deben tener en cuenta el **contexto ético**, **medioambiental**, **legal** y **social de sus actividades**. Es necesario establecer un protocolo dentro de las empresas para poder lograr un cambio: la empresa debe determinar las necesidades, los deseos y los intereses de los mercados objetivo y satisfacerlos de manera más eficaz y eficiente que los competidores, al mismo tiempo que se preserva o mejora el bienestar a largo plazo de los consumidores y de la sociedad.
 
 ::: {custom-style="Ejemplos"}
-**Los cambios en la nueva realidad del marketing y de la dirección comercial para obtener rentabilidad\**
-Tradicionalmente, las empresas han utilizado diferentes orientaciones para la comercialización de sus productos y servicios hasta llegar al enfoque de establecer relaciones con los clientes y realizar una propuesta de valor. En la actualidad, la oferta de valor y las relaciones están sometidas a los cambios sociales, económicos y tecnológicos que las empresas deben tener en cuenta.**\**
+**Los cambios en la nueva realidad del marketing y la dirección comercial para obtener rentabilidad\**
+Tradicionalmente, las empresas han utilizado diferentes orientaciones para la comercialización de sus productos y servicios hasta llegar al enfoque de establecer relaciones con los clientes y realizar una propuesta de valor. En la actualidad, la oferta de valor y las relaciones están sometidas a los cambios sociales, económicos y tecnológicos que las empresas deben tomar en cuenta.**\**
 Aplicar adecuadamente el marketing no es un accidente, sino que es el resultado de una cuidadosa planificación y ejecución utilizando herramientas y técnicas de última generación. Los expertos en marketing están actualizando las prácticas clásicas y poniendo en marcha otras nuevas para encontrar soluciones creativas y prácticas a las nuevas realidades del marketing con el fin de obtener rentabilidad.**\**
-Puedes consultar en la sección «A fondo» para ampliar tus conocimientos.
+Puedes consultar en la sección 'A fondo' para ampliar tus conocimientos.
 :::
 
 A continuación, puedes ver el vídeo *El intercambio de valor* en el que se habla sobre los intercambios de valor.
@@ -332,7 +332,7 @@ Importancia del marketing en la estrategia de negocio
 Villalba Mora, A. (29 de septiembre de 2021). ¿Por qué es importante el marketing en las empresas? *Asepyme*. [[https://asepyme.com/importante-marketing-empresas/]{.hyperlink custom-style="Hyperlink"}](https://asepyme.com/importante-marketing-empresas/)
 :::
 
-Este artículo tiene como objetivo explicar la importancia que tiene el plan de marketing dentro de la estrategia de negocio, y como el valor que aporta al mismo es crítico para su éxito o fracaso final.
+Este artículo tiene como objetivo explicar la importancia que tiene el plan de marketing dentro de la estrategia de negocio, y como el valor que aporta a él es crítico para su éxito o fracaso final.
 
 Conceptos como «cliente», «comunicación», «segmentación» o «marketing digital» son críticos para ser trabajados tanto en una gran empresa con miles de trabajadores, como en una pequeña empresa familiar o nuevo negocio.
 
@@ -348,7 +348,7 @@ Pursell, S. (26 de abril de 2022). Ventaja competitiva: qué es, característica
 
 En este blog podemos acceder a información muy importante sobre el concepto de ventaja competitiva, desde cómo conseguirla hasta algunos ejemplos de éxito.
 
-No estamos solos en el mercado, y es importante que no nos «enamoremos» de nuestra idea pensando que es la mejor porque es nuestra, tenemos que entender donde tenemos una oportunidad o un riesgo vs la competencia, y como podemos explotarlo. Un error muy común es pensar que, porque hagamos algo bien o con cierta calidad, inmediatamente estamos generando una ventaja competitiva, y esto no tiene por qué ser así, ya que la competencia puede estar haciéndolo tan bien o mejor que nosotros, o incluso, quizás eso que creemos que hacemos tan bien, sea algo en realidad absolutamente insignificante para el consumidor final, que nunca nos comprará por ese motivo.
+No estamos solos en el mercado, y es importante que no nos «enamoremos» de nuestra idea pensando que es la mejor porque es nuestra, tenemos que entender donde tenemos una oportunidad o un riesgo vs la competencia, y como podemos explotarlo. Un error muy común es pensar que, porque hagamos algo bien o con cierta calidad, inmediatamente estamos generando una ventaja competitiva; y esto no tiene por qué ser así, ya que la competencia puede estar haciéndolo tan bien o mejor que nosotros, o incluso quizás eso que creemos que hacemos tan bien sea algo en realidad absolutamente insignificante para el consumidor final, quien nunca nos comprará por ese motivo.
 
 **Cómo productos tradicionales se están transformado en servicios digitales**
 
@@ -474,7 +474,7 @@ Debido al incremento del comercio electrónico, de Internet móvil y de la penet
 Indica de las siguientes afirmaciones cuál es incorrecta:
 :::
 
-> \_ A. Los clientes emiten juicios objetivos sobre la oferta de una empresa, por ello no se debe hablar de valor percibido en marketing.
+> \_ A. Los clientes emiten juicios subjetivos sobre la oferta de una empresa, por ello se debe hablar de valor percibido en marketing.
 >
 > B. La satisfacción del cliente depende del rendimiento percibido de la oferta de productos en relación con sus expectativas.
 >
@@ -483,14 +483,14 @@ Indica de las siguientes afirmaciones cuál es incorrecta:
 > D. Los deseos son la forma que toman las necesidades y dependen del entorno cultural y de la personalidad.
 
 ::: {custom-style="Feedback"}
-La respuesta A es incorrecta porque los clientes no emiten juicios objetivos sobre la oferta de una empresa y por ello se habla de valor percibido. El resto de las afirmaciones son correctas.
+La respuesta A es incorrecta porque los clientes emiten juicios subjetivos sobre la oferta de una empresa y por ello se habla de valor percibido. El resto de las afirmaciones son correctas.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
 Según el modelo de cinco pasos del proceso de marketing, ¿cuál de los siguientes es el paso final en la creación de valor para los clientes?
 :::
 
-> A. Diseñar una estrategia de marketing orientada al cliente y comprender el mercado y las necesidades de los clientes.
+> A. Diseñar una estrategia de marketing orientada al cliente y comprender el mercado y las necesidades de los clientes es el primer paso.
 >
 > B. La construcción de un programa de marketing integrado.
 >
@@ -499,7 +499,7 @@ Según el modelo de cinco pasos del proceso de marketing, ¿cuál de los siguien
 > \_ D. Capturar el valor de los clientes para crear beneficios y capital de cliente.
 
 ::: {custom-style="Feedback"}
-Capturar el valor de los clientes y obtener resultados como el capital de cliente es el final del proceso de marketing. Pueden encontrarse los detalles teóricos para esta respuesta en el epígrafe 1.3 de este documento de ideas clave.
+Capturar el valor de los clientes y obtener resultados, como el capital de cliente, es el final del proceso de marketing. Pueden encontrarse los detalles teóricos para esta respuesta en el epígrafe 1.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
