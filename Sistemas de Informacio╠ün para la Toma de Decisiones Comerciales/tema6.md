@@ -82,7 +82,7 @@ Sistemas de Información para la Toma de Decisiones Comerciales
 []{#_Toc122515952 .anchor}6.1. Introducción y objetivos
 :::
 
-Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
+Las series temporales más utilizadas en *marketing* son las series históricas de ventas, aunque también es habitual el análisis temporal de otro tipo de variables, como los precios, el *stock* en almacén o datos procedentes de estudios de mercado continuos (notoriedad, imagen de marca, hábitos de consumo, etc.), entre otros. En este tema, nos centramos en el análisis de las ventas, con especial énfasis en el estudio de su comportamiento a lo largo del tiempo.
 
 ::: {custom-style="Destacados"}
 Las series temporales más utilizadas son las series históricas de ventas.
@@ -290,7 +290,7 @@ De acuerdo con la clasificación anterior, utilizamos los métodos ingenuos como
 Figura 7. Serie temporal de ventas sin tendencia ni estacionalidad.
 :::
 
-Los métodos ingenuos o *naive* de previsión de ventas son **métodos no paramétricos** muy sencillos que nos permiten realizar **previsiones de ventas a corto plazo:** un período más, ${\widehat{Y}}_{t + 1}$. La principal ventaja de estos métodos, aparte de su simplicidad, es que **no requieren de amplias series históricas** de datos para su utilización.
+Los métodos ingenuos o *naive* de previsión de ventas son **métodos no paramétricos** muy sencillos que nos permiten realizar **previsiones de ventas a corto plazo.** un período más, ${\widehat{Y}}_{t + 1}$. La principal ventaja de estos métodos, aparte de su simplicidad, es que **no requieren de amplias series históricas** de datos para su utilización.
 
 Los principales métodos ingenuos son el método de la última observación, la media histórica y la media móvil de orden 3. La previsión de ventas para un período más, ${\widehat{Y}}_{t + 1}$, con cada uno de estos métodos se realiza del siguiente modo:
 
@@ -384,7 +384,7 @@ Por el contrario, una **diferencia** importante con los métodos ingenuos es que
 Caso práctico 2
 :::
 
-A partir de los datos de ventas representados en la Figura 7, la estimación de ventas para el período «febrero de 2018» empleando la ecuación de la recta y un modelo AR (1) sería como mostramos en las Figuras 11 y 12.
+A partir de los datos de ventas representados en la Figura 7, la estimación de ventas para el período «febrero de 2018» empleando la ecuación de la recta y un modelo AR (1) sería como se muestra en las Figuras 11 y 12.
 
 Ambos métodos nos ofrecen un valor estimado de ventas para el mes de febrero de 2018 diferente. Por tanto, recurrimos al cálculo del error de predicción (PEA) para seleccionar el modelo más preciso (Figura 12), ya que el nivel de ajuste (fiabilidad) de los dos modelos es muy alto y similar \[R2= 92,32 % para la recta y R2= 92,27 % para el AR (1)\].
 
@@ -506,7 +506,7 @@ Plantilla para proyección de ventas
 Raeburn, A. (2 de julio de 2022). Cómo crear una plantilla para proyección de ventas en 5 sencillos pasos (con ejemplos). *Asana.* [[https://asana.com/es/resources/sales-forecast-template]{.hyperlink custom-style="Hyperlink"}](https://asana.com/es/resources/sales-forecast-template)
 :::
 
-Este artículo incide en la importancia de realizar una proyección de ventas y muestra cómo el hecho de tener organizado todo este proceso en una plantilla nos ayuda a establecer objetivos, definir presupuestos y perfeccionar el ciclo de ventas.
+Este artículo incide en la importancia de realizar una proyección de ventas y muestra cómo el hecho de tener todo este proceso organizado en una plantilla nos ayuda a establecer objetivos, definir presupuestos y perfeccionar el ciclo de ventas.
 
 ::: {custom-style="Título A fondo"}
 Métodos para pronosticar ventas
@@ -516,7 +516,7 @@ Métodos para pronosticar ventas
 Conduce Tu Empresa. (21 de abril de 2021). *¿Cuáles son los Métodos para pronosticar ventas? \| Técnicas de predicción comercial* \[Vídeo\]. YouTube. [[https://www.youtube.com/watch?v=lJky7TA7lUw]{.hyperlink custom-style="Hyperlink"}](https://www.youtube.com/watch?v=lJky7TA7lUw)
 :::
 
-Este vídeo presenta de una forma didáctica y sencilla diferentes variables que debemos tener en cuenta para realizar la planificación de ventas de nuestra empresa.
+Este vídeo presenta de forma didáctica y sencilla diferentes variables que debemos tener en cuenta para realizar la planificación de ventas de nuestra empresa.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -532,7 +532,7 @@ Este vídeo presenta de una forma didáctica y sencilla diferentes variables que
 
 > A. Datos de corte transversal recogidos en un momento específico del tiempo.
 >
-> \_ B. Una sucesión de valores observados en una variable en diferentes momentos del tiempo.
+> B. Una sucesión de valores observados en una variable en diferentes momentos del tiempo.
 >
 > C. Un grupo de observaciones atemporal.
 >
@@ -550,7 +550,7 @@ Los métodos ingenuos de previsión de ventas aplican para series:
 >
 > B. Con tendencia y sin estacionalidad.
 >
-> \_ C. Sin tendencia y sin estacionalidad.
+> C. Sin tendencia y sin estacionalidad.
 >
 > D. Con componentes cíclico e irregular.
 
@@ -584,7 +584,7 @@ Permite conocer las ventas a medio plazo (hasta un año con cierta fiabilidad).
 >
 > C. Media móvil de orden 3.
 >
-> \_ D. Regresión lineal simple.
+> D. Regresión lineal simple.
 
 ::: {custom-style="Feedback"}
 Los métodos ingenuos solo tienen en cuenta una variable, mientras que la regresión incorpora una variable explicada y una explicativa.
@@ -671,16 +671,16 @@ Consiste en tener en cuenta las ventas de los dos períodos anteriores.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-¿Qué utilidad tiene el cálculo de los errores medios para varios modelos de previsión de ventas?
+¿Cuál es la utilidad del cálculo de los errores medios para varios modelos de previsión de ventas?
 :::
 
-> A. Ilustrarnos sobre el grado de complejidad que presenta la ecuación de cada modelo.
+> A. Ilustrarnos sobre el grado de complejidad que presentan las ecuaciones de cada modelo.
 >
 > \_ B. Poder comparar la fiabilidad o bondad de ajuste de cada modelo.
 >
 > C. Complicar el resultado de los modelos con KPI adicionales.
 >
-> D. Poder comparar el grado de precisión de cada modelo.
+> D. Poder comparar los grados de precisión de cada modelo.
 
 ::: {custom-style="Feedback"}
 Los errores permiten comparar modelos para conocer cuál es capaz de explicar mejor el fenómeno.
