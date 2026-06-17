@@ -6,11 +6,11 @@ pandoc-filter: styles.lua
 Tema 5
 :::
 
-::: {custom-style="TtuloTema"}
+::: {custom-style="TítuloTema"}
 Estrategias comerciales y de marketing
 :::
 
-::: {custom-style="TtuloAsignatura"}
+::: {custom-style="TítuloAsignatura"}
 Gestión Comercial y de Marketing
 :::
 
@@ -120,7 +120,7 @@ Las cuatro etapas principales para el diseño de la estrategia comercial y de ma
 ¿Cómo se va a crear valor para los clientes?
 :::
 
-Para realizar la selección los clientes a los que se va a atender se disponen de las dos primeras etapas: segmentación del mercado y de la selección de los mercados objetivo. Seguidamente, la etapa tercera y la cuarta son para afrontar la decisión sobre una propuesta de valor y se puede utilizar la diferenciación y el posicionamiento. La combinación de estas etapas forma el diseño de la estrategia comercial y de marketing para crear valor. En cualquier caso, el posicionamiento de una marca debe atender las necesidades y preferencias de los segmentos. Por ejemplo, Dunkin Donuts y Starbucks han diseñado una estrategia comercial con un posicionamiento diferente porque se dirigen a públicos distintos.
+Para realizar la selección de los clientes a los que se va a atender se disponen de las dos primeras etapas: segmentación del mercado y de la selección de los mercados objetivo. Seguidamente, la tercera y la cuarta etapa son para afrontar la decisión sobre una propuesta de valor y se puede utilizar la diferenciación y el posicionamiento. La combinación de estas etapas forma el diseño de la estrategia comercial y de marketing para crear valor. En cualquier caso, el posicionamiento de una marca debe atender las necesidades y preferencias de los segmentos. Por ejemplo, Dunkin' Donuts y Starbucks han diseñado una estrategia comercial con un posicionamiento diferente porque se dirigen a públicos distintos.
 
 ![Diagrama
 Descripción generada automáticamente](tema5_media/image1.jpg){width="5.708333333333333in" height="2.970138888888889in"}
@@ -152,7 +152,7 @@ La segmentación del mercado consiste en **dividir un mercado en grupos de compr
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Sustancialidad**: los segmentos tienen que ser de un tamaño suficiente para que el desarrollo de acciones de marketing sea rentable para la empresa. Es decir, los segmentos demasiado pequeños podrían descartarse si, tras un análisis detallado, se consideran que no son sustanciales.
+**Sustancialidad**: los segmentos tienen que ser de un tamaño suficiente para que el desarrollo de acciones de marketing sea rentable para la empresa. Es decir, los segmentos demasiado pequeños podrían descartarse si, tras un análisis detallado, se considera que no son sustanciales.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -192,7 +192,7 @@ Figura 2. Estrategias de segmentación. Fuente: Adaptado de Esteban-Talaya y Mon
 **Estrategia de contrasegmentación**: se trata de reagrupar en lugar de dividir el mercado. Se utiliza cuando es necesario reducir la oferta para simplificar la cartera de productos, con el fin de reducir costes y bajar los precios. Es una práctica habitual en momentos de crisis o cuando se produce una disminución en la demanda.
 :::
 
-Existen varios factores que determinan la elección de una estrategia u otra. Cuando las necesidades de los consumidores sean bastante similares, se optará por una estrategia indiferenciada o de masas. Por el contrario, cuando los consumidores presente notables diferencias en sus necesidades se optará por una estrategia diferenciada o concentrada.
+Existen varios factores que determinan la elección de una estrategia u otra. Cuando las necesidades de los consumidores sean bastante similares, se optará por una estrategia indiferenciada o de masas. Por el contrario, cuando los consumidores presentan notables diferencias en sus necesidades se optará por una estrategia diferenciada o concentrada.
 
 ::: {custom-style="Ejemplos"}
 **La estrategia de segmentación: *buyer* persona\**
@@ -201,7 +201,7 @@ Con ello conseguimos:\
 - Describir a nuestro consumidor, no solo sus resultados o sus volúmenes de compra.\
 - Nos obliga a pensar en motivaciones de compra, satisfacción…\
 - Nos ayuda a tomar decisiones comerciales y de marketing.\
-Para crear un buen perfil de *buyer* persona es muy importante centrarse en aquellas variables realmente importantes a la hora de tomar una decisión de compra. Nos da igual (excepto si somos una marca de peluquería) si esa persona es rubia o morena, pero si es muy importante saber dónde vive, donde trabaja, qué estilo de vida tiene, para qué quiere comprar el producto (por necesidad, por experiencia, etc.) cómo lo hace (venta *online*, venta asesorada…), qué alternativas tiene en el mercado, y muy importante, saber qué le puede frenar a la hora de comprarnos, por ejemplo, si es un usuario digital, probablemente no esté dispuesto a esperar más de 24 horas por recibir el producto en su casa.\
+Para crear un buen perfil de *buyer* persona es muy importante centrarse en aquellas variables realmente importantes a la hora de tomar una decisión de compra. Nos da igual (excepto si somos una marca de peluquería) si esa persona es rubia o morena, pero sí es muy importante saber dónde vive, donde trabaja, qué estilo de vida tiene, para qué quiere comprar el producto (por necesidad, por experiencia, etc.) cómo lo hace (venta *online*, venta asesorada…), qué alternativas tiene en el mercado, y muy importante, saber qué le puede frenar a la hora de comprarnos, por ejemplo, si es un usuario digital, probablemente no esté dispuesto a esperar más de 24 horas por recibir el producto en su casa.\
 Puedes consultar en la sección «A fondo» para ampliar tus conocimientos sobre este tema.
 :::
 
@@ -209,7 +209,7 @@ Puedes consultar en la sección «A fondo» para ampliar tus conocimientos sobre
 []{#_Toc68866943 .anchor}5.4. Diferenciación y posicionamiento
 :::
 
-A parte de determinar a qué segmentos de mercado se dirigirá la empresa, también tiene que decidir la propuesta de valor que ofrecerá. Es decir, se trata de crear un valor diferenciado para los segmentos objetivo y la posición que quiere ocupar en ese segmento. La estrategia de **diferenciación** consiste en realizar una oferta de productos y servicios que el cliente perciba como diferente y que esté dispuesto a pagar un precio superior o el precio que establece la empresa. La diferenciación tiene su base en las características del producto (tangibles e intangibles), en la forma de hacer los negocios por parte de la empresa y la forma que utiliza para comunicarse con los clientes (por ejemplo, comportamiento ético y ser una empresa socialmente responsable), y en las características del mercado (la diferencia de precio con respecto a los competidores, o si los clientes perciben el producto diferente a los demás, entre otros aspectos). Un ejemplo es la marca Geox que diferencian sus productos a través de las suelas porque favorecen la respiración de los pies. El **posicionamiento** se define como el lugar que ocupa el producto en la mente de los consumidores con relación a los productos de la competencia.
+Aparte de determinar a qué segmentos de mercado se dirigirá la empresa, también tiene que decidir la propuesta de valor que ofrecerá. Es decir, se trata de crear un valor diferenciado para los segmentos objetivo y la posición que quiere ocupar en ese segmento. La estrategia de **diferenciación** consiste en realizar una oferta de productos y servicios que el cliente perciba como diferente y que esté dispuesto a pagar un precio superior o el precio que establece la empresa. La diferenciación tiene su base en las características del producto (tangibles e intangibles), en la forma de hacer los negocios por parte de la empresa y la forma que utiliza para comunicarse con los clientes (por ejemplo, comportamiento ético y ser una empresa socialmente responsable), y en las características del mercado (la diferencia de precio con respecto a los competidores, o si los clientes perciben el producto diferente a los demás, entre otros aspectos). Un ejemplo es la marca Geox, que diferencia sus productos a través de las suelas porque favorecen la respiración de los pies. El **posicionamiento** se define como el lugar que ocupa el producto en la mente de los consumidores con relación a los productos de la competencia.
 
 ::: {custom-style="Cuadro enlace"}
 **Te puede interesar…\**
@@ -218,7 +218,7 @@ Ana Isabel Sordo. (s. f.). Mapa de posicionamiento de productos: qué es y cómo
 
 La posición de un producto es el conjunto de percepciones, impresiones y los sentimientos que los consumidores tienen por el producto con relación a los de la competencia. Elegir un posicionamiento en el mercado supone el conocimiento de las actitudes del consumidor hacia los productos competidores para dotar al producto de los aspectos diferenciales. El enfoque básico del posicionamiento no es solo crear algo nuevo y diferente, sino trabajar lo que se incluye en la mente del consumidor. El posicionamiento puede afectar a las *4 Ps*, ya que condiciona tanto al producto (por ejemplo, el concepto de seguridad de los vehículos de Volvo), como al precio (los precios más elevados de los helados Häagen-Dazs), a la distribución o a la comunicación. Por tanto, se trata de una herramienta con un gran poder que ha cambiado, por ejemplo, la forma de hacer publicidad.
 
-La posición de cada producto o marca es dinámica, es decir, pueda actualizarse y adaptarse a los cambios del mercado, que se denomina **reposicionamiento**. Cuando se trata de cambiar una nueva idea o producto en la mente del consumidor se realiza el reposicionamiento, proceso muy vinculado con la reputación de la marca.
+La posición de cada producto o marca es dinámica, es decir, puede actualizarse y adaptarse a los cambios del mercado, que se denomina **reposicionamiento**. Cuando se trata de introducir una nueva idea o producto en la mente del consumidor se realiza el reposicionamiento, proceso muy vinculado con la reputación de la marca.
 
 Una técnica muy útil para fijar el posicionamiento de las empresas son los **mapas de posicionamiento**, que muestran las percepciones de los consumidores sobre sus marcas frente a la competencia. Se trata de una herramienta que permite identificar de forma gráfica el lugar que ocupa cada marca respecto a los atributos de clasificación seleccionados (ver la figura siguiente).
 
@@ -232,11 +232,11 @@ Figura 3. Mapa de posicionamiento aplicado al sector del automóvil. Fuente: Ada
 La puesta en marcha de una estrategia de posicionamiento incluye una serie de etapas, incluidas en la «Figura 4»:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Etapa 1**. Identificación de ventajas competitivas: para construir relaciones rentables con los clientes, los expertos de marketing deben conocer a los clientes mejor que los competidores para ofrecerles un valor superior. La empresa que pueda diferenciarse y ofrecer a los clientes este valor superior, conseguirá una ventaja competitiva. Para ello, la empresa se debe posicionar cumpliendo sus promesas y ofreciendo realmente el posicionamiento diferencial que transmite a sus clientes. Las ventajas competitivas pueden están vinculadas al producto, servicio, precio, distribución, imagen o comunicación.
+**Etapa 1**. Identificación de ventajas competitivas: para construir relaciones rentables con los clientes, los expertos de marketing deben conocer a los clientes mejor que los competidores para ofrecerles un valor superior. La empresa que pueda diferenciarse y ofrecer a los clientes este valor superior, conseguirá una ventaja competitiva. Para ello, la empresa se debe posicionar cumpliendo sus promesas y ofreciendo realmente el posicionamiento diferencial que transmite a sus clientes. Las ventajas competitivas pueden estar vinculadas al producto, servicio, precio, distribución, imagen o comunicación.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-**Etapa 2**. Selección de ventajas competitivas: las empresas que cuenten con varias ventajas competitivas deben elegir aquéllas sobre las que construir su posicionamiento. Los atributos distintivos seleccionados deben cumplir una serie de requisitos: ser distintivo, importante, superior, rentable, comunicable, exclusivo y asequible.
+**Etapa 2**. Selección de ventajas competitivas: las empresas que cuenten con varias ventajas competitivas deben elegir aquellas sobre las que construir su posicionamiento. Los atributos distintivos seleccionados deben cumplir una serie de requisitos: ser distintivo, importante, superior, rentable, comunicable, exclusivo y asequible.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -258,7 +258,7 @@ Figura 4. Etapas del posicionamiento. Fuente: Adaptado de Esteban-Talaya y Mond�
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…\**
-La marca Red Bull, se posiciona como «la bebida que más energía te da cuando la necesitas». Para ello, patrocina los principales eventos de aventura y riesgo del mundo, y en su página web el 90 % de los contenidos son relacionados con el universo Red Bull y solo un 10 % se dedica a hablar de sus productos y su tienda *onlin*e.
+La marca Red Bull, se posiciona como «la bebida que más energía te da cuando la necesitas.” Para ello, patrocina los principales eventos de aventura y riesgo del mundo, y en su página web el 90 % de los contenidos son relacionados con el universo Red Bull y solo un 10 % se dedica a hablar de sus productos y su tienda *onlin*e.
 :::
 
 Otro aspecto relevante es el número de beneficios buscados en los que se deberían centrar las empresas. Algunos expertos defienden que solo se debería promocionar un solo beneficio. Sin embargo, otros plantean que se deberían basar al menos en dos. A medida que aumenta el número de beneficios asociados a la marca, se puede perder claridad del posicionamiento y aumenta el riesgo de que los compradores potenciales tengan una vaga idea del producto, error conocido como **infraposicionamiento**; o una imagen confusa por la multitud de aspectos destacados, **posicionamiento confuso**; o que consideren poco fiables las asociaciones buscadas por la marca, **posicionamiento dudoso**.
@@ -287,7 +287,7 @@ Dentro de una misma empresa, pueden emplearse **estrategias diferentes para dist
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-La **posición no es absoluta**, varía según la distribución de cuotas de mercado y el grado de diferenciación de los productos. Hay sectores como el del vino que presentan una gran dispersión; mientras que otros, como las petroleras, el grado de concentración es muy elevado.
+La **posición no es absoluta**, varía según la distribución de cuotas de mercado y el grado de diferenciación de los productos. Hay sectores como el del vino que presentan una gran dispersión, mientras que en otros, como las petroleras, el grado de concentración es muy elevado.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -333,7 +333,7 @@ Tabla 2. Estrategias competitivas en función del papel que desempeñan las empr
 Estrategia de empresa líder en el mercado
 :::
 
-La mayoría de los sectores tienen una empresa líder en el mercado. Esta empresa líder presenta la cuota mayor y generalmente condiciona a las demás empresas en cambios de precios, introducción de nuevos productos, distribución o gastos de promoción. El líder puede ser o no admirado o respetado. Los competidores se centran en el líder como compañía para desafiar, imitar o evitar. Entre las empresas líderes más conocidas destacan McDonald’s en comida rápida, Coca-Cola en bebidas o Google en búsquedas por internet.
+La mayoría de los sectores tienen una empresa líder en el mercado. Esta empresa líder presenta la mayor cuota y generalmente condiciona a las demás empresas en cambios de precios, introducción de nuevos productos, distribución o gastos de promoción. El líder puede ser o no admirado o respetado. Los competidores se centran en el líder como compañía para desafiar, imitar o evitar. Entre las empresas líderes más conocidas destacan McDonald’s en comida rápida, Coca-Cola en bebidas o Google en búsquedas por internet.
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…\**
@@ -355,7 +355,7 @@ Para continuar ocupando la **posición número uno en el mercado**, la empresa l
 > Este tipo de estrategia también forma parte de la actitud estratégica activa. Por ejemplo, dado que en la actualidad algunos consumidores rechazan el azúcar y los ingredientes artificiales y puede ser visto como un punto débil, algunas empresas como Schweppes han optado por potenciar la naturalidad y reducir los azúcares añadidos de las bebidas, a la vez que mostrar un mayor compromiso social, con el fin de satisfacer a un consumidor cada vez más exigente.
 
 ::: {custom-style="Viñeta primer nivel"}
-**Expansión de la cuota de mercado**: los líderes del mercado también pueden crecer **aumentando aún más sus cuotas de mercado**. En esta línea, muchas empresas han perseguido un aumento de sus cuotas de mercado para mejorar su rentabilidad. En algunas ocasiones, un pequeño aumento en la cuota de mercado puede generar aumentos relevantes en los beneficios. En este tipo de estrategia, que también formar parte de la actitud estratégica activa, es importante asegurarse que el aumento en la cuota de mercado no provoque reacciones negativas de los competidores que confluyan por ejemplo en una guerra de precios.
+**Expansión de la cuota de mercado**: los líderes del mercado también pueden crecer **aumentando aún más sus cuotas de mercado**. En esta línea, muchas empresas han perseguido un aumento de sus cuotas de mercado para mejorar su rentabilidad. En algunas ocasiones, un pequeño aumento en la cuota de mercado puede generar aumentos relevantes en los beneficios. En este tipo de estrategia, que también forma parte de la actitud estratégica activa, es importante asegurarse que el aumento en la cuota de mercado no provoque reacciones negativas de los competidores que confluyan por ejemplo en una guerra de precios.
 :::
 
 Por otro lado, las empresas pueden llevar a cabo **estrategias defensivas** evaluando constantemente la evolución de los competidores desde una perspectiva de *benchmarking*, es decir, identificando las actuaciones realizadas por las empresas retadoras o por nuevos entrantes.
@@ -369,7 +369,7 @@ Este tipo de estrategia es el que llevan a cabo las empresas que son **segundas 
 La empresa retadora puede llevar a cabo sus ataques al competidor elegido de diferentes formas:
 
 ::: {custom-style="Viñeta primer nivel"}
-**Ataque frontal o directo**: este tipo de ataque consiste en emplear la misma estrategia y acciones de marketing que la empresa que pretende atacar. Por ejemplo, mediante el lanzamiento de un producto que coincida con el del competidor, una misma política de precios o de distribución, o las mismas acciones de comunicación. En este ataque se actúa **sobre las fortalezas del competidor** en lugar de sus debilidades. Este tipo de estrategia no tiene mucho sentido si el competidor tiene mucho menos recursos que el competidor al que pretende atacar. Y, por tanto, en esos casos se recomiendan otros tipos de ataques como el indirecto.
+**Ataque frontal o directo**: este tipo de ataque consiste en emplear la misma estrategia y acciones de marketing que la empresa que pretende atacar. Por ejemplo, mediante el lanzamiento de un producto que coincida con el del competidor, una misma política de precios o de distribución, o las mismas acciones de comunicación. En este ataque se actúa **sobre las fortalezas del competidor** en lugar de sus debilidades. Este tipo de estrategia no tiene mucho sentido si el competidor tiene muchos menos recursos que el competidor al que pretende atacar. Y, por tanto, en esos casos se recomiendan otros tipos de ataques como el indirecto.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -441,7 +441,7 @@ Método TAM, SAM, SOM
 Silva, L. (8 de marzo de 2022). TAM, SAM, SOM: ¿qué son y cómo se calculan? *HubSpot*. [[https://blog.hubspot.es/marketing/tam-sam-som]{.hyperlink custom-style="Hyperlink"}](https://blog.hubspot.es/marketing/tam-sam-som)
 :::
 
-Estos conceptos son muy útiles a la hora de segmentar de forma eficaz, ya que es muy importante que no nos engañemos a nosotros mismos y sepamos cual es nuestro potencial real del mercado y nuestras posibilidades de éxito.
+Estos conceptos son muy útiles a la hora de segmentar de forma eficaz, ya que es muy importante que no nos engañemos a nosotros mismos y sepamos cuál es nuestro potencial real del mercado y nuestras posibilidades de éxito.
 
 Un gran error habitual es pensar que el SAM es nuestro mercado real al que podemos llegar, cuando realmente si conseguimos crear un producto o servicio bien diferenciado en el mercado, solo conseguiremos alcanzar un % de cuota del SOM.
 
@@ -450,7 +450,7 @@ Puntos clave que motivan la venta en una reunión comercial
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-comunika2. (s. f.). La importancia de una buena segmentación de tu público objetivo. *comunika2.com*. [[https://comunika2.com/es/blog/204/la-importancia-deuna-buena-segmentacion]{.hyperlink custom-style="Hyperlink"}](https://comunika2.com/es/blog/204/la-importancia-deuna-buena-segmentacion)
+comunika2. (s. f.). La importancia de una buena segmentación de tu público objetivo. *comunika2.com*. [[https://comunika2.com/es/blog/204/la-importancia-de-una-buena-segmentacion]{.hyperlink custom-style="Hyperlink"}](https://comunika2.com/es/blog/204/la-importancia-deuna-buena-segmentacion)
 :::
 
 Algunos profesionales del marketing hacen referencia a otros criterios de segmentación diferentes a los demográficos, ya que este tipo de variables no son suficientes para servir como una base para definir patrones de compra. Además, criterios diferentes a los demográficos podrían ayudar a las empresas a determinar canales de distribución idóneos y satisfacer las necesidades de publicidad. Por tanto, se trata de criterios que permiten obtener una mayor información sobre la importancia que los consumidores otorgan a los productos o categorías de productos, permiten reforzar la identidad de marca y favorecen la definición más adecuada de los productos que se deberían fabricar en las empresas.
@@ -460,7 +460,7 @@ Cómo realizar un buen retargeting de forma segmentada
 :::
 
 ::: {custom-style="Cuadro «Cómo estudiar» y Referencias"}
-Patricia Luneznik. (22 de marzo de 2023). Estrategias de *retargeting* más efectivas para tus campañas. agenciaseo.eu. [[https://agenciaseo.eu/retargeting/]{.hyperlink custom-style="Hyperlink"}](https://agenciaseo.eu/retargeting/)
+Patricia Lunesnik. (22 de marzo de 2023). Estrategias de *retargeting* más efectivas para tus campañas. agenciaseo.eu. [[https://agenciaseo.eu/retargeting/]{.hyperlink custom-style="Hyperlink"}](https://agenciaseo.eu/retargeting/)
 :::
 
 El *retargeting* es una estrategia de marketing digital que permite volver a impactar a usuarios que han interactuado previamente con la marca, ya sea visitando tu sitio web, redes sociales o mostrando interés en tus productos o servicios. Su objetivo principal es reenganchar a estos potenciales clientes y guiarlos nuevamente hacia el embudo de conversión.
@@ -530,7 +530,7 @@ La segmentación de mercados es la respuesta correcta. Pueden encontrarse más d
 > \_ D. Todos los criterios indicados se emplean como variables de segmentación.
 
 ::: {custom-style="Feedback"}
-La respuesta correcta en la D. Pueden encontrarse más detalles teóricos para esta respuesta en el apartado 5.3 de este documento de ideas clave.
+La respuesta correcta es la D. Pueden encontrarse más detalles teóricos para esta respuesta en el apartado 5.3 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -550,7 +550,7 @@ La respuesta correcta es la B. Pueden encontrarse los detalles teóricos para es
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Una estrategia de segmentación dirigida a un único segmento a o un número reducido de grupos se denomina:
+Una estrategia de segmentación dirigida a un único segmento a un único segmento o a un número reducido de grupos se denomina:
 :::
 
 > A. Individual.
@@ -578,7 +578,7 @@ Representa el lugar que ocupa el producto en la mente de los consumidores respec
 > \_ D. El posicionamiento.
 
 ::: {custom-style="Feedback"}
-La respuesta correcta en la D, ya que recoge el significado de posicionamiento. Pueden encontrarse más detalles teóricos para esta respuesta en el apartado 5.4 de este documento de ideas clave.
+La respuesta correcta es la D, ya que recoge el significado de posicionamiento. Pueden encontrarse más detalles teóricos para esta respuesta en el apartado 5.4 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -594,7 +594,7 @@ El proceso de posicionamiento incluye las siguientes cuatro etapas:
 > \_ D. Identificación de ventajas competitivas, selección de ventajas competitivas, selección de la estrategia de posicionamiento y comunicación del posicionamiento seleccionado.
 
 ::: {custom-style="Feedback"}
-La respuesta correcta en la D, ya que recoge las cuatro etapas correctas de la estrategia del posicionamiento. Pueden encontrarse más detalles teóricos para esta respuesta en el apartado 5.4 de este documento de ideas clave.
+La respuesta correcta es la D, ya que recoge las cuatro etapas correctas de la estrategia del posicionamiento. Pueden encontrarse más detalles teóricos para esta respuesta en el apartado 5.4 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
