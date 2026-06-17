@@ -133,10 +133,10 @@ En tercer lugar, cuando los negocios pretenden mantenerse a lo largo de los año
 
 ::: {custom-style="Cuadro enlace"}
 **Sabías que…**\
-El ciclo de vida de cada producto varía dependiendo del tipo y del mercado en el que actúa. Por ejemplo, un modelo nuevo de *smartphone* de la compañía Samsung tiene de vida útil de apenas un año antes de que aparezca una nueva versión con importantes modificaciones, mientras que la aspirina de la compañía Bayern lleva más de 50 años en el mercado sin apenas cambios en su composición y diseño.
+El ciclo de vida de cada producto varía dependiendo del tipo y del mercado en el que actúa. Por ejemplo, un modelo nuevo de *smartphone* de la compañía Samsung tiene de vida útil de apenas un año antes de que aparezca una nueva versión con importantes modificaciones, mientras que la aspirina de la compañía Bayer lleva más de 50 años en el mercado sin apenas cambios en su composición y diseño.
 :::
 
-De este modo, la empresa también puede/debe poner en marcha programas de innovación y desarrollar nuevas ideas de negocio para atender mercados existentes o nuevos mercados. Para el desarrollo de estos nuevos productos, la empresa puede crear nuevos conceptos en sus propios laboratorios, o puede contratar investigadores independientes o empresas externas para desarrollar nuevos productos específicos o nuevas ideas que proporcionen nuevas percepciones y puntos de vista sobre las características o usos de un producto. Por ejemplo, el lanzamiento y el éxito de la cámara GoPro reside en un convencimiento de que ayuda a la gente a capturar, compartir y celebrar con los demás las experiencias más significativas de sus vidas (Kotler & Armstrong, 2018). En cualquier caso, después de desarrollar el concepto de un producto y su plan de marketing se debe **evaluar la viabilidad** de la propuesta de negocio. La dirección comercial necesita preparar previsiones de ventas, costes y utilidades para determinar si satisfacen los objetivos de la empresa. Por ejemplo, un nuevo producto podría **fracasar** si se realiza una inadecuada estimación del tamaño del mercado.
+De este modo, la empresa también puede o debe poner en marcha programas de innovación y desarrollar nuevas ideas de negocio para atender mercados existentes o nuevos mercados. Para el desarrollo de estos nuevos productos, la empresa puede crear nuevos conceptos en sus propios laboratorios, o puede contratar investigadores independientes o empresas externas para desarrollar nuevos productos específicos o nuevas ideas que proporcionen nuevas percepciones y puntos de vista sobre las características o usos de un producto. Por ejemplo, el lanzamiento y el éxito de la cámara GoPro reside en un convencimiento de que ayuda a la gente a capturar, compartir y celebrar con los demás las experiencias más significativas de sus vidas (Kotler & Armstrong, 2018). En cualquier caso, después de desarrollar el concepto de un producto y su plan de marketing se debe **evaluar la viabilidad** de la propuesta de negocio. La dirección comercial necesita preparar previsiones de ventas, costes y utilidades para determinar si satisfacen los objetivos de la empresa. Por ejemplo, un nuevo producto podría **fracasar** si se realiza una inadecuada estimación del tamaño del mercado.
 
 Por último, entre todos los elementos intangibles que permiten a una empresa crecer y consolidarse en un mercado, probablemente la **marca** sea el más destacado. El éxito de una marca consolida sus productos en el mercado y facilita la introducción de innovaciones. Sin embargo, no es una tarea fácil, porque depende de una gran inversión en imagen y reconocimiento de la marca, además de una buena planificación a largo plazo.
 
@@ -156,11 +156,11 @@ El **precio** es el único elemento de la mezcla de marketing que **produce ingr
 
 Las decisiones de fijación de precios son complejas y deben tener en cuenta muchos factores: la empresa, los clientes, la competencia, y el entorno de marketing. Los responsables de los departamentos comercial y de marketing de las empresas saben que sus decisiones de fijación de precios también deben ser coherentes con la estrategia de marketing de la empresa y su posicionamiento de marca. La importancia del precio, entre otros aspectos, radica en que es un **elemento táctico y estratégico**.
 
-A lo largo de la de la historia, los precios se fijaron mediante **negociación** entre compradores y vendedores. Fijar un precio para todos los compradores es una idea relativamente moderna que surgió con el desarrollo de la gran distribución a finales del siglo XIX. Sin embargo, las prácticas de fijación de precios han cambiado significativamente, gracias en parte a la grave recesión económica en 2008-2009, una lenta recuperación y a los rápidos avances tecnológicos.
+A lo largo de la historia, los precios se fijaron mediante **negociación** entre compradores y vendedores. Fijar un precio para todos los compradores es una idea relativamente moderna que surgió con el desarrollo de la gran distribución a finales del siglo XIX. Sin embargo, las prácticas de fijación de precios han cambiado significativamente, gracias en parte a la grave recesión económica en 2008-2009, una lenta recuperación y a los rápidos avances tecnológicos.
 
 Además, la irrupción de la generación *millennial* también aporta nuevas actitudes y valores al consumo diferentes a las de generaciones anteriores. Todos estos elementos generan nuevos comportamientos que están creando una **economía colaborativa** en la que los consumidores comparten sus bienes y habilidades para conseguir extraer más valor de las posesiones que tienen y los precios son más difíciles de controlar por parte de las empresas. Por lo tanto, en esta economía colaborativa, todos pueden ser tanto un consumidor como un fabricante o proveedor de un servicio, consolidando en el mismo individuo los beneficios de ambos roles.
 
-La **confianza** y la **buena reputación** son cruciales en cualquier intercambio, pero se vuelven imprescindibles en una economía colaborativa. La mayoría de las plataformas que forman parte de este negocio tienen algún tipo de mecanismo de autocontrol, como perfiles públicos y sistemas de clasificación de la comunidad, a veces enlazados con Facebook, y sus dos pilares fundamentales son el trueque y el alquiler. El trueque es una de las formas más antiguas de adquirir bienes. Sin embargo, los expertos aconsejan usar el trueque solo para bienes y servicios que alguien estaría dispuesto a pagar de todos modos. El alquiler de bienes y servicios es el pilar fundamental de este movimiento. Algunos de los mejores ejemplos de la economía del alquiler son Airbnb, Uber, BlaBlaCar, Windu, HomeAway y Turo, entre otros. Incluso las grandes empresas se están introduciendo es este modelo como, por ejemplo, la petrolera Repsol y el fabricante de automóviles Kia que presentaron en 2018 su servicio Wible para clientes que quieren una movilidad sostenible en Madrid por un corto periodo de tiempo. Esta nueva oferta se suma a la ya existente de otros grandes fabricantes (Car2go, de Daimler; Emov, del Grupo PSA; y Zity, de Ferrovial y Renault). En consecuencia, el precio debe considerar todos estos factores y cambios para la fijación de precios y estrategias en sus mercados objetivo
+La **confianza** y la **buena reputación** son cruciales en cualquier intercambio, pero se vuelven imprescindibles en una economía colaborativa. La mayoría de las plataformas que forman parte de este negocio tienen algún tipo de mecanismo de autocontrol, como perfiles públicos y sistemas de clasificación de la comunidad, a veces enlazados con Facebook, y sus dos pilares fundamentales son el trueque y el alquiler. El trueque es una de las formas más antiguas de adquirir bienes; sin embargo, los expertos aconsejan usar el trueque solo para bienes y servicios que alguien estaría dispuesto a pagar de todos modos. El alquiler de bienes y servicios es el pilar fundamental de este movimiento. Algunos de los mejores ejemplos de la economía del alquiler son Airbnb, Uber, BlaBlaCar, Windu, HomeAway y Turo, entre otros. Incluso las grandes empresas se están introduciendo es este modelo como, por ejemplo, la petrolera Repsol y el fabricante de automóviles Kia, que presentaron en 2018 su servicio Wible para clientes que quieren una movilidad sostenible en Madrid por un corto período de tiempo. Esta nueva oferta se suma a la ya existente de otros grandes fabricantes (Car2go, de Daimler; Emov, del Grupo PSA; y Zity, de Ferrovial y Renault). En consecuencia, el precio debe considerar todos estos factores y cambios para la fijación de precios y estrategias en sus mercados objetivo
 
 ::: {custom-style="Cuadro enlace"}
 **Te puede interesar…**\
@@ -170,7 +170,7 @@ TED (2008). The price of happiness.\
 
 La percepción final del precio es el elemento clave que determina el c**omportamiento del consumidor**, a la vez que tiene como finalidad conseguir los objetivos marcados en la empresa. Mediante los métodos de fijación de precios las empresas establecen de manera explícita los objetivos que desean alcanzar con su política de precios, junto con el resto de las actividades tácticas y estratégicas.
 
-Dentro de la empresa pueden diferenciarse tres grupos de objetivos de precios según su finalidad: maximizar beneficios, ventas, o situación en el mercado.
+Dentro de la empresa, pueden diferenciarse tres grupos de objetivos de precios según su finalidad: maximizar beneficios, ventas o situación en el mercado.
 
 ::: {custom-style="Citas"}
 «La fijación de precios es una actividad compleja debido a los factores internos y externos que intervienen. Los principales factores internos y externos que condicionan las decisiones para el establecimiento del precio de venta final son los siguientes: costes, características de la mezcla de marketing, objetivos de la empresa, aspectos sectoriales de la competencia, la demanda y el mercado, y factores externos globales, como la tecnología, el entorno, la economía o la información disponible, (Esteban-Talaya & Lorenzo-Romero, 2013)».
@@ -201,7 +201,7 @@ Por lo tanto, los costes de una empresa son un elemento importante en su estrate
 Existen varios criterios para clasificar las **estrategias de precios** disponibles para adaptarse a los cambios: nuevos productos, competencia, demanda y cartera de productos.
 
 ::: {custom-style="Viñeta primer nivel"}
-**Nuevos productos**: las estrategias de fijación de precios suelen cambiar a medida que el producto avanza en su ciclo de vida. La introducción es quizá la etapa más desafiante. Las empresas que lanzan un nuevo producto se enfrentan al reto de fijar precios por primera vez. Pueden elegir entre dos grandes estrategias: precios de prestigio y precios de penetración en el mercado. Muchas empresas que desarrollan nuevos productos fijan precios iniciales altos para penetrar en el mercado. Por ejemplo, *Apple* utiliza con frecuencia esta estrategia. Esta estrategia solo tiene sentido bajo ciertas condiciones: (1) la calidad del producto y la imagen debe soportar su precio más alto, y un número suficiente de compradores deben querer el producto con ese precio; (2) los costes de producción de un volumen de ventas bajos no pueden ser tan elevados que eviten la ventaja de cobrar más; (3) los competidores no deberían poder entrar en el mercado fácilmente y rebajar el alto precio.
+**Nuevos productos**: las estrategias de fijación de precios suelen cambiar a medida que el producto avanza en su ciclo de vida. La introducción es quizá la etapa más desafiante; las empresas que lanzan un nuevo producto se enfrentan al reto de fijar precios por primera vez. Pueden elegir entre dos grandes estrategias: precios de prestigio y precios de penetración en el mercado. Muchas empresas que desarrollan nuevos productos fijan precios iniciales altos para penetrar en el mercado. Por ejemplo, *Apple* utiliza con frecuencia esta estrategia. Esta estrategia solo tiene sentido bajo ciertas condiciones: (1) la calidad del producto y la imagen debe soportar su precio más alto, y un número suficiente de compradores deben querer el producto con ese precio; (2) los costes de producción de un volumen de ventas bajos no pueden ser tan elevados que eviten la ventaja de cobrar más; (3) los competidores no deberían poder entrar en el mercado fácilmente y rebajar el alto precio.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -225,7 +225,7 @@ A largo plazo, el coste será mucho mayor que la actual bajada de precios. Dado 
 :::
 
 ::: {custom-style="Ejemplos"}
-Hoy en día el consumidor se enfrenta a muy diferentes alternativas respecto al precio. Hay muchísimas marcas que basan su estrategia en productos deprecio muy bajo, a la vez tenemos una fuerte tendencia de crecimiento de la marca blanca, con empresas como Mercadona o Amazon que apuestan claramente por sus marcas vs las marcas de otros fabricantes.
+Hoy en día el consumidor se enfrenta a muy diferentes alternativas respecto al precio. Hay muchísimas marcas que basan su estrategia en productos de precio muy bajo, a la vez tenemos una fuerte tendencia de crecimiento de la marca blanca, con empresas como Mercadona o Amazon que apuestan claramente por sus marcas vs las marcas de otros fabricantes.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -279,7 +279,7 @@ Un **sistema de distribución** es el conjunto particular de canales que una emp
 
 En consecuencia, las decisiones sobre los canales incluyen compromisos a largo plazo con otras empresas, así como un conjunto de políticas y procedimientos. Por ejemplo, cuando un fabricante de automóviles utiliza distribuidores independientes para vender sus vehículos, no puede cambiarlos al día siguiente y reemplazarlos con puntos de venta propios.
 
-Al mismo tiempo, la **selección de los miembros de un canal de distribución** depende de la estrategia de marketing de la empresa con respecto a la segmentación y posicionamiento. Por ello, los responsables de marketing deben asegurarse de que estás decisiones en todas las áreas implicadas se tomen siempre con el objetivo de maximizar el valor de la oferta global de la empresa. En la gestión de sus intermediarios, la empresa debe decidir cuánto esfuerzo dedicar a empujar (*push*) y tirar (*pull*) del producto. En la **estrategia de empuje** se utiliza la fuerza de ventas del fabricante, su promoción comercial y otros medios para convences a los intermediarios a llevar, promocionar y vender el producto hasta los usuarios finales. Esta estrategia es particularmente apropiada cuando hay poca lealtad a la marca en una categoría, la elección de la marca se hace en la tienda, el producto es un bien de compra por impulso, y los beneficios del producto son conocidos.
+Al mismo tiempo, la **selección de los miembros de un canal de distribución** depende de la estrategia de marketing de la empresa con respecto a la segmentación y posicionamiento. Por ello, los responsables de marketing deben asegurarse de que estas decisiones en todas las áreas implicadas se tomen siempre con el objetivo de maximizar el valor de la oferta global de la empresa. En la gestión de sus intermediarios, la empresa debe decidir cuánto esfuerzo dedicar a empujar (*push*) y tirar (*pull*) del producto. En la **estrategia de empuje** se utiliza la fuerza de ventas del fabricante, su promoción comercial y otros medios para convences a los intermediarios a llevar, promocionar y vender el producto hasta los usuarios finales. Esta estrategia es particularmente apropiada cuando hay poca lealtad a la marca en una categoría, la elección de la marca se hace en la tienda, el producto es un bien de compra por impulso, y los beneficios del producto son conocidos.
 
 En una **estrategia de atracción**, el fabricante utiliza la publicidad, la promoción y otras formas de comunicación para persuadir a los consumidores y conseguir que soliciten o tiren del producto a los intermediarios, induciéndolos así a pedirlo. Esta estrategia es especialmente apropiada cuando hay una alta lealtad a la marca y una alta participación en la categoría, cuando los consumidores son capaz de percibir las diferencias entre las marcas, y cuando eligen la marca antes de ir a la tienda. Las principales compañías de marketing emplean una combinación de estrategias *push* y *pull*. Una estrategia de empuje es más efectiva cuando va acompañada de una estrategia de atracción bien diseñada y ejecutada que activa demanda de los consumidores.
 
@@ -296,7 +296,7 @@ Chakray. (s. f.). 5 Ejemplos de omnicanalidad de empresas que han mejorado su ma
 [[https://www.chakray.com/es/ejemplos-omnicanalidad-marketing/]{.hyperlink custom-style="Hyperlink"}](https://www.chakray.com/es/ejemplos-omnicanalidad-marketing/)
 :::
 
-Un **sistema de distribución** integrado es aquel en el que sus objetivos reflejan las estrategias y tácticas de venta a través de uno o más canales. Agregar más canales le aporta a la empresa tres beneficios importantes. El primero es el aumento de la cobertura del mercado. El segundo beneficio es la reducción de los costes de venta por canal. El tercero es la capacidad de hacer ventas más personalizadas, por ejemplo, añadiendo una fuerza técnica de ventas para vender equipos complejos. Sin embargo, hay algunas desventajas porque los nuevos canales generan conflictos y problemas de control y cooperación. Dos o más intermediarios pueden terminar compitiendo por los mismos clientes y, por lo tanto, la empresa debe diseñar adecuadamente qué canales deben realizar qué funciones de distribución.
+Un **sistema de distribución** integrado es aquel en el que sus objetivos reflejan las estrategias y tácticas de venta a través de uno o más canales. Agregar más canales le aporta a la empresa tres beneficios importantes: el aumento de la cobertura del mercado, la reducción de los costes de venta por canal y la capacidad de hacer ventas más personalizadas, por ejemplo, añadiendo una fuerza técnica de ventas para vender equipos complejos. Sin embargo, hay algunas desventajas porque los nuevos canales generan conflictos y problemas de control y cooperación. Dos o más intermediarios pueden terminar compitiendo por los mismos clientes y, por lo tanto, la empresa debe diseñar adecuadamente qué canales deben realizar qué funciones de distribución.
 
 Las principales **funciones de la distribución comercial** son: transporte, organización de la oferta, almacenamiento, creación de surtido, contactar con el público objetivo, informar sobre el mercado, simplificar los intercambios, financiar el proceso de distribución, asumir riesgos, realizar actividades de marketing y prestar servicios al consumidor.
 
@@ -312,7 +312,7 @@ Para poder cumplir con todas estas funciones, los intermediarios deben **asumir 
 
 Además de desarrollar un buen producto, con un precio atractivo y accesible en el momento y lugar que el consumidor lo necesita, los departamentos comerciales y de marketing también deben comunicarse con los consumidores actuales y potenciales interesados. Por lo tanto, la duda no es si comunicarse o no, sino más bien qué comunicar, cómo y cuándo decirlo, a quién y con qué frecuencia.
 
-En la actualidad, los consumidores tienen acceso a decenas de canales de televisión, cientos de revistas y periódicos, millones de páginas de Internet, y están activamente implicados en qué información quieren recibir. Por lo tanto, para contactar e influir de manera efectiva en los mercados, el enfoque de comunicación global debe utilizar de manera creativa múltiples medios y formas de comunicación. Por otra parte, también hay que tener en cuenta cómo influye el entorno en la comunicación de las empresas. En este sentido, un ejemplo muy reciente es que Londres acaba de prohibir los anuncios de comida rápida y bebidas azucaradas en el transporte público (PuroMarketing, 2018).
+En la actualidad, los consumidores tienen acceso a decenas de canales de televisión, cientos de revistas y periódicos, millones de páginas de internet, y están activamente implicados en qué información quieren recibir. Por lo tanto, para contactar e influir de manera efectiva en los mercados, el enfoque de comunicación global debe utilizar de manera creativa múltiples medios y formas de comunicación. Por otra parte, también hay que tener en cuenta cómo influye el entorno en la comunicación de las empresas. En este sentido, un ejemplo muy reciente es que Londres acaba de prohibir los anuncios de comida rápida y bebidas azucaradas en el transporte público (PuroMarketing, 2018).
 
 El **proceso de comunicación** pone en contacto a un emisor con un receptor en un contexto determinado para transmitir un mensaje mediante un código conocido por ambas partes a través de un canal que lo conduce. Ver la «Figura 1». Este esquema es de vital importancia para los programas de comunicación de una empresa que desea informar a sus públicos objetivos del valor y las características de sus productos.
 
@@ -329,13 +329,13 @@ Figura 1. Proceso de comunicación. Fuente: adaptado de Esteban-Talaya y Lorenzo
 
 En el proceso de comunicación actual, la empresa que emite el mensaje espera conseguir un efecto en el consumidor que se refleje en una **respuesta o *feedback***. El tipo de respuesta puede ser muy diferente y va a depender del mensaje, por ejemplo, una compra, una visita al establecimiento, una reclamación, un comentario en Internet o una pregunta. En algunos casos, la respuesta del consumidor al mensaje recibido ayuda a mejorar las actividades de marketing de la empresa en general o a corregir pequeños fallos en su gestión.
 
-Cuando una empresa desea transmitir un mensaje debe considerar que el **contexto** en que se transmite el mensaje está condicionado por el ruido. **Los consumidores no están esperando los mensajes de las empresas** y, por lo tanto, cuando se reciben pueden haber sido modificados en alguna parte del proceso por distintas interferencias, denominadas ruido, que provocan que la información se interprete de forma diferente. Los ejemplos más comunes de ruido en un proceso de comunicación comercial incluyen zapping, saturación o distracciones.
+Cuando una empresa desea transmitir un mensaje debe considerar que el **contexto** en que se transmite el mensaje está condicionado por el ruido. **Los consumidores no están esperando a los mensajes de las empresas** y, por lo tanto, cuando se reciben pueden haber sido modificados en alguna parte del proceso por distintas interferencias, denominadas ruido, que provocan que la información se interprete de forma diferente. Los ejemplos más comunes de ruido en un proceso de comunicación comercial incluyen zapping, saturación o distracciones.
 
-La comunicación es una de las principales funciones de marketing que la empresa utiliza para conseguir sus objetivos comerciales. En consecuencia, la comunicación comercial es el medio por el que las empresas intentan informar a los consumidores, directa o indirectamente, acerca de sus productos y marcas. De algún modo, representan a la empresa y a sus marcas convirtiéndose en un mecanismo que permite establecer un diálogo y construir relaciones con sus públicos objetivos, reforzando la lealtad de sus clientes.
+La comunicación es una de las principales funciones de marketing que la empresa utiliza para conseguir sus objetivos comerciales. En consecuencia, la comunicación comercial es el medio por el que las empresas intentan informar a los consumidores, de manera directa o indirecta, acerca de sus productos y marcas. De algún modo, representan a la empresa y a sus marcas convirtiéndose en un mecanismo que permite establecer un diálogo y construir relaciones con sus públicos objetivos, reforzando la lealtad de sus clientes.
 
 ::: {custom-style="Cuadro enlace"}
 **Te puede interesar…**\
-Eerdekens, L. (2021). 5 razones por las que la mensajería instantánea en redes sociales debería ser parte de tu estrategia \[entrada en línea\].\
+Eerdekens, L. (2021). 5 razones por las que la mensajería instantánea en redes sociales debería ser parte de su estrategia \[entrada en línea\].\
 [[https://blog.hootsuite.com/es/mensajeria-instantanea-en-redes-sociales/]{.hyperlink custom-style="Hyperlink"}](https://blog.hootsuite.com/es/mensajeria-instantanea-en-redes-sociales/)
 :::
 
@@ -369,7 +369,7 @@ El mensaje crea asociaciones de marca con todos estos efectos de comunicación a
 Los desafíos para lograr el éxito en las comunicaciones requieren una planificación cuidadosa.
 :::
 
-La comunicación además informa a los consumidores sobre cómo y por qué se utiliza un producto, quién lo utiliza, dónde y cuándo. De este modo, los consumidores pueden aprender quién fabrica el producto y qué representan la compañía y la marca, motivándole para adquirirlo o usarlo. Además, permiten a las empresas vincular sus productos a otras personas, lugares, eventos, marcas, experiencias y sentimientos contribuyendo a la imagen de marca en la memoria del consumidor, así como, impulsando las ventas.
+La comunicación además informa a los consumidores sobre cómo y por qué se utiliza un producto, quién lo utiliza, dónde y cuándo. De este modo, los consumidores pueden aprender quién fabrica el producto y qué representan la compañía y la marca, motivándolos para adquirirlo o usarlo. Además, permiten a las empresas vincular sus productos a otras personas, lugares, eventos, marcas, experiencias y sentimientos contribuyendo a la imagen de marca en la memoria del consumidor, así como, impulsando las ventas.
 
 De este modo, los **objetivos principales de la comunicación**, como instrumento de marketing son **informar, persuadir y recordar** a los públicos objetivos de la empresa el valor del intercambio. Para desarrollar las estrategias de comunicación que permiten a la empresa conseguir sus objetivos, se utilizan un conjunto de **herramientas** que configuran la mezcla comunicacional: publicidad, promoción de ventas, relaciones públicas, marketing directo y venta personal. Seguidamente, según Kotler y Armstrong (2018) para poder **planificar** y desarrollar una comunicación efectiva es necesario desarrollar un proceso compuesto por siete: identificar el público objetivo, establecer los objetivos de comunicación, diseñar la comunicación, seleccionar los canales, fijar un presupuesto, decidir las herramientas y medir los resultados, mediante una gestión integral de todas las comunicaciones.
 
@@ -391,11 +391,11 @@ Debido a las numerosas ventajas que ofrecen este tipo de herramientas, en los ú
 :::
 
 ::: {custom-style="Ejemplos"}
-Desde el punto de vista del consumidor, la ventaja principal que supone el uso de cupones es la reducción en el precio de los productos o servicios, Asimismo, para la organización, este tipo de acciones promocionales facilita la realización de estrategias basadas en la discriminación de precios con la intención de captar a aquellos clientes que son más sensibles a sus variaciones. Los cupones, además, permiten llegar a diferentes segmentos de consumidores y realizar estrategias específicas para cada grupo. Por ejemplo, el Grupo Día utiliza como método de promoción cupones específicos basados en las compras anteriores del individuo.
+Desde el punto de vista del consumidor, la ventaja principal que supone el uso de cupones es la reducción en el precio de los productos o servicios. Asimismo, para la organización, este tipo de acciones promocionales facilita la realización de estrategias basadas en la discriminación de precios con la intención de captar a aquellos clientes que son más sensibles a sus variaciones. Los cupones, además, permiten llegar a diferentes segmentos de consumidores y realizar estrategias específicas para cada grupo. Por ejemplo, el Grupo Día utiliza como método de promoción cupones específicos basados en las compras anteriores del individuo.
 :::
 
 ::: {custom-style="Ejemplos"}
-Por otra parte, otro método utilizado son los cupones cruzados, que consiste en entregar cupones de productos relacionados con otros, como es el caso del suavizante y detergente. Igualmente, resulta útil como herramienta para aumentar significativamente las ventas a corto plazo, siendo uno de los objetivos principales de las organizaciones.
+Por otra parte, otro método utilizado son los cupones cruzados, que consiste en entregar cupones de productos relacionados con otros, como es el caso del suavizante y el detergente. Igualmente, resulta útil como herramienta para aumentar significativamente las ventas a corto plazo, siendo uno de los objetivos principales de las organizaciones.
 :::
 
 ::: {custom-style="Ejemplos"}
@@ -453,7 +453,7 @@ Desarrollar un plan estratégico de marketing idóneo para cada uno de tus produ
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Es una herramienta muy útil para trabajar junto con análisis DAFO, análisis de ciclo de vida del producto, y análisis de la competencia o 5 Fuerzas de Porter.
+Es una herramienta muy útil para trabajar junto con el análisis DAFO, el análisis de ciclo de vida del producto, y el análisis de la competencia o las 5 Fuerzas de Porter.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
@@ -483,11 +483,11 @@ Nuestros clientes son poco sensibles al precio.
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Alta demanda y capacidad limitada.
+Alta demanda y capacidad limitada
 :::
 
 ::: {custom-style="Viñeta primer nivel"}
-Mejoras en la propuesta de valor.
+Mejoras en la propuesta de valor
 :::
 
 ```{=openxml}
@@ -499,7 +499,7 @@ Mejoras en la propuesta de valor.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
-Se refiere a la estrecha relación que existe entre las diversas líneas de productos y su uso final, sus requisitos de producción, y los canales de distribución, entre otras acciones.
+Se refiere a la estrecha relación que existe entre las diversas líneas de productos y su uso final, sus requisitos de producción y los canales de distribución, entre otras acciones
 :::
 
 > \_ A. La consistencia de la cartera de productos.
@@ -511,7 +511,7 @@ Se refiere a la estrecha relación que existe entre las diversas líneas de prod
 > D. El ancho de la cartera de productos.
 
 ::: {custom-style="Feedback"}
-La consistencia es la respuesta correcta porque es su definición exacta. Pueden encontrarse más detalles teóricos para estas respuestas en la página 5 de este documento de ideas clave.
+La consistencia es la respuesta correcta porque es su definición exacta; pueden encontrarse más detalles teóricos para estas respuestas en la página 5 de este documento de ideas clave
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -527,7 +527,7 @@ Una conocida marca de cosméticos de Londres incorporó nuevas líneas de produc
 > \_ D. Amplió su cartera de productos.
 
 ::: {custom-style="Feedback"}
-Amplió su cartera de productos es la respuesta correcta porque es una de las cuatro alternativas posibles a seguir con una cartera de productos para ampliarla. Pueden encontrarse más detalles teóricos para esta respuesta en la página 5 de este documento de ideas clave.
+Amplió su cartera de productos es la respuesta correcta porque es una de las cuatro alternativas posibles a seguir con una cartera de productos para ampliarla; pueden encontrarse más detalles teóricos para esta respuesta en la página 5 de este documento de ideas clave
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -543,7 +543,7 @@ Representan las percepciones y los sentimientos de los consumidores sobre un pro
 > D. Las etiquetas.
 
 ::: {custom-style="Feedback"}
-Las marcas es la respuesta correcta porque el resto de las respuestas son elementos identificativos o de clasificación de un producto. Pueden encontrarse más detalles teóricos para estas respuestas en la página 6 de este documento de ideas clave.
+Las marcas es la respuesta correcta porque el resto de las respuestas son elementos identificativos o de clasificación de un producto; pueden encontrarse más detalles teóricos para estas respuestas en la página 6 de este documento de ideas clave
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -559,7 +559,7 @@ Las marcas es la respuesta correcta porque el resto de las respuestas son elemen
 > D. Desarrolla un producto con bajos costes de producción.
 
 ::: {custom-style="Feedback"}
-Una estimación incorrecta del tamaño del mercado es la respuesta correcta porque un error de este tipo provocaría un desequilibrio entre la producción y las ventas. Pueden encontrarse más detalles teóricos para estas respuestas en la página 6 de este documento de ideas clave.
+Una estimación incorrecta del tamaño del mercado es la respuesta correcta porque un error de este tipo provocaría un desequilibrio entre la producción y las ventas; pueden encontrarse más detalles teóricos para estas respuestas en la página 6 de este documento de ideas clave
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -593,7 +593,7 @@ La importancia del precio para la empresa se debe a que:
 > \_ D. Es un elemento táctico y estratégico.
 
 ::: {custom-style="Feedback"}
-Es un elemento táctico y estratégico es la respuesta correcta porque el resto d respuestas son incoherentes y esta es una característica real. Pueden encontrarse más detalles teóricos para estas respuestas en la página 7 de este documento de ideas clave.
+Es un elemento táctico y estratégico es la respuesta correcta porque el resto d respuestas son incoherentes y esta es una característica real. Pueden encontrarse más detalles teóricos para estas respuestas en las páginas 7 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -609,7 +609,7 @@ Es un elemento táctico y estratégico es la respuesta correcta porque el resto 
 > \_ D. Métodos basados en la ubicación.
 
 ::: {custom-style="Feedback"}
-Métodos basados en la ubicación es la respuesta correcta porque el resto de las respuestas son respuestas correctas y métodos reales. Pueden encontrarse más detalles teóricos para estas respuestas en las páginas 10 y 11 de este documento de ideas clave.
+Métodos basados en la ubicación es la respuesta correcta porque el resto de las respuestas son métodos correctos y reales. Pueden encontrarse más detalles teóricos para estas respuestas en las páginas 10 y 11 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
@@ -627,7 +627,7 @@ A. Exclusivo.
 > \_ D. Multicanal.
 
 ::: {custom-style="Feedback"}
-Multicanal es la respuesta correcta porque utiliza diferentes canales para conseguir una mayor cobertura del mercado. Pueden encontrarse más detalles teóricos para estas respuestas en la página 16 de este documento de ideas clave.
+Multicanal es la respuesta correcta porque utiliza diferentes canales para conseguir una mayor cobertura de mercado. Pueden encontrarse más detalles teóricos para estas respuestas en la página 16 de este documento de ideas clave.
 :::
 
 ::: {custom-style="Lista numerada (TEST)"}
